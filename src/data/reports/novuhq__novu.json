@@ -3,18 +3,18 @@
   "owner": "novuhq",
   "name": "novu",
   "description": "The open-source communication infrastructure for agents and products",
-  "stars": 40434,
+  "stars": 40437,
   "homepage": "https://go.novu.co/github",
   "language": "TypeScript",
   "defaultBranch": "next",
-  "commit": "3e9ea8ced679510760612d70186ca79fb236c60f",
-  "generatedAt": "2026-11-28T15:50:58.386Z",
+  "commit": "77d8038b547e2a8105ca4dd6258dcc75554e076b",
+  "generatedAt": "2026-11-29T15:52:30.935Z",
   "cliVersion": "0.8.26",
-  "score": 61,
-  "tier": "Good",
+  "score": 59,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 21,
+      "score": 19,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 3215,
+    "componentCount": 3359,
     "tokenCount": 828,
-    "hardcodedValueCount": 652,
+    "hardcodedValueCount": 710,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 654,
+    "totalDriftCount": 712,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 2,
     "orphanedComponentCount": 0,
@@ -51,12 +51,12 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 66,
+    "highDensityFileCount": 77,
     "vendoredDriftCount": 18,
-    "notedCount": 36,
+    "notedCount": 38,
     "topHardcodedColor": {
-      "value": "#dd2476",
-      "count": 8
+      "value": "#f4f4f5",
+      "count": 10
     },
     "worstFile": {
       "path": "apps/dashboard/src/pages/usecase-select-page.tsx",
@@ -72,20 +72,20 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 634 hardcoded values left to tokenize. apps/dashboard/src/pages/usecase-select-page.tsx has the most (8)",
+    "Nearly there — just 692 hardcoded values left to tokenize. apps/dashboard/src/pages/usecase-select-page.tsx has the most (8)",
     "18 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 39,
-      "action": "Replace the hardcoded values in 626 of the 634 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
+      "points": 41,
+      "action": "Replace the hardcoded values in 684 of the 692 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
     }
   ],
   "noted": {
-    "count": 36,
+    "count": 38,
     "byKind": {
-      "optical-nudge": 25,
+      "optical-nudge": 27,
       "vendored": 11
     },
     "samples": [
@@ -134,13 +134,13 @@
     ]
   },
   "driftSummary": {
-    "total": 654,
+    "total": 712,
     "critical": 0,
-    "warning": 122,
-    "info": 532
+    "warning": 137,
+    "info": 575
   },
   "driftByType": {
-    "hardcoded-value": 652,
+    "hardcoded-value": 710,
     "repeated-pattern": 2
   },
   "topColors": [
@@ -165,16 +165,16 @@
       "count": 18
     },
     {
+      "value": "#0e121b",
+      "count": 15
+    },
+    {
       "value": "#fafafa",
       "count": 14
     },
     {
-      "value": "#0e121b",
-      "count": 14
-    },
-    {
-      "value": "#E1E4EA",
-      "count": 12
+      "value": "#f4f4f5",
+      "count": 13
     }
   ],
   "topSpacing": [
@@ -184,7 +184,11 @@
     },
     {
       "value": "5px",
-      "count": 16
+      "count": 19
+    },
+    {
+      "value": "18px",
+      "count": 15
     },
     {
       "value": "2rem",
@@ -196,10 +200,6 @@
     },
     {
       "value": "6px",
-      "count": 13
-    },
-    {
-      "value": "18px",
       "count": 13
     },
     {
@@ -233,15 +233,15 @@
       "count": 40
     },
     {
+      "file": "apps/dashboard/src/components/integrations/components/integration-store-zero-state.tsx",
+      "count": 34
+    },
+    {
       "file": "packages/novu/src/commands/init/templates/app-agent-ai-sdk/ts/app/page.module.css",
       "count": 30
     },
     {
       "file": "packages/novu/src/commands/init/templates/app-agent-langchain/ts/app/page.module.css",
-      "count": 30
-    },
-    {
-      "file": "packages/novu/src/commands/init/templates/app-agent/ts/app/page.module.css",
       "count": 30
     }
   ],
@@ -278,9 +278,9 @@
     },
     {
       "component": "StepButton",
-      "location": "apps/dashboard/src/components/welcome/framework-guides.tsx:334",
+      "location": "apps/dashboard/src/components/welcome/framework-guides.tsx:329",
       "entries": [
-        "fontSize: 12px (line 386)"
+        "fontSize: 12px (line 381)"
       ]
     },
     {
@@ -335,5 +335,5 @@
       ]
     }
   ],
-  "scanSeconds": 90
+  "scanSeconds": 97
 }
