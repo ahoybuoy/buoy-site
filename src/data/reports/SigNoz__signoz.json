@@ -3,12 +3,12 @@
   "owner": "SigNoz",
   "name": "signoz",
   "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
-  "stars": 32758,
+  "stars": 32769,
   "homepage": "https://signoz.io",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "a6be4d894c753d0f83228436dc5860a0a9d653a8",
-  "generatedAt": "2026-11-29T16:16:35.480Z",
+  "commit": "66ab2b4a5f8294bf2bccf9cafdb60471b15b5821",
+  "generatedAt": "2026-11-30T20:09:25.825Z",
   "cliVersion": "0.8.26",
   "score": 20,
   "tier": "Bad",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 1577,
+    "componentCount": 1579,
     "tokenCount": 0,
-    "hardcodedValueCount": 605,
+    "hardcodedValueCount": 602,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 605,
+    "totalDriftCount": 602,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
-    "notedCount": 42,
+    "notedCount": 38,
     "topHardcodedColor": {
       "value": "#1890ff",
       "count": 4
@@ -66,14 +66,14 @@
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "605 hardcoded values to extract. Focus on frontend/src/components/QueryBuilderV2/QueryV2/QueryAggregation/QueryAggregationSelect.tsx (2 issues)",
+    "602 hardcoded values to extract. Focus on frontend/src/components/QueryBuilderV2/QueryV2/QueryAggregation/QueryAggregationSelect.tsx (2 issues)",
     "No design token system detected — add CSS custom properties or a utility framework like Tailwind"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 602 of the 605 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 599 of the 602 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -82,20 +82,12 @@
     }
   ],
   "noted": {
-    "count": 42,
+    "count": 38,
     "byKind": {
-      "optical-nudge": 38,
-      "known-debt": 1,
+      "optical-nudge": 35,
       "explained": 3
     },
     "samples": [
-      {
-        "file": "frontend/src/pages/DashboardPage/DashboardContainer/PanelEditor/ListColumnsEditor/components/AddColumnDropdown/AddColumnDropdown.module.scss",
-        "line": 7,
-        "value": "1100",
-        "kind": "known-debt",
-        "reason": "The dropdown portals to body; lift it above the query builder's antd popups (1050) so it stays clickable, incl. inside …"
-      },
       {
         "file": "frontend/src/pages/DashboardPage/DashboardContainer/PanelsAndSectionsLayout/Panel/PanelTypeSelectionModal/components/PanelTypeTile/PanelTypeTile.module.scss",
         "line": 58,
@@ -125,27 +117,34 @@
         "reason": "margin: 2px is a 2-3px optical adjustment"
       },
       {
-        "file": "frontend/src/components/ListFilter/FilterZone/FilterZone.module.scss",
-        "line": 29,
+        "file": "frontend/src/components/NewSelect/styles.scss",
+        "line": 721,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "margin-right: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/src/components/NewSelect/styles.scss",
+        "line": 722,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "padding-right: 2px is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 605,
+    "total": 602,
     "critical": 0,
     "warning": 33,
-    "info": 572
+    "info": 569
   },
   "driftByType": {
-    "hardcoded-value": 605
+    "hardcoded-value": 602
   },
   "topColors": [
     {
       "value": "#f0f0f0",
-      "count": 11
+      "count": 10
     },
     {
       "value": "rgba(0, 0, 0, 0.45)",
@@ -164,46 +163,46 @@
       "count": 5
     },
     {
-      "value": "#f5f5f5",
-      "count": 4
-    },
-    {
       "value": "#939da5",
       "count": 4
     },
     {
       "value": "rgba(255, 205, 86, 0.1)",
       "count": 4
+    },
+    {
+      "value": "rgba(37, 225, 146, 0.1)",
+      "count": 4
     }
   ],
   "topSpacing": [
     {
       "value": "8px",
-      "count": 740
+      "count": 728
     },
     {
       "value": "16px",
-      "count": 355
+      "count": 342
     },
     {
       "value": "12px",
-      "count": 294
+      "count": 291
     },
     {
       "value": "4px",
-      "count": 285
+      "count": 279
     },
     {
       "value": "6px",
-      "count": 195
+      "count": 185
     },
     {
       "value": "24px",
-      "count": 122
+      "count": 119
     },
     {
       "value": "10px",
-      "count": 119
+      "count": 116
     },
     {
       "value": "20px",
@@ -224,12 +223,12 @@
       "count": 108
     },
     {
-      "file": "frontend/src/components/NewSelect/styles.scss",
-      "count": 101
-    },
-    {
       "file": "frontend/src/container/Home/Home.styles.scss",
       "count": 100
+    },
+    {
+      "file": "frontend/src/components/NewSelect/styles.scss",
+      "count": 97
     },
     {
       "file": "frontend/src/container/Integrations/IntegrationDetailPage/IntegrationDetailPage.styles.scss",
@@ -324,11 +323,11 @@
     },
     {
       "component": "QueryAggregationSelect",
-      "location": "frontend/src/components/QueryBuilderV2/QueryV2/QueryAggregation/QueryAggregationSelect.tsx:156",
+      "location": "frontend/src/components/QueryBuilderV2/QueryV2/QueryAggregation/QueryAggregationSelect.tsx:157",
       "entries": [
-        "color: #1890ff (line 674)"
+        "color: #1890ff (line 665)"
       ]
     }
   ],
-  "scanSeconds": 45
+  "scanSeconds": 43
 }

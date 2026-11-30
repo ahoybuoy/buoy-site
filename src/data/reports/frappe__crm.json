@@ -3,18 +3,18 @@
   "owner": "frappe",
   "name": "crm",
   "description": "Fully featured, open source CRM",
-  "stars": 4054,
+  "stars": 4058,
   "homepage": "https://frappe.io/crm",
   "language": "Vue",
   "defaultBranch": "develop",
-  "commit": "44b8148d2c100f85666fe738d37f236ce518f4e7",
-  "generatedAt": "2026-11-29T16:26:55.771Z",
+  "commit": "3ea0b588c2eea05afef3d65a0f5a37fd415dbb1b",
+  "generatedAt": "2026-11-30T20:19:54.552Z",
   "cliVersion": "0.8.26",
-  "score": 79,
-  "tier": "Good",
+  "score": 82,
+  "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 39,
+      "score": 42,
       "max": 60
     },
     "tokenHealth": {
@@ -31,7 +31,7 @@
     }
   },
   "metrics": {
-    "componentCount": 454,
+    "componentCount": 526,
     "tokenCount": 19,
     "hardcodedValueCount": 48,
     "unusedTokenCount": 0,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 2,
     "vendoredDriftCount": 0,
-    "notedCount": 9,
+    "notedCount": 8,
     "topHardcodedColor": {
       "value": "#FF5F57",
       "count": 1
@@ -70,26 +70,26 @@
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 21,
+      "points": 18,
       "action": "Replace the hardcoded values in 47 of the 48 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 9,
+    "count": 8,
     "byKind": {
-      "optical-nudge": 9
+      "optical-nudge": 8
     },
     "samples": [
       {
         "file": "frontend/src/components/Controls/Link.vue",
-        "line": 2,
+        "line": 23,
         "value": "px-[2px]",
         "kind": "optical-nudge",
         "reason": "px-[2px] is a 2-3px optical adjustment"
       },
       {
         "file": "frontend/src/components/Settings/Settings.vue",
-        "line": 20,
+        "line": 22,
         "value": "my-[3px]",
         "kind": "optical-nudge",
         "reason": "my-[3px] is a 2-3px optical adjustment"
@@ -173,11 +173,11 @@
       "count": 12
     },
     {
-      "value": "3px",
-      "count": 6
+      "value": "8px",
+      "count": 9
     },
     {
-      "value": "8px",
+      "value": "3px",
       "count": 6
     },
     {
@@ -189,16 +189,16 @@
       "count": 5
     },
     {
-      "value": "9px",
-      "count": 5
-    },
-    {
-      "value": "10px",
-      "count": 5
-    },
-    {
       "value": "22px",
       "count": 5
+    },
+    {
+      "value": "16px",
+      "count": 4
+    },
+    {
+      "value": "4px",
+      "count": 4
     }
   ],
   "worstFiles": [
@@ -227,12 +227,12 @@
       "count": 8
     },
     {
-      "file": "frontend/src/components/SidePanelLayout.vue",
+      "file": "frontend/src/components/Activities/AudioPlayer.vue",
       "count": 6
     },
     {
-      "file": "frontend/src/components/Activities/AudioPlayer.vue",
-      "count": 6
+      "file": "frontend/src/components/Settings/Enrichment/EnrichmentSettings.vue",
+      "count": 4
     }
   ],
   "samples": [
@@ -263,9 +263,9 @@
     },
     {
       "component": "frontend/src/components/Controls/Grid.vue",
-      "location": "frontend/src/components/Controls/Grid.vue:13",
+      "location": "frontend/src/components/Controls/Grid.vue:26",
       "entries": [
-        "rounded-t-[7px] (line 13)"
+        "rounded-t-[7px] (line 26)"
       ]
     },
     {
@@ -297,6 +297,14 @@
       ]
     },
     {
+      "component": "frontend/src/components/GenericRecord/RecordSummary.vue",
+      "location": "frontend/src/components/GenericRecord/RecordSummary.vue:9",
+      "entries": [
+        "rounded-[10px] (line 9)",
+        "rounded-[10px] (line 26)"
+      ]
+    },
+    {
       "component": "frontend/src/components/Kanban/KanbanActivityCounts.vue",
       "location": "frontend/src/components/Kanban/KanbanActivityCounts.vue:4",
       "entries": [
@@ -316,14 +324,7 @@
       "entries": [
         "text-[9px] (line 18)"
       ]
-    },
-    {
-      "component": "frontend/src/components/Notifications.vue",
-      "location": "frontend/src/components/Notifications.vue:15",
-      "entries": [
-        "pt-[15px] (line 15)"
-      ]
     }
   ],
-  "scanSeconds": 13
+  "scanSeconds": 16
 }
