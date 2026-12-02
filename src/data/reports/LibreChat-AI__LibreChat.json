@@ -3,12 +3,12 @@
   "owner": "LibreChat-AI",
   "name": "LibreChat",
   "description": "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active",
-  "stars": 47694,
+  "stars": 47745,
   "homepage": "https://librechat.ai/",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "4700c44eb77c142b4f9f8b87476924f22890eb39",
-  "generatedAt": "2026-11-30T20:07:32.356Z",
+  "commit": "bb99552a252732dc4f50f37eff037982c0a7e0ba",
+  "generatedAt": "2026-12-02T03:41:13.578Z",
   "cliVersion": "0.8.26",
   "score": 96,
   "tier": "Great",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 1493,
-    "tokenCount": 639,
-    "hardcodedValueCount": 29,
+    "componentCount": 1598,
+    "tokenCount": 607,
+    "hardcodedValueCount": 31,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 30,
+    "totalDriftCount": 32,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -67,13 +67,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 29 hardcoded values left to tokenize. packages/chat/src/components/messages/Feedback.tsx has the most (3)"
+    "Nearly there — just 31 hardcoded values left to tokenize. packages/chat/src/components/messages/Feedback.tsx has the most (3)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 4,
-      "action": "Replace the hardcoded values in 26 of the 29 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "action": "Replace the hardcoded values in 28 of the 31 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -85,7 +85,7 @@
     "samples": [
       {
         "file": "client/src/style.css",
-        "line": 17,
+        "line": 20,
         "value": "v3 used gray-200, v4 uses currentColor.",
         "kind": "explained",
         "reason": "Tailwind v4 changed two preflight defaults this app was built against. Each rule below restores the v3 default rather t…"
@@ -100,13 +100,13 @@
     ]
   },
   "driftSummary": {
-    "total": 30,
+    "total": 32,
     "critical": 0,
-    "warning": 3,
-    "info": 27
+    "warning": 4,
+    "info": 28
   },
   "driftByType": {
-    "hardcoded-value": 29,
+    "hardcoded-value": 31,
     "repeated-pattern": 1
   },
   "topColors": [],
@@ -116,12 +116,16 @@
       "count": 8
     },
     {
+      "value": "0.5rem",
+      "count": 6
+    },
+    {
       "value": "0.75em",
       "count": 6
     },
     {
-      "value": "0.5rem",
-      "count": 6
+      "value": "1.1875rem",
+      "count": 5
     },
     {
       "value": "0.5em",
@@ -132,22 +136,22 @@
       "count": 5
     },
     {
-      "value": "1.1875rem",
+      "value": "1.125rem",
       "count": 4
     },
     {
       "value": "0.8em",
       "count": 4
-    },
-    {
-      "value": "0.5714286em",
-      "count": 4
     }
   ],
   "worstFiles": [
     {
+      "file": "packages/client/src/theme/prose.css",
+      "count": 91
+    },
+    {
       "file": "client/src/style.css",
-      "count": 110
+      "count": 15
     },
     {
       "file": "packages/client/src/theme/fonts.css",
@@ -162,19 +166,15 @@
       "count": 4
     },
     {
+      "file": "packages/client/src/theme/syntax.css",
+      "count": 4
+    },
+    {
       "file": "packages/chat/src/components/messages/Feedback.tsx",
       "count": 3
     },
     {
       "file": "client/src/components/Nav/ShortcutRecorder.tsx",
-      "count": 3
-    },
-    {
-      "file": "client/src/components/Tools/ToolItem.tsx",
-      "count": 3
-    },
-    {
-      "file": "packages/client/src/theme/parts.css",
       "count": 3
     }
   ],
@@ -188,30 +188,38 @@
     },
     {
       "component": "FeedbackOptionButton",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:47",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:49",
       "entries": [
-        "size: 1.1875rem (line 62)"
+        "size: 1.1875rem (line 64)"
       ]
     },
     {
       "component": "FeedbackButtons",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:68",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:70",
       "entries": [
-        "size: 1.1875rem (line 154)"
+        "size: 1.1875rem (line 161)"
       ]
     },
     {
       "component": "Feedback",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:221",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:229",
       "entries": [
-        "size: 1.1875rem (line 291)"
+        "size: 1.1875rem (line 305)"
       ]
     },
     {
       "component": "MinimalHoverButtons",
-      "location": "packages/chat/src/components/messages/MinimalHoverButtons.tsx:16",
+      "location": "packages/chat/src/components/messages/MinimalHoverButtons.tsx:17",
       "entries": [
-        "size: 1.1875rem (line 43)"
+        "size: 1.1875rem (line 45)",
+        "size: 1.125rem (line 59)"
+      ]
+    },
+    {
+      "component": "Options",
+      "location": "packages/chat/src/components/messages/Options.tsx:15",
+      "entries": [
+        "size: 1.1875rem (line 51)"
       ]
     },
     {
@@ -244,13 +252,6 @@
       ]
     },
     {
-      "component": "client/src/components/Chat/Messages/Content/MessageContent.tsx",
-      "location": "client/src/components/Chat/Messages/Content/MessageContent.tsx:28",
-      "entries": [
-        "mb-[0.625rem] (line 28)"
-      ]
-    },
-    {
       "component": "client/src/components/Chat/Session/Row.tsx",
       "location": "client/src/components/Chat/Session/Row.tsx:204",
       "entries": [
@@ -267,5 +268,5 @@
       ]
     }
   ],
-  "scanSeconds": 45
+  "scanSeconds": 37
 }
