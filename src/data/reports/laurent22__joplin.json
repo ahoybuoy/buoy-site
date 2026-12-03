@@ -3,12 +3,12 @@
   "owner": "laurent22",
   "name": "joplin",
   "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
-  "stars": 57448,
+  "stars": 57459,
   "homepage": "https://joplinapp.org",
   "language": "TypeScript",
   "defaultBranch": "dev",
-  "commit": "dc3d14ada27fe83436a88d3e7c11be841f85728e",
-  "generatedAt": "2026-12-02T03:54:28.745Z",
+  "commit": "805e1a0737c6e098ff702d1f0d514c58a2bb41d8",
+  "generatedAt": "2026-12-03T08:37:37.019Z",
   "cliVersion": "0.8.26",
   "score": 40,
   "tier": "OK",
@@ -33,7 +33,7 @@
   "metrics": {
     "componentCount": 160,
     "tokenCount": 35,
-    "hardcodedValueCount": 65,
+    "hardcodedValueCount": 67,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 65,
+    "totalDriftCount": 67,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -65,13 +65,13 @@
     ]
   },
   "suggestions": [
-    "65 hardcoded values to extract. Focus on packages/pdf-viewer/ui/ZoomControls.tsx (1 issues)"
+    "67 hardcoded values to extract. Focus on packages/pdf-viewer/ui/ZoomControls.tsx (1 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 65 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 67 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -125,13 +125,13 @@
     ]
   },
   "driftSummary": {
-    "total": 65,
+    "total": 67,
     "critical": 0,
-    "warning": 9,
-    "info": 56
+    "warning": 10,
+    "info": 57
   },
   "driftByType": {
-    "hardcoded-value": 65
+    "hardcoded-value": 67
   },
   "topColors": [
     {
@@ -170,19 +170,19 @@
   "topSpacing": [
     {
       "value": "20px",
-      "count": 48
+      "count": 49
     },
     {
       "value": "10px",
-      "count": 47
-    },
-    {
-      "value": "5px",
-      "count": 21
+      "count": 49
     },
     {
       "value": "8px",
-      "count": 21
+      "count": 28
+    },
+    {
+      "value": "5px",
+      "count": 22
     },
     {
       "value": "30px",
@@ -193,12 +193,12 @@
       "count": 13
     },
     {
-      "value": "15px",
-      "count": 12
+      "value": "6px",
+      "count": 13
     },
     {
-      "value": "16px",
-      "count": 12
+      "value": "4px",
+      "count": 13
     }
   ],
   "worstFiles": [
@@ -219,6 +219,10 @@
       "count": 56
     },
     {
+      "file": "packages/app-desktop/gui/NoteEditor/NoteTitle/ConflictTitle.scss",
+      "count": 33
+    },
+    {
       "file": "packages/app-desktop/main.scss",
       "count": 23
     },
@@ -229,10 +233,6 @@
     {
       "file": "packages/app-desktop/gui/ChatPanel/style.scss",
       "count": 18
-    },
-    {
-      "file": "packages/app-desktop/gui/ConfigScreen/style.scss",
-      "count": 15
     }
   ],
   "samples": [
@@ -342,5 +342,5 @@
       ]
     }
   ],
-  "scanSeconds": 15
+  "scanSeconds": 16
 }

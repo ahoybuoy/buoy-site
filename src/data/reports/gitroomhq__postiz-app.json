@@ -3,12 +3,12 @@
   "owner": "gitroomhq",
   "name": "postiz-app",
   "description": "📨 The ultimate agentic social media scheduling tool 🤖",
-  "stars": 42840,
+  "stars": 42953,
   "homepage": "https://postiz.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "12e34e52bc0dde0bbdcc0f352c06ed6bee49f137",
-  "generatedAt": "2026-12-02T03:51:14.019Z",
+  "commit": "81f3d1abac168ffa29057bc4db512da63706442a",
+  "generatedAt": "2026-12-03T08:34:16.905Z",
   "cliVersion": "0.8.26",
   "score": 40,
   "tier": "OK",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 544,
+    "componentCount": 551,
     "tokenCount": 119,
-    "hardcodedValueCount": 525,
+    "hardcodedValueCount": 530,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,9 +41,9 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 525,
+    "totalDriftCount": 531,
     "unusedComponentCount": 0,
-    "repeatedPatternCount": 0,
+    "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
     "semanticMismatchCount": 0,
     "deprecatedPatternCount": 0,
@@ -51,12 +51,12 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 120,
+    "highDensityFileCount": 121,
     "vendoredDriftCount": 4,
-    "notedCount": 67,
+    "notedCount": 68,
     "topHardcodedColor": {
       "value": "#612BD3",
-      "count": 34
+      "count": 36
     },
     "worstFile": {
       "path": "apps/frontend/src/components/launches/ai.image.tsx",
@@ -71,20 +71,20 @@
     ]
   },
   "suggestions": [
-    "521 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/frontend/src/components/launches/ai.image.tsx (5 issues)",
+    "526 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/frontend/src/components/launches/ai.image.tsx (5 issues)",
     "4 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 520 of the 521 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 525 of the 526 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
-    "count": 67,
+    "count": 68,
     "byKind": {
-      "optical-nudge": 67
+      "optical-nudge": 68
     },
     "samples": [
       {
@@ -132,13 +132,14 @@
     ]
   },
   "driftSummary": {
-    "total": 525,
+    "total": 531,
     "critical": 0,
-    "warning": 66,
-    "info": 459
+    "warning": 68,
+    "info": 463
   },
   "driftByType": {
-    "hardcoded-value": 525
+    "hardcoded-value": 530,
+    "repeated-pattern": 1
   },
   "topColors": [
     {
@@ -147,7 +148,7 @@
     },
     {
       "value": "#612BD3",
-      "count": 72
+      "count": 74
     },
     {
       "value": "#5f6b7c",
@@ -176,32 +177,32 @@
   ],
   "topSpacing": [
     {
+      "value": "8px",
+      "count": 337
+    },
+    {
       "value": "12px",
       "count": 324
     },
     {
-      "value": "8px",
-      "count": 323
-    },
-    {
       "value": "16px",
-      "count": 311
+      "count": 313
     },
     {
       "value": "10px",
-      "count": 259
+      "count": 263
     },
     {
       "value": "20px",
-      "count": 235
+      "count": 239
     },
     {
       "value": "6px",
-      "count": 187
+      "count": 192
     },
     {
       "value": "4px",
-      "count": 126
+      "count": 127
     },
     {
       "value": "24px",
@@ -226,6 +227,10 @@
       "count": 185
     },
     {
+      "file": "apps/frontend/src/components/layout/impersonate.tsx",
+      "count": 121
+    },
+    {
       "file": "apps/frontend/src/components/billing/main.billing.component.tsx",
       "count": 117
     },
@@ -236,10 +241,6 @@
     {
       "file": "apps/frontend/src/components/automations/automations.tsx",
       "count": 105
-    },
-    {
-      "file": "apps/frontend/src/components/media/media.component.tsx",
-      "count": 95
     }
   ],
   "samples": [

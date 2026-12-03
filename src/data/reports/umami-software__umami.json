@@ -3,12 +3,12 @@
   "owner": "umami-software",
   "name": "umami",
   "description": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
-  "stars": 40524,
+  "stars": 40546,
   "homepage": "https://umami.is",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "dbb8d606fbd4e99220fb83bcb4abad3e0f97f42a",
-  "generatedAt": "2026-12-02T03:30:25.830Z",
+  "commit": "71b7be542490e6b7b342e4cf6873af592fbc1833",
+  "generatedAt": "2026-12-03T08:12:54.218Z",
   "cliVersion": "0.8.26",
   "score": 87,
   "tier": "Great",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 537,
+    "componentCount": 553,
     "tokenCount": 12,
-    "hardcodedValueCount": 23,
+    "hardcodedValueCount": 24,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 23,
+    "totalDriftCount": 24,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -69,13 +69,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 23 hardcoded values left to tokenize. src/app/(main)/websites/[websiteId]/settings/SharesTable.tsx has the most (2)"
+    "Nearly there — just 24 hardcoded values left to tokenize. src/app/(main)/websites/[websiteId]/settings/SharesTable.tsx has the most (2)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 9,
-      "action": "Replace the hardcoded values in 22 of the 23 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 23 of the 24 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -99,13 +99,13 @@
     ]
   },
   "driftSummary": {
-    "total": 23,
+    "total": 24,
     "critical": 0,
     "warning": 7,
-    "info": 16
+    "info": 17
   },
   "driftByType": {
-    "hardcoded-value": 23
+    "hardcoded-value": 24
   },
   "topColors": [
     {
@@ -144,15 +144,11 @@
   "topSpacing": [
     {
       "value": "8px",
-      "count": 9
+      "count": 8
     },
     {
       "value": "32px",
-      "count": 5
-    },
-    {
-      "value": "12px",
-      "count": 3
+      "count": 7
     },
     {
       "value": "24px",
@@ -167,11 +163,15 @@
       "count": 3
     },
     {
+      "value": "12px",
+      "count": 2
+    },
+    {
       "value": "12.25px",
       "count": 2
     },
     {
-      "value": "16px",
+      "value": "10px",
       "count": 2
     }
   ],
@@ -244,9 +244,9 @@
     },
     {
       "component": "FieldFilters",
-      "location": "src/components/input/FieldFilters.tsx:34",
+      "location": "src/components/input/FieldFilters.tsx:33",
       "entries": [
-        "paddingTop: 24px (line 181)"
+        "paddingTop: 24px (line 178)"
       ]
     },
     {
@@ -285,19 +285,17 @@
       ]
     },
     {
-      "component": "SharedSharesTable",
-      "location": "src/components/share/SharedSharesTable.tsx:16",
-      "entries": [
-        "gap: 16px (line 44)",
-        "marginTop: 8px (line 69)",
-        "marginTop: 12px (line 72)"
-      ]
-    },
-    {
       "component": "BoardEditColumn",
       "location": "src/app/(main)/boards/[boardId]/BoardEditColumn.tsx:25",
       "entries": [
         "padding: 32px (line 144)"
+      ]
+    },
+    {
+      "component": "SharesTable",
+      "location": "src/app/(main)/websites/[websiteId]/settings/SharesTable.tsx:16",
+      "entries": [
+        "padding: 32px (line 54)"
       ]
     }
   ],
