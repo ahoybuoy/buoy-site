@@ -3,12 +3,12 @@
   "owner": "SigNoz",
   "name": "signoz",
   "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
-  "stars": 32781,
+  "stars": 32786,
   "homepage": "https://signoz.io",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "86d9862462e747430b99323fb893bc8e29b8eea6",
-  "generatedAt": "2026-12-03T08:25:52.517Z",
+  "commit": "7e9a1f4889650714f50fb14e0e8252948c5fcdaa",
+  "generatedAt": "2026-12-04T15:37:58.305Z",
   "cliVersion": "0.8.26",
   "score": 20,
   "tier": "Bad",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 1577,
+    "componentCount": 1573,
     "tokenCount": 0,
-    "hardcodedValueCount": 602,
+    "hardcodedValueCount": 597,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 602,
+    "totalDriftCount": 597,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
-    "notedCount": 38,
+    "notedCount": 37,
     "topHardcodedColor": {
       "value": "#1890ff",
       "count": 4
@@ -66,14 +66,14 @@
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "602 hardcoded values to extract. Focus on frontend/src/components/QueryBuilderV2/QueryV2/QueryAggregation/QueryAggregationSelect.tsx (2 issues)",
+    "597 hardcoded values to extract. Focus on frontend/src/components/QueryBuilderV2/QueryV2/QueryAggregation/QueryAggregationSelect.tsx (2 issues)",
     "No design token system detected — add CSS custom properties or a utility framework like Tailwind"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 599 of the 602 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 594 of the 597 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -82,9 +82,9 @@
     }
   ],
   "noted": {
-    "count": 38,
+    "count": 37,
     "byKind": {
-      "optical-nudge": 35,
+      "optical-nudge": 34,
       "explained": 3
     },
     "samples": [
@@ -104,14 +104,14 @@
       },
       {
         "file": "frontend/src/pages/TraceDetailsV3/TraceWaterfall/TraceWaterfallStates/Success/Success.module.scss",
-        "line": 256,
+        "line": 240,
         "value": "0 15px",
         "kind": "explained",
         "reason": "Match timelineHeader's 15px padding so bars align with ticks"
       },
       {
         "file": "frontend/src/components/AppLoading/AppLoading.styles.scss",
-        "line": 54,
+        "line": 50,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "margin: 2px is a 2-3px optical adjustment"
@@ -133,13 +133,13 @@
     ]
   },
   "driftSummary": {
-    "total": 602,
+    "total": 597,
     "critical": 0,
-    "warning": 34,
-    "info": 568
+    "warning": 28,
+    "info": 569
   },
   "driftByType": {
-    "hardcoded-value": 602
+    "hardcoded-value": 597
   },
   "topColors": [
     {
@@ -178,69 +178,69 @@
   "topSpacing": [
     {
       "value": "8px",
-      "count": 727
+      "count": 670
     },
     {
       "value": "16px",
-      "count": 342
-    },
-    {
-      "value": "12px",
-      "count": 290
+      "count": 325
     },
     {
       "value": "4px",
-      "count": 279
+      "count": 266
+    },
+    {
+      "value": "12px",
+      "count": 261
     },
     {
       "value": "6px",
-      "count": 183
-    },
-    {
-      "value": "24px",
-      "count": 118
+      "count": 167
     },
     {
       "value": "10px",
-      "count": 116
+      "count": 111
     },
     {
-      "value": "20px",
-      "count": 44
+      "value": "24px",
+      "count": 109
+    },
+    {
+      "value": "2px",
+      "count": 42
     }
   ],
   "worstFiles": [
     {
-      "file": "frontend/src/container/OnboardingV2Container/OnboardingV2.styles.scss",
-      "count": 121
-    },
-    {
-      "file": "frontend/src/container/IngestionSettings/IngestionSettings.styles.scss",
-      "count": 111
-    },
-    {
       "file": "frontend/src/container/ApiMonitoring/Explorer/Domains/DomainDetails/DomainDetails.styles.scss",
-      "count": 108
-    },
-    {
-      "file": "frontend/src/container/Home/Home.styles.scss",
-      "count": 100
+      "count": 101
     },
     {
       "file": "frontend/src/components/NewSelect/styles.scss",
       "count": 97
     },
     {
+      "file": "frontend/src/container/Home/Home.styles.scss",
+      "count": 97
+    },
+    {
+      "file": "frontend/src/container/IngestionSettings/IngestionSettings.styles.scss",
+      "count": 89
+    },
+    {
       "file": "frontend/src/container/Integrations/IntegrationDetailPage/IntegrationDetailPage.styles.scss",
-      "count": 93
+      "count": 86
     },
     {
       "file": "frontend/src/container/SideNav/SideNav.styles.scss",
-      "count": 92
+      "count": 85
     },
     {
       "file": "frontend/src/components/QueryBuilderV2/QueryV2/QuerySearch/QuerySearch.styles.scss",
-      "count": 79
+      "count": 78
+    },
+    {
+      "file": "frontend/src/container/OnboardingV2Container/OnboardingV2.styles.scss",
+      "count": 71
     }
   ],
   "samples": [
@@ -329,5 +329,5 @@
       ]
     }
   ],
-  "scanSeconds": 32
+  "scanSeconds": 33
 }

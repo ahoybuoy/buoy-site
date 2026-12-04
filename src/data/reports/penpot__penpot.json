@@ -3,12 +3,12 @@
   "owner": "penpot",
   "name": "penpot",
   "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
-  "stars": 63098,
+  "stars": 63145,
   "homepage": "https://penpot.app",
   "language": "Clojure",
   "defaultBranch": "develop",
-  "commit": "b278e507b002a5eabe0bdf47306fc1eae060a642",
-  "generatedAt": "2026-12-03T08:45:51.098Z",
+  "commit": "3a811d3d2e8060dce5a80a67200ed1399223fa36",
+  "generatedAt": "2026-12-04T15:59:02.568Z",
   "cliVersion": "0.8.26",
   "score": 40,
   "tier": "OK",
@@ -32,8 +32,8 @@
   },
   "metrics": {
     "componentCount": 7,
-    "tokenCount": 360,
-    "hardcodedValueCount": 47,
+    "tokenCount": 359,
+    "hardcodedValueCount": 45,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 47,
+    "totalDriftCount": 45,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,38 +53,31 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
-    "notedCount": 27,
+    "notedCount": 26,
     "topHardcodedColor": {
-      "value": "#c0c0c2",
+      "value": "#8f9da3",
       "count": 1
     },
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "47 hardcoded values across your components — high density. Most common: #c0c0c2 (1×). Create a design token file (e.g., tokens.css with CSS custom properties)"
+    "45 hardcoded values across your components — high density. Most common: #8f9da3 (1×). Create a design token file (e.g., tokens.css with CSS custom properties)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 47 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 45 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 27,
+    "count": 26,
     "byKind": {
       "optical-nudge": 7,
-      "known-debt": 18,
+      "known-debt": 17,
       "explained": 2
     },
     "samples": [
-      {
-        "file": "frontend/src/app/main/ui/dashboard/import.scss",
-        "line": 413,
-        "value": "\"worksans\", \"vazirmatn\", sans-serif",
-        "kind": "known-debt",
-        "reason": "TODO: Typography does not match any existing DS typography token."
-      },
       {
         "file": "frontend/src/app/main/ui/inspect/code.scss",
         "line": 40,
@@ -119,17 +112,24 @@
         "value": "10",
         "kind": "known-debt",
         "reason": "TODO: no DS z-index token for 10; it keeps the list above the viewer content."
+      },
+      {
+        "file": "frontend/src/app/main/ui/viewer/header.scss",
+        "line": 179,
+        "value": "10",
+        "kind": "known-debt",
+        "reason": "TODO: no DS z-index token for 10; it keeps the menus above the viewer content."
       }
     ]
   },
   "driftSummary": {
-    "total": 47,
+    "total": 45,
     "critical": 0,
-    "warning": 19,
-    "info": 28
+    "warning": 18,
+    "info": 27
   },
   "driftByType": {
-    "hardcoded-value": 47
+    "hardcoded-value": 45
   },
   "topColors": [
     {
@@ -205,10 +205,6 @@
       "count": 142
     },
     {
-      "file": "frontend/text-editor/src/fonts.css",
-      "count": 70
-    },
-    {
       "file": "backend/resources/app/templates/styles.css",
       "count": 45
     },
@@ -231,6 +227,10 @@
     {
       "file": "plugins/apps/plugin-api-test-suite/src/ui.css",
       "count": 16
+    },
+    {
+      "file": "frontend/src/app/main/ui/static.scss",
+      "count": 7
     }
   ],
   "samples": [
@@ -336,5 +336,5 @@
       ]
     }
   ],
-  "scanSeconds": 14
+  "scanSeconds": 16
 }

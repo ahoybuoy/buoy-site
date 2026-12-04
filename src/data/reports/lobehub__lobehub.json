@@ -3,12 +3,12 @@
   "owner": "lobehub",
   "name": "lobehub",
   "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-  "stars": 86394,
+  "stars": 86434,
   "homepage": "https://lobehub.com",
   "language": "TypeScript",
   "defaultBranch": "canary",
-  "commit": "bbf2e4f3a972956b70b3cdf0b312e8bf0717b427",
-  "generatedAt": "2026-12-03T08:40:28.500Z",
+  "commit": "0990e6f03d7ecc082a89f148052fbd9a19fa0ee5",
+  "generatedAt": "2026-12-04T15:53:31.159Z",
   "cliVersion": "0.8.26",
   "score": 95,
   "tier": "Great",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 5332,
+    "componentCount": 5365,
     "tokenCount": 14,
-    "hardcodedValueCount": 36,
+    "hardcodedValueCount": 35,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 2,
@@ -41,7 +41,7 @@
     "colorContrastCount": 2,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 38,
+    "totalDriftCount": 37,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -70,14 +70,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 36 hardcoded values left to tokenize. src/spa/router/authRouter.config.tsx has the most (3)",
+    "Nearly there — just 35 hardcoded values left to tokenize. src/spa/router/authRouter.config.tsx has the most (3)",
     "2 color contrast issues — fix immediately"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 1,
-      "action": "Replace the hardcoded values in 23 of the 36 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 22 of the 35 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -101,13 +101,13 @@
     ]
   },
   "driftSummary": {
-    "total": 27,
+    "total": 25,
     "critical": 2,
-    "warning": 14,
-    "info": 11
+    "warning": 13,
+    "info": 10
   },
   "driftByType": {
-    "hardcoded-value": 25,
+    "hardcoded-value": 23,
     "color-contrast": 2
   },
   "topColors": [
@@ -124,10 +124,6 @@
       "count": 2
     },
     {
-      "value": "#1668dc",
-      "count": 1
-    },
-    {
       "value": "#f8f8f8",
       "count": 1
     },
@@ -141,6 +137,10 @@
     },
     {
       "value": "#5865F2",
+      "count": 1
+    },
+    {
+      "value": "#999",
       "count": 1
     }
   ],
@@ -239,13 +239,6 @@
       ]
     },
     {
-      "component": "UsageTrendChart",
-      "location": "src/features/AgentUsage/UsageTrendChart.tsx:24",
-      "entries": [
-        "color: #1668dc (line 99)"
-      ]
-    },
-    {
       "component": "CommunityWorkspaceSettings",
       "location": "src/features/CommunityWorkspaceSettings/index.tsx:261",
       "entries": [
@@ -304,7 +297,16 @@
       "entries": [
         "color: #5865F2 (line 90)"
       ]
+    },
+    {
+      "component": "TotalScore",
+      "location": "src/features/MCPPluginDetail/Score/TotalScore.tsx:125",
+      "entries": [
+        "fontSize: 14px (line 155)",
+        "marginBottom: 12px (line 155)",
+        "fontSize: 16px (line 290)"
+      ]
     }
   ],
-  "scanSeconds": 161
+  "scanSeconds": 165
 }

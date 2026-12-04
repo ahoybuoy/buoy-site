@@ -3,18 +3,18 @@
   "owner": "langfuse",
   "name": "langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-  "stars": 38153,
+  "stars": 38215,
   "homepage": "https://langfuse.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "9478048170712d70a49fac2c1f64698a40f77664",
-  "generatedAt": "2026-12-03T08:20:00.399Z",
+  "commit": "57a3e93ef36186bc3dfb0df5f2128c6c356ce19f",
+  "generatedAt": "2026-12-04T15:31:50.931Z",
   "cliVersion": "0.8.26",
-  "score": 94,
+  "score": 95,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 54,
+      "score": 55,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 2848,
+    "componentCount": 2936,
     "tokenCount": 374,
-    "hardcodedValueCount": 79,
+    "hardcodedValueCount": 77,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 79,
+    "totalDriftCount": 77,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -70,13 +70,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 79 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/SimpleMultiSectionViewer.tsx has the most (2)"
+    "Nearly there — just 77 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/SimpleMultiSectionViewer.tsx has the most (2)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 6,
-      "action": "Replace the hardcoded values in 72 of the 79 findings with tokens or scale steps"
+      "points": 5,
+      "action": "Replace the hardcoded values in 70 of the 77 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -87,14 +87,14 @@
     "samples": [
       {
         "file": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowFixed.tsx",
-        "line": 97,
+        "line": 90,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "top: 2px is a 2-3px optical adjustment"
       },
       {
         "file": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowFixed.tsx",
-        "line": 98,
+        "line": 91,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "right: 2px is a 2-3px optical adjustment"
@@ -123,13 +123,13 @@
     ]
   },
   "driftSummary": {
-    "total": 79,
+    "total": 77,
     "critical": 0,
     "warning": 4,
-    "info": 75
+    "info": 73
   },
   "driftByType": {
-    "hardcoded-value": 79
+    "hardcoded-value": 77
   },
   "topColors": [
     {
@@ -201,20 +201,20 @@
       "count": 4
     },
     {
-      "file": "web/src/components/design-system/charts/VisualizationFrame/VisualizationFrame.tsx",
+      "file": "web/src/components/design-system/fields/QueryInput/QueryInput.tsx",
       "count": 4
     },
     {
-      "file": "web/src/components/design-system/fields/QueryInput/QueryInput.tsx",
+      "file": "web/src/features/events/components/outlier-strip/OutlierBarStrip.tsx",
       "count": 4
     }
   ],
   "samples": [
     {
       "component": "Codeblock",
-      "location": "web/src/components/design-system/Codeblock/Codeblock.tsx:113",
+      "location": "web/src/components/design-system/Codeblock/Codeblock.tsx:123",
       "entries": [
-        "fontSize: 0.75rem (line 309)"
+        "fontSize: 0.75rem (line 319)"
       ]
     },
     {
@@ -254,11 +254,11 @@
     },
     {
       "component": "JsonRowFixed",
-      "location": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowFixed.tsx:29",
+      "location": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowFixed.tsx:26",
       "entries": [
-        "paddingLeft: 4px (line 63)",
-        "paddingRight: 4px (line 64)",
-        "fontSize: 9px (line 105)"
+        "paddingLeft: 4px (line 57)",
+        "paddingRight: 4px (line 58)",
+        "fontSize: 9px (line 98)"
       ]
     },
     {
@@ -301,5 +301,5 @@
       ]
     }
   ],
-  "scanSeconds": 84
+  "scanSeconds": 86
 }

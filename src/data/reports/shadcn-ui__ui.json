@@ -3,12 +3,12 @@
   "owner": "shadcn-ui",
   "name": "ui",
   "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-  "stars": 129846,
+  "stars": 129967,
   "homepage": "https://ui.shadcn.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "1a400b50905aa559db929e04877833df2ea83d5f",
-  "generatedAt": "2026-12-03T08:23:28.474Z",
+  "commit": "a3ba5d44947e53034ac124f728e20b3b5b20e53f",
+  "generatedAt": "2026-12-04T15:35:26.566Z",
   "cliVersion": "0.8.26",
   "score": 97,
   "tier": "Great",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 2671,
+    "componentCount": 3097,
     "tokenCount": 416,
-    "hardcodedValueCount": 59,
+    "hardcodedValueCount": 72,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,9 +41,9 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 63,
+    "totalDriftCount": 90,
     "unusedComponentCount": 0,
-    "repeatedPatternCount": 4,
+    "repeatedPatternCount": 18,
     "orphanedComponentCount": 0,
     "semanticMismatchCount": 0,
     "deprecatedPatternCount": 0,
@@ -52,7 +52,7 @@
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
-    "vendoredDriftCount": 22,
+    "vendoredDriftCount": 30,
     "notedCount": 24,
     "worstFile": {
       "path": "apps/v4/components/chart-toolbar.tsx",
@@ -65,14 +65,15 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 37 hardcoded values left to tokenize. apps/v4/components/chart-toolbar.tsx has the most (2)",
-    "22 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "Nearly there — just 42 hardcoded values left to tokenize. apps/v4/components/chart-toolbar.tsx has the most (2)",
+    "30 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code",
+    "18 repeated patterns — extract to shared components"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 3,
-      "action": "Replace the hardcoded values in 31 of the 37 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
+      "action": "Replace the hardcoded values in 35 of the 42 findings with tokens or scale steps, and remove or reuse 18 unused components and repeated patterns"
     }
   ],
   "noted": {
@@ -127,14 +128,14 @@
     ]
   },
   "driftSummary": {
-    "total": 63,
+    "total": 90,
     "critical": 0,
     "warning": 0,
-    "info": 63
+    "info": 90
   },
   "driftByType": {
-    "hardcoded-value": 59,
-    "repeated-pattern": 4
+    "hardcoded-value": 72,
+    "repeated-pattern": 18
   },
   "topColors": [],
   "topSpacing": [
@@ -204,6 +205,13 @@
       "entries": [
         "text-[0.8rem] (line 62)",
         "text-[0.8rem] (line 82)"
+      ]
+    },
+    {
+      "component": "apps/v4/app/(app)/(create)/components/project-form.tsx",
+      "location": "apps/v4/app/(app)/(create)/components/project-form.tsx:820",
+      "entries": [
+        "text-[0.625rem] (line 820)"
       ]
     },
     {
@@ -283,14 +291,7 @@
       "entries": [
         "rounded-[6px] (line 36)"
       ]
-    },
-    {
-      "component": "apps/v4/components/chart-toolbar.tsx",
-      "location": "apps/v4/components/chart-toolbar.tsx:28",
-      "entries": [
-        "text-[13px] (line 28)"
-      ]
     }
   ],
-  "scanSeconds": 47
+  "scanSeconds": 54
 }

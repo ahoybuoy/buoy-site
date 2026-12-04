@@ -3,12 +3,12 @@
   "owner": "LibreChat-AI",
   "name": "LibreChat",
   "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-  "stars": 47778,
+  "stars": 47835,
   "homepage": "https://librechat.ai/",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "bb99552a252732dc4f50f37eff037982c0a7e0ba",
-  "generatedAt": "2026-12-03T08:24:26.791Z",
+  "commit": "7b580c48848bfefd26d5777eb8cd1ca87f8ac9d9",
+  "generatedAt": "2026-12-04T15:36:29.217Z",
   "cliVersion": "0.8.26",
   "score": 96,
   "tier": "Great",
@@ -31,7 +31,7 @@
     }
   },
   "metrics": {
-    "componentCount": 1598,
+    "componentCount": 1730,
     "tokenCount": 607,
     "hardcodedValueCount": 31,
     "unusedTokenCount": 0,
@@ -73,7 +73,7 @@
     {
       "pillar": "valueDiscipline",
       "points": 4,
-      "action": "Replace the hardcoded values in 28 of the 31 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "action": "Replace the hardcoded values in 27 of the 31 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -92,7 +92,7 @@
       },
       {
         "file": "client/src/components/SidePanel/Parameters/DynamicCheckbox.tsx",
-        "line": 78,
+        "line": 79,
         "value": "mt-[0.125rem]",
         "kind": "optical-nudge",
         "reason": "mt-[0.125rem] is a 2-3px optical adjustment"
@@ -102,8 +102,8 @@
   "driftSummary": {
     "total": 32,
     "critical": 0,
-    "warning": 4,
-    "info": 28
+    "warning": 5,
+    "info": 27
   },
   "driftByType": {
     "hardcoded-value": 31,
@@ -117,7 +117,7 @@
     },
     {
       "value": "0.5rem",
-      "count": 6
+      "count": 7
     },
     {
       "value": "0.75em",
@@ -188,23 +188,23 @@
     },
     {
       "component": "FeedbackOptionButton",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:49",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:51",
       "entries": [
-        "size: 1.1875rem (line 64)"
+        "size: 1.1875rem (line 76)"
       ]
     },
     {
       "component": "FeedbackButtons",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:70",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:82",
       "entries": [
-        "size: 1.1875rem (line 161)"
+        "size: 1.1875rem (line 112)"
       ]
     },
     {
       "component": "Feedback",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:229",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:134",
       "entries": [
-        "size: 1.1875rem (line 305)"
+        "size: 1.1875rem (line 211)"
       ]
     },
     {
@@ -268,5 +268,5 @@
       ]
     }
   ],
-  "scanSeconds": 37
+  "scanSeconds": 39
 }

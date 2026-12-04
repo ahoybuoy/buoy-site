@@ -3,18 +3,18 @@
   "owner": "frappe",
   "name": "crm",
   "description": "Fully featured, open source CRM",
-  "stars": 4075,
+  "stars": 4076,
   "homepage": "https://frappe.io/crm",
   "language": "Vue",
   "defaultBranch": "develop",
-  "commit": "c5641670cbe237fb8d9d61c8e5b6c919ae335c69",
-  "generatedAt": "2026-12-03T08:33:38.044Z",
+  "commit": "5a93a63ba5a1c5024a0bf332a531c148545b5f05",
+  "generatedAt": "2026-12-04T15:46:17.101Z",
   "cliVersion": "0.8.26",
-  "score": 82,
+  "score": 83,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 42,
+      "score": 43,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 553,
+    "componentCount": 530,
     "tokenCount": 19,
-    "hardcodedValueCount": 51,
+    "hardcodedValueCount": 45,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 51,
+    "totalDriftCount": 45,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,7 +51,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 2,
+    "highDensityFileCount": 1,
     "vendoredDriftCount": 0,
     "notedCount": 8,
     "topHardcodedColor": {
@@ -59,19 +59,19 @@
       "count": 1
     },
     "worstFile": {
-      "path": "frontend/src/components/Settings/WorkflowAutomations/WorkflowFlow.vue",
-      "issueCount": 4
+      "path": "frontend/src/components/Settings/ThemeSwitcher.vue",
+      "issueCount": 3
     },
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "Nearly there — just 51 hardcoded values left to tokenize. frontend/src/components/Settings/WorkflowAutomations/WorkflowFlow.vue has the most (4)"
+    "Nearly there — just 45 hardcoded values left to tokenize. frontend/src/components/Settings/ThemeSwitcher.vue has the most (3)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 18,
-      "action": "Replace the hardcoded values in 50 of the 51 findings with tokens or scale steps"
+      "points": 17,
+      "action": "Replace the hardcoded values in 44 of the 45 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -82,7 +82,7 @@
     "samples": [
       {
         "file": "frontend/src/components/Controls/Link.vue",
-        "line": 23,
+        "line": 24,
         "value": "px-[2px]",
         "kind": "optical-nudge",
         "reason": "px-[2px] is a 2-3px optical adjustment"
@@ -125,13 +125,13 @@
     ]
   },
   "driftSummary": {
-    "total": 51,
+    "total": 45,
     "critical": 0,
     "warning": 5,
-    "info": 46
+    "info": 40
   },
   "driftByType": {
-    "hardcoded-value": 51
+    "hardcoded-value": 45
   },
   "topColors": [
     {
@@ -170,7 +170,7 @@
   "topSpacing": [
     {
       "value": "7px",
-      "count": 12
+      "count": 11
     },
     {
       "value": "8px",
@@ -178,10 +178,6 @@
     },
     {
       "value": "3px",
-      "count": 6
-    },
-    {
-      "value": "2rem",
       "count": 6
     },
     {
@@ -198,6 +194,10 @@
     },
     {
       "value": "4px",
+      "count": 4
+    },
+    {
+      "value": "10px",
       "count": 4
     }
   ],
@@ -219,10 +219,6 @@
       "count": 12
     },
     {
-      "file": "frontend/src/components/Settings/WorkflowAutomations/WorkflowFlow.vue",
-      "count": 9
-    },
-    {
       "file": "frontend/src/components/Settings/Sla/SlaHolidays.vue",
       "count": 8
     },
@@ -233,6 +229,10 @@
     {
       "file": "frontend/src/components/Settings/Enrichment/EnrichmentSettings.vue",
       "count": 4
+    },
+    {
+      "file": "frontend/src/components/Controls/Grid.vue",
+      "count": 3
     }
   ],
   "samples": [

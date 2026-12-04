@@ -3,12 +3,12 @@
   "owner": "actualbudget",
   "name": "actual",
   "description": "A local-first personal finance app",
-  "stars": 30622,
+  "stars": 30673,
   "homepage": "https://actualbudget.org",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "796e0bcecc7a6a39c821200e971605092431ac6d",
-  "generatedAt": "2026-12-03T08:27:11.780Z",
+  "commit": "e7c032dc707a103c289d111e2849dd54bed08b30",
+  "generatedAt": "2026-12-04T15:39:28.530Z",
   "cliVersion": "0.8.26",
   "score": 91,
   "tier": "Great",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 1366,
+    "componentCount": 1367,
     "tokenCount": 26,
-    "hardcodedValueCount": 62,
+    "hardcodedValueCount": 61,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 62,
+    "totalDriftCount": 61,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -68,14 +68,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 62 hardcoded values left to tokenize. packages/desktop-client/src/components/reports/reports/Summary.tsx has the most (3)",
+    "Nearly there — just 61 hardcoded values left to tokenize. packages/desktop-client/src/components/reports/reports/Summary.tsx has the most (3)",
     "30 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 9,
-      "action": "Replace the hardcoded values in 59 of the 62 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 58 of the 61 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -86,7 +86,7 @@
     "samples": [
       {
         "file": "packages/desktop-client/src/components/autocomplete/Autocomplete.tsx",
-        "line": 695,
+        "line": 703,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "margin: 2px is a 2-3px optical adjustment"
@@ -108,13 +108,13 @@
     ]
   },
   "driftSummary": {
-    "total": 62,
+    "total": 61,
     "critical": 0,
     "warning": 9,
-    "info": 53
+    "info": 52
   },
   "driftByType": {
-    "hardcoded-value": 62
+    "hardcoded-value": 61
   },
   "topColors": [
     {
@@ -156,15 +156,15 @@
       "count": 9
     },
     {
-      "value": "10px",
-      "count": 7
-    },
-    {
       "value": "0.5rem",
       "count": 7
     },
     {
       "value": "1rem",
+      "count": 6
+    },
+    {
+      "value": "10px",
       "count": 6
     },
     {
@@ -176,11 +176,11 @@
       "count": 4
     },
     {
-      "value": "6px",
+      "value": "12px",
       "count": 4
     },
     {
-      "value": "12px",
+      "value": "4rem",
       "count": 4
     }
   ],
@@ -249,14 +249,6 @@
       ]
     },
     {
-      "component": "SharedArrayBufferWarning",
-      "location": "packages/desktop-client/src/components/SharedArrayBufferWarning.tsx:13",
-      "entries": [
-        "marginTop: 10px (line 36)",
-        "marginLeft: 6px (line 54)"
-      ]
-    },
-    {
       "component": "DownloadCard",
       "location": "packages/docs/src/components/DownloadCard.tsx:14",
       "entries": [
@@ -310,7 +302,14 @@
         "fontSize: 10px (line 902)",
         "fontSize: 11px (line 921)"
       ]
+    },
+    {
+      "component": "FieldMapping",
+      "location": "packages/desktop-client/src/components/banksync/FieldMapping.tsx:45",
+      "entries": [
+        "paddingLeft: 10px (line 111)"
+      ]
     }
   ],
-  "scanSeconds": 20
+  "scanSeconds": 23
 }
