@@ -3,12 +3,12 @@
   "owner": "karakeep-app",
   "name": "karakeep",
   "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
-  "stars": 31034,
+  "stars": 31052,
   "homepage": "https://karakeep.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "9a10b1b00679930ba337aa46c68501bebfafa3c3",
-  "generatedAt": "2026-12-04T15:50:15.123Z",
+  "commit": "2e2aa6b5a7a772c56e78f8bbdee84087a9e36c1e",
+  "generatedAt": "2026-12-05T16:23:51.247Z",
   "cliVersion": "0.8.26",
   "score": 77,
   "tier": "Good",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 852,
+    "componentCount": 844,
     "tokenCount": 87,
-    "hardcodedValueCount": 102,
+    "hardcodedValueCount": 101,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 102,
+    "totalDriftCount": 101,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 8,
     "vendoredDriftCount": 2,
-    "notedCount": 23,
+    "notedCount": 22,
     "topHardcodedColor": {
       "value": "#fff",
       "count": 2
@@ -72,21 +72,21 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 100 hardcoded values left to tokenize. apps/landing/src/Pricing.tsx has the most (5)",
+    "Nearly there — just 99 hardcoded values left to tokenize. apps/landing/src/Pricing.tsx has the most (5)",
     "2 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 23,
-      "action": "Replace the hardcoded values in 98 of the 100 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 97 of the 99 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 23,
+    "count": 22,
     "byKind": {
       "optical-nudge": 4,
-      "vendored": 19
+      "vendored": 18
     },
     "samples": [
       {
@@ -134,13 +134,13 @@
     ]
   },
   "driftSummary": {
-    "total": 102,
+    "total": 101,
     "critical": 0,
-    "warning": 20,
+    "warning": 19,
     "info": 82
   },
   "driftByType": {
-    "hardcoded-value": 102
+    "hardcoded-value": 101
   },
   "topColors": [
     {
@@ -194,6 +194,10 @@
       "count": 4
     },
     {
+      "value": "0.25rem",
+      "count": 4
+    },
+    {
       "value": "11px",
       "count": 3
     },
@@ -204,16 +208,12 @@
     {
       "value": "0.5rem",
       "count": 2
-    },
-    {
-      "value": "0.25rem",
-      "count": 2
     }
   ],
   "worstFiles": [
     {
       "file": "docs/src/css/custom.css",
-      "count": 69
+      "count": 73
     },
     {
       "file": "apps/landing/src/Pricing.tsx",
@@ -232,15 +232,15 @@
       "count": 15
     },
     {
-      "file": "apps/web/components/wrapped/WrappedContent.tsx",
-      "count": 15
-    },
-    {
       "file": "apps/landing/src/components/TerminalCard.tsx",
       "count": 10
     },
     {
       "file": "apps/landing/src/components/showcase/RuleCardMockup.tsx",
+      "count": 10
+    },
+    {
+      "file": "apps/landing/src/components/showcase/TagsCardMockup.tsx",
       "count": 10
     }
   ],
@@ -257,13 +257,6 @@
       "location": "apps/mobile/app/test-connection.tsx:17",
       "entries": [
         "color: #34c759 (line 118)"
-      ]
-    },
-    {
-      "component": "CustomHeadersModal",
-      "location": "apps/mobile/components/CustomHeadersModal.tsx:19",
-      "entries": [
-        "color: #ef4444 (line 148)"
       ]
     },
     {
@@ -336,7 +329,14 @@
         "lg:gap-[72px] (line 153)",
         "gap-[18px] (line 154)"
       ]
+    },
+    {
+      "component": "apps/landing/src/Pricing.tsx",
+      "location": "apps/landing/src/Pricing.tsx:37",
+      "entries": [
+        "rounded-[10px] (line 37)"
+      ]
     }
   ],
-  "scanSeconds": 23
+  "scanSeconds": 18
 }
