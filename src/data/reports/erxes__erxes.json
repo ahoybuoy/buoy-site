@@ -3,18 +3,18 @@
   "owner": "erxes",
   "name": "erxes",
   "description": "erxes is an AI-native, source-available enterprise experience OS (XOS) where people work alongside AI assistants, AI agents, and AI employees.",
-  "stars": 4112,
+  "stars": 4114,
   "homepage": "https://erxes.io",
   "language": "TypeScript",
-  "defaultBranch": "main",
-  "commit": "c8021b9273d76e22e786f69e28ed09512251a0d5",
-  "generatedAt": "2026-12-05T16:18:06.591Z",
+  "defaultBranch": "postgre",
+  "commit": "c75b4f132c7f8a0f57f80c947a927b3a48392c8b",
+  "generatedAt": "2026-12-06T16:29:08.896Z",
   "cliVersion": "0.8.26",
-  "score": 91,
+  "score": 100,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 51,
+      "score": 60,
       "max": 60
     },
     "tokenHealth": {
@@ -31,19 +31,19 @@
     }
   },
   "metrics": {
-    "componentCount": 2655,
-    "tokenCount": 472,
-    "hardcodedValueCount": 119,
+    "componentCount": 2529,
+    "tokenCount": 184,
+    "hardcodedValueCount": 4,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 124,
+    "hasDesignSystemLibrary": false,
+    "totalDriftCount": 4,
     "unusedComponentCount": 0,
-    "repeatedPatternCount": 5,
+    "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
     "semanticMismatchCount": 0,
     "deprecatedPatternCount": 0,
@@ -52,79 +52,27 @@
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
-    "vendoredDriftCount": 0,
-    "notedCount": 6,
-    "topHardcodedColor": {
-      "value": "#d9d9d9",
-      "count": 6
-    },
-    "worstFile": {
-      "path": "frontend/core-ui/src/modules/agent/components/Composer.tsx",
-      "issueCount": 2
-    },
+    "vendoredDriftCount": 1,
+    "notedCount": 1,
     "detectedFrameworkNames": [
       "react",
-      "tailwind",
-      "storybook",
-      "radix",
-      "shadcn"
+      "tailwind"
     ]
   },
   "suggestions": [
-    "Nearly there — just 119 hardcoded values left to tokenize. frontend/core-ui/src/modules/agent/components/Composer.tsx has the most (2)"
+    "Nearly there — just 3 hardcoded values left to tokenize",
+    "1 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
-  "pathTo100": [
-    {
-      "pillar": "valueDiscipline",
-      "points": 9,
-      "action": "Replace the hardcoded values in 113 of the 119 findings with tokens or scale steps, and remove or reuse 5 unused components and repeated patterns"
-    }
-  ],
+  "pathTo100": [],
   "noted": {
-    "count": 6,
+    "count": 1,
     "byKind": {
-      "optical-nudge": 4,
-      "vendored": 2
+      "optical-nudge": 1
     },
     "samples": [
       {
-        "file": "apps/posclient-front/components/ui/calendar.tsx",
-        "line": 38,
-        "value": "text-[0.8rem]",
-        "kind": "vendored",
-        "reason": "shadcn/ui component (components.json)"
-      },
-      {
-        "file": "apps/posclient-front/components/ui/drawer.tsx",
-        "line": 46,
-        "value": "rounded-t-[10px]",
-        "kind": "vendored",
-        "reason": "shadcn/ui component (components.json)"
-      },
-      {
-        "file": "apps/posclient-front/styles/globals.css",
-        "line": 326,
-        "value": "3px",
-        "kind": "optical-nudge",
-        "reason": "padding-top: 3px is a 2-3px optical adjustment"
-      },
-      {
-        "file": "apps/posclient-front/styles/globals.css",
-        "line": 327,
-        "value": "3px",
-        "kind": "optical-nudge",
-        "reason": "padding-bottom: 3px is a 2-3px optical adjustment"
-      },
-      {
-        "file": "frontend/core-ui/src/styles.css",
-        "line": 164,
-        "value": "2px",
-        "kind": "optical-nudge",
-        "reason": "padding: 2px is a 2-3px optical adjustment"
-      },
-      {
-        "file": "frontend/core-ui/src/styles.css",
-        "line": 214,
+        "file": "packages/ui/src/modules/blocks/editor.css",
+        "line": 144,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "padding: 2px is a 2-3px optical adjustment"
@@ -132,209 +80,96 @@
     ]
   },
   "driftSummary": {
-    "total": 124,
+    "total": 4,
     "critical": 0,
-    "warning": 6,
-    "info": 118
+    "warning": 1,
+    "info": 3
   },
   "driftByType": {
-    "hardcoded-value": 119,
-    "repeated-pattern": 5
+    "hardcoded-value": 4
   },
-  "topColors": [
+  "topColors": [],
+  "topSpacing": [
     {
-      "value": "#d9d9d9",
-      "count": 24
-    },
-    {
-      "value": "#000",
-      "count": 4
-    },
-    {
-      "value": "#fff",
-      "count": 3
-    },
-    {
-      "value": "rgba(0, 0, 0, 0.15)",
-      "count": 3
-    },
-    {
-      "value": "rgba(0, 0, 0, 0.25)",
+      "value": "4px",
       "count": 2
     },
     {
-      "value": "#f0f0f0",
+      "value": "0.5rem",
       "count": 1
     },
     {
-      "value": "#d7d7d7",
+      "value": "3.75rem",
       "count": 1
     },
     {
-      "value": "rgba(79, 51, 175, 0.4)",
+      "value": "3.25rem",
       "count": 1
-    }
-  ],
-  "topSpacing": [
-    {
-      "value": "10px",
-      "count": 7
     },
     {
-      "value": "7px",
-      "count": 6
+      "value": "36px",
+      "count": 1
     },
     {
       "value": "8px",
-      "count": 5
+      "count": 1
     },
     {
-      "value": "4px",
-      "count": 4
-    },
-    {
-      "value": "3px",
-      "count": 3
-    },
-    {
-      "value": "22px",
-      "count": 3
-    },
-    {
-      "value": "18px",
-      "count": 3
-    },
-    {
-      "value": "14px",
-      "count": 3
+      "value": "2px",
+      "count": 1
     }
   ],
   "worstFiles": [
     {
-      "file": "apps/posclient-front/styles/globals.css",
-      "count": 59
+      "file": "packages/ui/src/modules/blocks/editor.css",
+      "count": 9
     },
     {
-      "file": "frontend/core-ui/src/styles.css",
-      "count": 26
+      "file": "packages/ui/src/components.css",
+      "count": 3
     },
     {
-      "file": "frontend/core-ui/src/modules/broadcast/components/mockup/BroadcastWebNotificationMockup.tsx",
-      "count": 23
+      "file": "packages/ui/src/components/calendar.tsx",
+      "count": 1
     },
     {
-      "file": "frontend/core-ui/src/modules/agent/components/ModelPicker.tsx",
-      "count": 12
-    },
-    {
-      "file": "apps/frontline-widgets/src/app/messenger/components/header.tsx",
-      "count": 8
-    },
-    {
-      "file": "apps/frontline-widgets/src/formstyle.css",
-      "count": 7
-    },
-    {
-      "file": "apps/frontline-widgets/src/knowledgebasestyle.css",
-      "count": 7
-    },
-    {
-      "file": "frontend/core-ui/src/modules/agent/components/Composer.tsx",
-      "count": 6
+      "file": "apps/web/src/styles.css",
+      "count": 1
     }
   ],
   "samples": [
     {
-      "component": "frontend/core-ui/src/modules/agent/artifacts/previews/SpreadsheetPreview.tsx",
-      "location": "frontend/core-ui/src/modules/agent/artifacts/previews/SpreadsheetPreview.tsx:34",
+      "component": "packages/ui/src/components/calendar.tsx",
+      "location": "packages/ui/src/components/calendar.tsx:144",
       "entries": [
-        "text-[13px] (line 34)"
+        "text-[0.8rem] (line 144)"
       ]
     },
     {
-      "component": "frontend/core-ui/src/modules/agent/components/AgentAttachmentCard.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/AgentAttachmentCard.tsx:78",
+      "component": "apps/web/src/styles.css",
+      "location": "apps/web/src/styles.css:114",
       "entries": [
-        "text-[11px] (line 78)"
+        "shadow: 0 0 0 0 transparent (line 114)"
       ]
     },
     {
-      "component": "frontend/core-ui/src/modules/agent/components/AgentMentionPopup.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/AgentMentionPopup.tsx:246",
+      "component": "packages/ui/src/components.css",
+      "location": "packages/ui/src/components.css:9",
       "entries": [
-        "text-[11px] (line 246)"
+        "spacing: 0.5rem (line 9)",
+        "spacing: 3.75rem (line 60)",
+        "spacing: 3.25rem (line 63)"
       ]
     },
     {
-      "component": "frontend/core-ui/src/modules/agent/components/AgentPageContextChip.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/AgentPageContextChip.tsx:28",
+      "component": "packages/ui/src/modules/blocks/editor.css",
+      "location": "packages/ui/src/modules/blocks/editor.css:67",
       "entries": [
-        "text-[11px] (line 28)"
-      ]
-    },
-    {
-      "component": "frontend/core-ui/src/modules/agent/components/AgentReferenceChip.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/AgentReferenceChip.tsx:133",
-      "entries": [
-        "text-[0.92em] (line 133)",
-        "text-[10px] (line 142)"
-      ]
-    },
-    {
-      "component": "frontend/core-ui/src/modules/agent/components/AgentThinkingBlock.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/AgentThinkingBlock.tsx:91",
-      "entries": [
-        "text-[11px] (line 91)"
-      ]
-    },
-    {
-      "component": "frontend/core-ui/src/modules/agent/components/AskUserPrompt.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/AskUserPrompt.tsx:193",
-      "entries": [
-        "text-[11px] (line 193)"
-      ]
-    },
-    {
-      "component": "frontend/core-ui/src/modules/agent/components/AttachedFiles.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/AttachedFiles.tsx:103",
-      "entries": [
-        "text-[11px] (line 103)"
-      ]
-    },
-    {
-      "component": "frontend/core-ui/src/modules/agent/components/ChatPanel.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/ChatPanel.tsx:171",
-      "entries": [
-        "text-[13px] (line 171)",
-        "text-[13px] (line 211)",
-        "text-[13px] (line 294)"
-      ]
-    },
-    {
-      "component": "frontend/core-ui/src/modules/agent/components/Composer.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/Composer.tsx:427",
-      "entries": [
-        "rounded-[22px] (line 427)"
-      ]
-    },
-    {
-      "component": "frontend/core-ui/src/modules/agent/components/Composer.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/Composer.tsx:470",
-      "entries": [
-        "text-[11px] (line 470)",
-        "text-[11px] (line 477)",
-        "text-[11px] (line 483)"
-      ]
-    },
-    {
-      "component": "frontend/core-ui/src/modules/agent/components/MessageList.tsx",
-      "location": "frontend/core-ui/src/modules/agent/components/MessageList.tsx:288",
-      "entries": [
-        "text-[11px] (line 288)",
-        "text-[11px] (line 368)",
-        "text-[11px] (line 387)"
+        "spacing: 36px (line 67)",
+        "spacing: 4px (line 105)",
+        "spacing: 4px (line 122)"
       ]
     }
   ],
-  "scanSeconds": 54
+  "scanSeconds": 32
 }
