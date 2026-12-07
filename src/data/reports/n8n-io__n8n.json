@@ -3,12 +3,12 @@
   "owner": "n8n-io",
   "name": "n8n",
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-  "stars": 213292,
+  "stars": 213410,
   "homepage": "https://n8n.io",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "a6dfac0049baf88b8835ea2a9fa961eb3fcb49aa",
-  "generatedAt": "2026-12-06T16:08:13.742Z",
+  "commit": "317af5e30e32326f317ae58022e70a0fea4dda97",
+  "generatedAt": "2026-12-07T20:15:35.066Z",
   "cliVersion": "0.8.26",
   "score": 68,
   "tier": "Good",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 1503,
+    "componentCount": 1511,
     "tokenCount": 670,
-    "hardcodedValueCount": 228,
+    "hardcodedValueCount": 229,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 234,
+    "totalDriftCount": 235,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 4,
@@ -72,14 +72,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 228 hardcoded values left to tokenize. packages/frontend/editor-ui/src/features/settings/communityNodes/components/ContactAdministratorToInstall.vue has the most (2)",
+    "Nearly there — just 229 hardcoded values left to tokenize. packages/frontend/editor-ui/src/features/settings/communityNodes/components/ContactAdministratorToInstall.vue has the most (2)",
     "2 deprecated patterns — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 30,
-      "action": "Replace the hardcoded values in 225 of the 228 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
+      "action": "Replace the hardcoded values in 226 of the 229 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
     },
     {
       "pillar": "criticalIssues",
@@ -139,14 +139,14 @@
     ]
   },
   "driftSummary": {
-    "total": 234,
+    "total": 235,
     "critical": 0,
-    "warning": 107,
+    "warning": 108,
     "info": 127
   },
   "driftByType": {
     "deprecated-pattern": 2,
-    "hardcoded-value": 228,
+    "hardcoded-value": 229,
     "orphaned-component": 4
   },
   "topColors": [
@@ -185,16 +185,20 @@
   ],
   "topSpacing": [
     {
+      "value": "10px",
+      "count": 35
+    },
+    {
       "value": "5px",
       "count": 35
     },
     {
-      "value": "10px",
-      "count": 34
+      "value": "8px",
+      "count": 25
     },
     {
-      "value": "8px",
-      "count": 24
+      "value": "16px",
+      "count": 15
     },
     {
       "value": "12px",
@@ -205,16 +209,12 @@
       "count": 13
     },
     {
-      "value": "16px",
-      "count": 13
-    },
-    {
       "value": "20px",
       "count": 13
     },
     {
-      "value": "0.5rem",
-      "count": 10
+      "value": "6px",
+      "count": 12
     }
   ],
   "worstFiles": [
@@ -273,6 +273,15 @@
         "spacing: 0.75rem (line 112)",
         "radius: 1rem (line 114)",
         "font weight: 600 (line 121)"
+      ]
+    },
+    {
+      "component": "packages/@n8n/mcp-apps/src/apps/workflow-form/App.vue",
+      "location": "packages/@n8n/mcp-apps/src/apps/workflow-form/App.vue:166",
+      "entries": [
+        "spacing: 16px (line 166)",
+        "font size: 14px (line 169)",
+        "spacing: 16px (line 172)"
       ]
     },
     {
@@ -340,15 +349,7 @@
         "font size: 14px (line 32)",
         "line height: 18px (line 33)"
       ]
-    },
-    {
-      "component": "packages/frontend/@n8n/design-system/src/components/CanvasPill/CanvasPill.vue",
-      "location": "packages/frontend/@n8n/design-system/src/components/CanvasPill/CanvasPill.vue:28",
-      "entries": [
-        "radius: 22px (line 28)",
-        "colour: rgba(65, 66, 68, 0.92) (line 30)"
-      ]
     }
   ],
-  "scanSeconds": 86
+  "scanSeconds": 66
 }

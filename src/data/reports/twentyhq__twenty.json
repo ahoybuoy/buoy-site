@@ -3,12 +3,12 @@
   "owner": "twentyhq",
   "name": "twenty",
   "description": "The open alternative to Salesforce, designed for AI.",
-  "stars": 61941,
+  "stars": 61981,
   "homepage": "https://twenty.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "095a1a897746ea87bed164e9bb413918dc011d8f",
-  "generatedAt": "2026-12-06T16:03:33.437Z",
+  "commit": "dde7ff0f3317b002adcfeb03dd23950b5f12a336",
+  "generatedAt": "2026-12-07T20:11:47.594Z",
   "cliVersion": "0.8.26",
   "score": 99,
   "tier": "Great",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 4780,
+    "componentCount": 4806,
     "tokenCount": 76,
-    "hardcodedValueCount": 17,
+    "hardcodedValueCount": 18,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 17,
+    "totalDriftCount": 18,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -73,13 +73,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 17 hardcoded values left to tokenize"
+    "Nearly there — just 18 hardcoded values left to tokenize"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 1,
-      "action": "Replace the hardcoded values in 6 of the 17 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 6 of the 18 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -98,13 +98,13 @@
     ]
   },
   "driftSummary": {
-    "total": 12,
+    "total": 13,
     "critical": 0,
     "warning": 4,
-    "info": 8
+    "info": 9
   },
   "driftByType": {
-    "hardcoded-value": 12
+    "hardcoded-value": 13
   },
   "topColors": [
     {
@@ -188,16 +188,16 @@
       "count": 2
     },
     {
+      "file": "packages/twenty-front-component-renderer/src/remote/iframe/styles/frontComponentIframe.css",
+      "count": 2
+    },
+    {
       "file": "packages/twenty-front/src/index.css",
       "count": 2
     },
     {
       "file": "packages/twenty-ui/src/testing/ComponentStorybookLayout.module.scss",
       "count": 2
-    },
-    {
-      "file": "packages/twenty-front/src/modules/navigation-menu-item/display/components/NavigationMenuItemIconWithOverlay.tsx",
-      "count": 1
     }
   ],
   "samples": [
@@ -210,9 +210,9 @@
     },
     {
       "component": "NavigationMenuAddSectionButton",
-      "location": "packages/twenty-front/src/modules/navigation-menu-item/edit/components/NavigationMenuAddSectionButton.tsx:72",
+      "location": "packages/twenty-front/src/modules/navigation-menu-item/edit/components/NavigationMenuAddSectionButton.tsx:64",
       "entries": [
-        "size: 12px (line 181)"
+        "size: 12px (line 176)"
       ]
     },
     {
@@ -230,6 +230,14 @@
         "font weight: 300 (line 13)",
         "font weight: 300 (line 38)",
         "font weight: 300 (line 124)"
+      ]
+    },
+    {
+      "component": "packages/twenty-front-component-renderer/src/remote/iframe/styles/frontComponentIframe.css",
+      "location": "packages/twenty-front-component-renderer/src/remote/iframe/styles/frontComponentIframe.css:17",
+      "entries": [
+        "font weight: 500 (line 17)",
+        "font weight: 600 (line 26)"
       ]
     },
     {
@@ -287,15 +295,7 @@
       "entries": [
         "line height: 16px (line 16)"
       ]
-    },
-    {
-      "component": "packages/twenty-ui/src/testing/ComponentStorybookLayout.module.scss",
-      "location": "packages/twenty-ui/src/testing/ComponentStorybookLayout.module.scss:4",
-      "entries": [
-        "radius: 5px (line 4)",
-        "spacing: 20px (line 10)"
-      ]
     }
   ],
-  "scanSeconds": 229
+  "scanSeconds": 183
 }

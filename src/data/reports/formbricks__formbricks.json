@@ -3,18 +3,18 @@
   "owner": "formbricks",
   "name": "formbricks",
   "description": "The Open Source Qualtrics Alternative",
-  "stars": 13343,
+  "stars": 13345,
   "homepage": "https://formbricks.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "e7460bf98ba444c10a2cde2d3a2db3c05c40fc81",
-  "generatedAt": "2026-12-06T16:04:13.424Z",
+  "commit": "4ac6ec58635c170c7642369629d55d686bec4e02",
+  "generatedAt": "2026-12-07T20:12:20.909Z",
   "cliVersion": "0.8.26",
-  "score": 94,
+  "score": 93,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 54,
+      "score": 53,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 382,
+    "componentCount": 383,
     "tokenCount": 296,
-    "hardcodedValueCount": 19,
+    "hardcodedValueCount": 20,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,9 +41,9 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 19,
+    "totalDriftCount": 21,
     "unusedComponentCount": 0,
-    "repeatedPatternCount": 0,
+    "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
     "semanticMismatchCount": 0,
     "deprecatedPatternCount": 0,
@@ -71,14 +71,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 12 hardcoded values left to tokenize",
+    "Nearly there — just 13 hardcoded values left to tokenize",
     "7 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 6,
-      "action": "Replace the hardcoded values in all 12 findings with tokens or scale steps"
+      "points": 7,
+      "action": "Replace the hardcoded values in all 13 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -133,13 +133,14 @@
     ]
   },
   "driftSummary": {
-    "total": 19,
+    "total": 21,
     "critical": 0,
     "warning": 7,
-    "info": 12
+    "info": 14
   },
   "driftByType": {
-    "hardcoded-value": 19
+    "hardcoded-value": 20,
+    "repeated-pattern": 1
   },
   "topColors": [
     {
@@ -253,9 +254,9 @@
     },
     {
       "component": "apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/components/export-modal.tsx",
-      "location": "apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/components/export-modal.tsx:204",
+      "location": "apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/components/export-modal.tsx:206",
       "entries": [
-        "pb-[7px] (line 204)"
+        "pb-[7px] (line 206)"
       ]
     },
     {
@@ -303,6 +304,13 @@
       ]
     },
     {
+      "component": "packages/survey-ui/src/components/general/dropdown-search.tsx",
+      "location": "packages/survey-ui/src/components/general/dropdown-search.tsx:194",
+      "entries": [
+        "max-sm:text-[16px] (line 194)"
+      ]
+    },
+    {
       "component": "packages/survey-ui/src/components/general/image-lightbox.tsx",
       "location": "packages/survey-ui/src/components/general/image-lightbox.tsx:99",
       "entries": [
@@ -311,9 +319,9 @@
     },
     {
       "component": "packages/survey-ui/src/components/general/input.tsx",
-      "location": "packages/survey-ui/src/components/general/input.tsx:43",
+      "location": "packages/survey-ui/src/components/general/input.tsx:45",
       "entries": [
-        "focus-visible:ring-[3px] (line 43)"
+        "focus-visible:ring-[3px] (line 45)"
       ]
     },
     {
@@ -322,14 +330,7 @@
       "entries": [
         "focus-visible:ring-[3px] (line 34)"
       ]
-    },
-    {
-      "component": "packages/survey-ui/src/components/general/textarea.tsx",
-      "location": "packages/survey-ui/src/components/general/textarea.tsx:17",
-      "entries": [
-        "focus-visible:ring-[3px] (line 17)"
-      ]
     }
   ],
-  "scanSeconds": 38
+  "scanSeconds": 28
 }

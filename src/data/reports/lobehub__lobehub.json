@@ -3,12 +3,12 @@
   "owner": "lobehub",
   "name": "lobehub",
   "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-  "stars": 86472,
+  "stars": 86504,
   "homepage": "https://lobehub.com",
   "language": "TypeScript",
   "defaultBranch": "canary",
-  "commit": "ccff42d03528aa187a3b54f89b5736df20cde555",
-  "generatedAt": "2026-12-06T16:40:53.597Z",
+  "commit": "ce81e5c3e139cb8bee73c23d28e741c67b6c7bce",
+  "generatedAt": "2026-12-07T20:41:52.824Z",
   "cliVersion": "0.8.26",
   "score": 95,
   "tier": "Great",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 5388,
+    "componentCount": 5415,
     "tokenCount": 14,
-    "hardcodedValueCount": 35,
+    "hardcodedValueCount": 36,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 2,
@@ -41,7 +41,7 @@
     "colorContrastCount": 2,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 37,
+    "totalDriftCount": 38,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -55,7 +55,7 @@
     "vendoredDriftCount": 0,
     "notedCount": 2,
     "topHardcodedColor": {
-      "value": "#fff",
+      "value": "#000",
       "count": 5
     },
     "worstFile": {
@@ -70,14 +70,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 35 hardcoded values left to tokenize. src/spa/router/authRouter.config.tsx has the most (3)",
+    "Nearly there — just 36 hardcoded values left to tokenize. src/spa/router/authRouter.config.tsx has the most (3)",
     "2 color contrast issues — fix immediately"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 1,
-      "action": "Replace the hardcoded values in 22 of the 35 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 23 of the 36 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -108,22 +108,22 @@
     ]
   },
   "driftSummary": {
-    "total": 25,
+    "total": 26,
     "critical": 2,
-    "warning": 13,
+    "warning": 14,
     "info": 10
   },
   "driftByType": {
-    "hardcoded-value": 23,
+    "hardcoded-value": 24,
     "color-contrast": 2
   },
   "topColors": [
     {
-      "value": "#fff",
-      "count": 4
+      "value": "#000",
+      "count": 5
     },
     {
-      "value": "#000",
+      "value": "#fff",
       "count": 4
     },
     {
@@ -286,9 +286,9 @@
     },
     {
       "component": "TaskDetailBodySkeleton",
-      "location": "src/features/AgentTasks/AgentTaskDetail/TaskDetailSkeleton.tsx:35",
+      "location": "src/features/AgentTasks/AgentTaskDetail/TaskDetailSkeleton.tsx:27",
       "entries": [
-        "padding: 12px (line 89)"
+        "padding: 12px (line 71)"
       ]
     },
     {
@@ -299,21 +299,19 @@
       ]
     },
     {
+      "component": "FeishuCliConnectFlow",
+      "location": "src/features/Connectors/FeishuCliConnect/FeishuCliConnectModal.tsx:55",
+      "entries": [
+        "color: #000 (line 143)"
+      ]
+    },
+    {
       "component": "TraceIdError",
       "location": "src/features/Conversation/Error/TraceIdError.tsx:24",
       "entries": [
         "color: #5865F2 (line 90)"
       ]
-    },
-    {
-      "component": "TotalScore",
-      "location": "src/features/MCPPluginDetail/Score/TotalScore.tsx:125",
-      "entries": [
-        "fontSize: 14px (line 155)",
-        "marginBottom: 12px (line 155)",
-        "fontSize: 16px (line 290)"
-      ]
     }
   ],
-  "scanSeconds": 189
+  "scanSeconds": 155
 }

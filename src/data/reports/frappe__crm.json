@@ -3,18 +3,18 @@
   "owner": "frappe",
   "name": "crm",
   "description": "Fully featured, open source CRM",
-  "stars": 4087,
+  "stars": 4092,
   "homepage": "https://frappe.io/crm",
   "language": "Vue",
   "defaultBranch": "develop",
-  "commit": "80acb8922a2aaab81c3e5bacb2ec3c3547d2eba8",
-  "generatedAt": "2026-12-06T16:32:19.881Z",
+  "commit": "088ca148c34726c5ab1bf7ad138a79f6cd7e5cac",
+  "generatedAt": "2026-12-07T20:34:53.572Z",
   "cliVersion": "0.8.26",
-  "score": 84,
+  "score": 86,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 44,
+      "score": 46,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 542,
+    "componentCount": 549,
     "tokenCount": 19,
-    "hardcodedValueCount": 44,
+    "hardcodedValueCount": 39,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 44,
+    "totalDriftCount": 39,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 1,
     "vendoredDriftCount": 0,
-    "notedCount": 8,
+    "notedCount": 9,
     "topHardcodedColor": {
       "value": "#FF5F57",
       "count": 1
@@ -65,19 +65,19 @@
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "Nearly there — just 44 hardcoded values left to tokenize. frontend/src/components/Settings/ThemeSwitcher.vue has the most (3)"
+    "Nearly there — just 39 hardcoded values left to tokenize. frontend/src/components/Settings/ThemeSwitcher.vue has the most (3)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 16,
-      "action": "Replace the hardcoded values in 43 of the 44 findings with tokens or scale steps"
+      "points": 14,
+      "action": "Replace the hardcoded values in 38 of the 39 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 8,
+    "count": 9,
     "byKind": {
-      "optical-nudge": 8
+      "optical-nudge": 9
     },
     "samples": [
       {
@@ -86,6 +86,13 @@
         "value": "px-[2px]",
         "kind": "optical-nudge",
         "reason": "px-[2px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/src/components/SLASection.vue",
+        "line": 80,
+        "value": "mt-[3px]",
+        "kind": "optical-nudge",
+        "reason": "mt-[3px] is a 2-3px optical adjustment"
       },
       {
         "file": "frontend/src/components/Settings/Settings.vue",
@@ -114,24 +121,17 @@
         "value": "py-[3px]",
         "kind": "optical-nudge",
         "reason": "py-[3px] is a 2-3px optical adjustment"
-      },
-      {
-        "file": "frontend/src/components/Settings/ThemeSwitcher.vue",
-        "line": 143,
-        "value": "py-[3px]",
-        "kind": "optical-nudge",
-        "reason": "py-[3px] is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 44,
+    "total": 39,
     "critical": 0,
     "warning": 5,
-    "info": 39
+    "info": 34
   },
   "driftByType": {
-    "hardcoded-value": 44
+    "hardcoded-value": 39
   },
   "topColors": [
     {
@@ -173,20 +173,16 @@
       "count": 11
     },
     {
-      "value": "8px",
-      "count": 8
+      "value": "3px",
+      "count": 6
     },
     {
-      "value": "3px",
+      "value": "8px",
       "count": 6
     },
     {
       "value": "5px",
       "count": 5
-    },
-    {
-      "value": "22px",
-      "count": 4
     },
     {
       "value": "16px",
@@ -199,6 +195,10 @@
     {
       "value": "10px",
       "count": 4
+    },
+    {
+      "value": "2rem",
+      "count": 3
     }
   ],
   "worstFiles": [
@@ -231,18 +231,11 @@
       "count": 4
     },
     {
-      "file": "frontend/src/components/Settings/Settings.vue",
+      "file": "frontend/src/components/GenericRecord/RecordSummary.vue",
       "count": 3
     }
   ],
   "samples": [
-    {
-      "component": "frontend/src/components/Activities/CommentArea.vue",
-      "location": "frontend/src/components/Activities/CommentArea.vue:31",
-      "entries": [
-        "py-[7.5px] (line 31)"
-      ]
-    },
     {
       "component": "frontend/src/components/Calendar/CalendarEventPanel.vue",
       "location": "frontend/src/components/Calendar/CalendarEventPanel.vue:52",
@@ -298,10 +291,25 @@
     },
     {
       "component": "frontend/src/components/GenericRecord/RecordSummary.vue",
-      "location": "frontend/src/components/GenericRecord/RecordSummary.vue:13",
+      "location": "frontend/src/components/GenericRecord/RecordSummary.vue:14",
       "entries": [
-        "rounded-[10px] (line 13)",
-        "rounded-[10px] (line 30)"
+        "rounded-[10px] (line 14)",
+        "rounded-[10px] (line 31)",
+        "rounded-[10px] (line 53)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/GenericRecord/RecordTimeline.vue",
+      "location": "frontend/src/components/GenericRecord/RecordTimeline.vue:28",
+      "entries": [
+        "sm:[&_.activity-timeline>div]:pl-[13px] (line 28)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/GenericRecord/timeline/TimelineLine.vue",
+      "location": "frontend/src/components/GenericRecord/timeline/TimelineLine.vue:4",
+      "entries": [
+        "ps-[13px] (line 4)"
       ]
     },
     {
@@ -317,14 +325,7 @@
       "entries": [
         "py-[7px] (line 5)"
       ]
-    },
-    {
-      "component": "frontend/src/components/Layouts/SidebarNoticeStack.vue",
-      "location": "frontend/src/components/Layouts/SidebarNoticeStack.vue:18",
-      "entries": [
-        "text-[9px] (line 18)"
-      ]
     }
   ],
-  "scanSeconds": 15
+  "scanSeconds": 12
 }
