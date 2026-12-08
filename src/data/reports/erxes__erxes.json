@@ -7,8 +7,8 @@
   "homepage": "https://erxes.io",
   "language": "TypeScript",
   "defaultBranch": "postgre",
-  "commit": "157bb058ada5d62ce85c709f04bb60c323287ee5",
-  "generatedAt": "2026-12-07T20:32:18.332Z",
+  "commit": "626a46c7b7d00e70f59a81853eff0006f1ea1ea6",
+  "generatedAt": "2026-12-08T19:21:57.819Z",
   "cliVersion": "0.8.26",
   "score": 100,
   "tier": "Great",
@@ -31,8 +31,8 @@
     }
   },
   "metrics": {
-    "componentCount": 2556,
-    "tokenCount": 184,
+    "componentCount": 2581,
+    "tokenCount": 185,
     "hardcodedValueCount": 4,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
@@ -82,13 +82,42 @@
   "driftSummary": {
     "total": 4,
     "critical": 0,
-    "warning": 1,
-    "info": 3
+    "warning": 2,
+    "info": 2
   },
   "driftByType": {
     "hardcoded-value": 4
   },
-  "topColors": [],
+  "topColors": [
+    {
+      "value": "oklch(0.55 0.25 295)",
+      "count": 1
+    },
+    {
+      "value": "oklch(0.6 0.15 220)",
+      "count": 1
+    },
+    {
+      "value": "oklch(0.55 0.22 340)",
+      "count": 1
+    },
+    {
+      "value": "oklch(0.72 0.07 240 / 0.8)",
+      "count": 1
+    },
+    {
+      "value": "oklch(0.7 0.15 355 / 0.75)",
+      "count": 1
+    },
+    {
+      "value": "rgb(255 255 255 / 0.75)",
+      "count": 1
+    },
+    {
+      "value": "oklch(0.82 0.1 355 / 0.8)",
+      "count": 1
+    }
+  ],
   "topSpacing": [
     {
       "value": "4px",
@@ -121,6 +150,10 @@
   ],
   "worstFiles": [
     {
+      "file": "apps/web/src/styles.css",
+      "count": 9
+    },
+    {
       "file": "packages/ui/src/modules/blocks/editor.css",
       "count": 9
     },
@@ -131,25 +164,23 @@
     {
       "file": "packages/ui/src/components/calendar.tsx",
       "count": 1
-    },
-    {
-      "file": "apps/web/src/styles.css",
-      "count": 1
     }
   ],
   "samples": [
     {
       "component": "packages/ui/src/components/calendar.tsx",
-      "location": "packages/ui/src/components/calendar.tsx:144",
+      "location": "packages/ui/src/components/calendar.tsx:145",
       "entries": [
-        "text-[0.8rem] (line 144)"
+        "text-[0.8rem] (line 145)"
       ]
     },
     {
       "component": "apps/web/src/styles.css",
       "location": "apps/web/src/styles.css:114",
       "entries": [
-        "shadow: 0 0 0 0 transparent (line 114)"
+        "shadow: 0 0 0 0 transparent (line 114)",
+        "colour: oklch(0.55 0.25 295) (line 287)",
+        "colour: oklch(0.6 0.15 220) (line 293)"
       ]
     },
     {
@@ -171,5 +202,5 @@
       ]
     }
   ],
-  "scanSeconds": 26
+  "scanSeconds": 21
 }

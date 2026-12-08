@@ -3,12 +3,12 @@
   "owner": "open-webui",
   "name": "open-webui",
   "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-  "stars": 160474,
+  "stars": 160542,
   "homepage": "https://openwebui.com",
   "language": "Svelte",
   "defaultBranch": "main",
-  "commit": "926f826eaef6179c092a936eede6c7363e425975",
-  "generatedAt": "2026-12-07T20:44:24.211Z",
+  "commit": "f8e9e6cef585b4bb83029d717ac4bef47ddb2a28",
+  "generatedAt": "2026-12-08T19:33:24.865Z",
   "cliVersion": "0.8.26",
   "score": 40,
   "tier": "OK",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 776,
+    "componentCount": 831,
     "tokenCount": 84,
-    "hardcodedValueCount": 344,
+    "hardcodedValueCount": 378,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 344,
+    "totalDriftCount": 378,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,31 +51,31 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 10,
+    "highDensityFileCount": 11,
     "vendoredDriftCount": 0,
     "notedCount": 5,
     "topHardcodedColor": {
-      "value": "#4f7a5a",
-      "count": 3
+      "value": "#5e6ad2",
+      "count": 4
     },
     "worstFile": {
-      "path": "src/lib/components/common/DocxPreview.svelte",
+      "path": "src/lib/components/chat/Settings/UsageExportCard.svelte",
       "issueCount": 4
     },
-    "uniqueSpacingValues": 1,
+    "uniqueSpacingValues": 2,
     "detectedFrameworkNames": [
       "svelte",
       "tailwind"
     ]
   },
   "suggestions": [
-    "344 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/lib/components/common/DocxPreview.svelte (4 issues)"
+    "378 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/lib/components/chat/Settings/UsageExportCard.svelte (4 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 343 of the 344 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 376 of the 378 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -100,21 +100,21 @@
       },
       {
         "file": "src/app.css",
-        "line": 739,
+        "line": 748,
         "value": "0.125rem",
         "kind": "optical-nudge",
         "reason": "margin-block: 0.125rem is a 2-3px optical adjustment"
       },
       {
         "file": "src/app.css",
-        "line": 842,
+        "line": 851,
         "value": "0.125rem",
         "kind": "optical-nudge",
         "reason": "padding-left: 0.125rem is a 2-3px optical adjustment"
       },
       {
         "file": "src/app.css",
-        "line": 843,
+        "line": 852,
         "value": "0.125rem",
         "kind": "optical-nudge",
         "reason": "padding-right: 0.125rem is a 2-3px optical adjustment"
@@ -122,34 +122,30 @@
     ]
   },
   "driftSummary": {
-    "total": 344,
+    "total": 378,
     "critical": 0,
     "warning": 27,
-    "info": 317
+    "info": 351
   },
   "driftByType": {
-    "hardcoded-value": 344
+    "hardcoded-value": 378
   },
   "topColors": [
+    {
+      "value": "#7a7a7a",
+      "count": 12
+    },
+    {
+      "value": "#5e6ad2",
+      "count": 6
+    },
     {
       "value": "rgba(128, 128, 128, 0.15)",
       "count": 6
     },
     {
-      "value": "#4f7a5a",
-      "count": 3
-    },
-    {
-      "value": "#8db395",
-      "count": 3
-    },
-    {
-      "value": "#4f6f93",
-      "count": 3
-    },
-    {
-      "value": "#8ba6c6",
-      "count": 3
+      "value": "#919eff",
+      "count": 4
     },
     {
       "value": "#0550ae",
@@ -162,24 +158,28 @@
     {
       "value": "#8b949e",
       "count": 3
+    },
+    {
+      "value": "rgba(59, 130, 246, 0.06)",
+      "count": 3
     }
   ],
   "topSpacing": [
     {
+      "value": "0.375rem",
+      "count": 18
+    },
+    {
       "value": "0.0625rem",
-      "count": 14
+      "count": 15
     },
     {
       "value": "0.3125rem",
-      "count": 12
+      "count": 15
     },
     {
-      "value": "0.375rem",
-      "count": 11
-    },
-    {
-      "value": "1rem",
-      "count": 9
+      "value": "8px",
+      "count": 7
     },
     {
       "value": "0.5rem",
@@ -190,15 +190,23 @@
       "count": 6
     },
     {
-      "value": "8px",
-      "count": 6
+      "value": "12px",
+      "count": 4
     },
     {
-      "value": "11px",
-      "count": 3
+      "value": "1rem",
+      "count": 4
     }
   ],
   "worstFiles": [
+    {
+      "file": "src/lib/components/admin/Users/Groups/Permissions.svelte",
+      "count": 75
+    },
+    {
+      "file": "src/lib/components/chat/Settings/UsageExportCard.svelte",
+      "count": 53
+    },
     {
       "file": "src/app.css",
       "count": 48
@@ -222,17 +230,16 @@
     {
       "file": "src/lib/components/chat/MessageInput/Commands/SlashCommands.svelte",
       "count": 25
-    },
-    {
-      "file": "src/lib/components/chat/Messages/DiffBlock.svelte",
-      "count": 25
-    },
-    {
-      "file": "src/lib/components/chat/MessageInput/InputMenu.svelte",
-      "count": 24
     }
   ],
   "samples": [
+    {
+      "component": "TaskList",
+      "location": "src/lib/components/tasks/TaskList.svelte:1",
+      "entries": [
+        "padding-bottom: 1.5rem (template)"
+      ]
+    },
     {
       "component": "ManageOllama",
       "location": "src/lib/components/admin/Settings/Models/Manage/ManageOllama.svelte:1",
@@ -241,11 +248,27 @@
       ]
     },
     {
-      "component": "src/lib/components/AddMachineModal.svelte",
-      "location": "src/lib/components/AddMachineModal.svelte:682",
+      "component": "src/lib/components/AddConnectionModal.svelte",
+      "location": "src/lib/components/AddConnectionModal.svelte:541",
       "entries": [
-        "text-[0.6875rem] (line 682)",
-        "text-[0.6875rem] (line 737)"
+        "text-[0.6875rem] (line 541)"
+      ]
+    },
+    {
+      "component": "src/lib/components/AddMachineModal.svelte",
+      "location": "src/lib/components/AddMachineModal.svelte:703",
+      "entries": [
+        "text-[0.6875rem] (line 703)",
+        "text-[0.6875rem] (line 758)"
+      ]
+    },
+    {
+      "component": "src/lib/components/AutomationModal.svelte",
+      "location": "src/lib/components/AutomationModal.svelte:285",
+      "entries": [
+        "text-[0.6875rem] (line 285)",
+        "text-[0.6875rem] (line 323)",
+        "text-[0.6875rem] (line 365)"
       ]
     },
     {
@@ -274,6 +297,13 @@
       ]
     },
     {
+      "component": "src/lib/components/UserProfileModal.svelte",
+      "location": "src/lib/components/UserProfileModal.svelte:180",
+      "entries": [
+        "text-[0.8125rem] (line 180)"
+      ]
+    },
+    {
       "component": "src/lib/components/admin/Analytics/ChartLine.svelte",
       "location": "src/lib/components/admin/Analytics/ChartLine.svelte:96",
       "entries": [
@@ -288,7 +318,7 @@
       "entries": [
         "text-[0.6875rem] (line 565)",
         "text-[0.6875rem] (line 800)",
-        "text-[0.6875rem] (line 968)"
+        "text-[0.6875rem] (line 967)"
       ]
     },
     {
@@ -299,43 +329,7 @@
         "text-[0.6875rem] (line 297)",
         "text-[0.6875rem] (line 359)"
       ]
-    },
-    {
-      "component": "src/lib/components/admin/Analytics/SessionExplorer.svelte",
-      "location": "src/lib/components/admin/Analytics/SessionExplorer.svelte:259",
-      "entries": [
-        "text-[0.6875rem] (line 259)",
-        "text-[0.6875rem] (line 311)",
-        "text-[0.6875rem] (line 401)"
-      ]
-    },
-    {
-      "component": "src/lib/components/admin/Analytics/SessionSignals.svelte",
-      "location": "src/lib/components/admin/Analytics/SessionSignals.svelte:32",
-      "entries": [
-        "text-[0.6875rem] (line 32)",
-        "text-[0.6875rem] (line 46)",
-        "text-[0.6875rem] (line 68)"
-      ]
-    },
-    {
-      "component": "src/lib/components/admin/Analytics/SessionUsageChart.svelte",
-      "location": "src/lib/components/admin/Analytics/SessionUsageChart.svelte:67",
-      "entries": [
-        "text-[0.6875rem] (line 67)",
-        "text-[0.6875rem] (line 90)",
-        "text-[0.6875rem] (line 121)"
-      ]
-    },
-    {
-      "component": "src/lib/components/admin/Analytics/SessionWaterfall.svelte",
-      "location": "src/lib/components/admin/Analytics/SessionWaterfall.svelte:47",
-      "entries": [
-        "text-[0.6875rem] (line 47)",
-        "text-[0.625rem] (line 67)",
-        "text-[0.6875rem] (line 85)"
-      ]
     }
   ],
-  "scanSeconds": 21
+  "scanSeconds": 22
 }
