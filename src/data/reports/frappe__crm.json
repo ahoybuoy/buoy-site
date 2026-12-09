@@ -3,12 +3,12 @@
   "owner": "frappe",
   "name": "crm",
   "description": "Fully featured, open source CRM",
-  "stars": 4100,
+  "stars": 4107,
   "homepage": "https://frappe.io/crm",
   "language": "Vue",
   "defaultBranch": "develop",
-  "commit": "23a06cf650c508d704701b557cc226946ec9b90e",
-  "generatedAt": "2026-12-08T19:24:27.479Z",
+  "commit": "966ffb0b52acd099b2e71f1b6a4789aafc1e509f",
+  "generatedAt": "2026-12-09T21:57:25.790Z",
   "cliVersion": "0.8.26",
   "score": 85,
   "tier": "Great",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 551,
+    "componentCount": 558,
     "tokenCount": 19,
-    "hardcodedValueCount": 40,
+    "hardcodedValueCount": 42,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 40,
+    "totalDriftCount": 42,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -65,13 +65,13 @@
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "Nearly there — just 40 hardcoded values left to tokenize. frontend/src/components/Settings/ThemeSwitcher.vue has the most (3)"
+    "Nearly there — just 42 hardcoded values left to tokenize. frontend/src/components/Settings/ThemeSwitcher.vue has the most (3)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 15,
-      "action": "Replace the hardcoded values in 39 of the 40 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 41 of the 42 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -89,14 +89,14 @@
       },
       {
         "file": "frontend/src/components/SLASection.vue",
-        "line": 80,
+        "line": 89,
         "value": "mt-[3px]",
         "kind": "optical-nudge",
         "reason": "mt-[3px] is a 2-3px optical adjustment"
       },
       {
         "file": "frontend/src/components/Settings/Settings.vue",
-        "line": 22,
+        "line": 23,
         "value": "my-[3px]",
         "kind": "optical-nudge",
         "reason": "my-[3px] is a 2-3px optical adjustment"
@@ -125,13 +125,13 @@
     ]
   },
   "driftSummary": {
-    "total": 40,
+    "total": 42,
     "critical": 0,
-    "warning": 5,
-    "info": 35
+    "warning": 4,
+    "info": 38
   },
   "driftByType": {
-    "hardcoded-value": 40
+    "hardcoded-value": 42
   },
   "topColors": [
     {
@@ -155,15 +155,15 @@
       "count": 3
     },
     {
-      "value": "rgb(237, 237, 237)",
-      "count": 2
-    },
-    {
       "value": "#171717",
       "count": 2
     },
     {
       "value": "oklch(0.967 0.045 91.733)",
+      "count": 1
+    },
+    {
+      "value": "#c5c2c2",
       "count": 1
     }
   ],
@@ -238,20 +238,20 @@
   "samples": [
     {
       "component": "frontend/src/components/Calendar/CalendarEventPanel.vue",
-      "location": "frontend/src/components/Calendar/CalendarEventPanel.vue:52",
+      "location": "frontend/src/components/Calendar/CalendarEventPanel.vue:56",
       "entries": [
-        "my-[5px] (line 52)",
-        "gap-[3px] (line 57)",
-        "py-[7px] (line 347)"
+        "my-[5px] (line 56)",
+        "gap-[3px] (line 61)",
+        "py-[7px] (line 355)"
       ]
     },
     {
       "component": "frontend/src/components/Calendar/CalendarEventPanel.vue",
-      "location": "frontend/src/components/Calendar/CalendarEventPanel.vue:187",
+      "location": "frontend/src/components/Calendar/CalendarEventPanel.vue:191",
       "entries": [
-        "text-[8px] (line 187)",
-        "text-[8px] (line 236)",
-        "leading-[1.13rem] (line 429)"
+        "text-[8px] (line 191)",
+        "text-[8px] (line 240)",
+        "leading-[1.13rem] (line 437)"
       ]
     },
     {
@@ -327,5 +327,5 @@
       ]
     }
   ],
-  "scanSeconds": 11
+  "scanSeconds": 10
 }

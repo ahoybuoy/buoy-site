@@ -3,12 +3,12 @@
   "owner": "formbricks",
   "name": "formbricks",
   "description": "The Open Source Qualtrics Alternative",
-  "stars": 13345,
+  "stars": 13351,
   "homepage": "https://formbricks.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "464a1c0f0ae68b79b8bff6bc2706801f79dba50e",
-  "generatedAt": "2026-12-08T19:04:15.221Z",
+  "commit": "0e0c31161f1166c5cc57db495007f80c4c904253",
+  "generatedAt": "2026-12-09T21:38:54.954Z",
   "cliVersion": "0.8.26",
   "score": 93,
   "tier": "Great",
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 384,
+    "componentCount": 389,
     "tokenCount": 296,
-    "hardcodedValueCount": 20,
+    "hardcodedValueCount": 21,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 21,
+    "totalDriftCount": 22,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -71,14 +71,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 13 hardcoded values left to tokenize",
+    "Nearly there — just 14 hardcoded values left to tokenize",
     "7 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 7,
-      "action": "Replace the hardcoded values in all 13 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "action": "Replace the hardcoded values in all 14 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -133,13 +133,13 @@
     ]
   },
   "driftSummary": {
-    "total": 21,
+    "total": 22,
     "critical": 0,
     "warning": 7,
-    "info": 14
+    "info": 15
   },
   "driftByType": {
-    "hardcoded-value": 20,
+    "hardcoded-value": 21,
     "repeated-pattern": 1
   },
   "topColors": [
@@ -304,6 +304,13 @@
       ]
     },
     {
+      "component": "packages/survey-ui/src/components/general/date-dropdowns.tsx",
+      "location": "packages/survey-ui/src/components/general/date-dropdowns.tsx:94",
+      "entries": [
+        "focus-visible:ring-[3px] (line 94)"
+      ]
+    },
+    {
       "component": "packages/survey-ui/src/components/general/dropdown-search.tsx",
       "location": "packages/survey-ui/src/components/general/dropdown-search.tsx:194",
       "entries": [
@@ -323,14 +330,7 @@
       "entries": [
         "focus-visible:ring-[3px] (line 45)"
       ]
-    },
-    {
-      "component": "packages/survey-ui/src/components/general/radio-group.tsx",
-      "location": "packages/survey-ui/src/components/general/radio-group.tsx:34",
-      "entries": [
-        "focus-visible:ring-[3px] (line 34)"
-      ]
     }
   ],
-  "scanSeconds": 25
+  "scanSeconds": 26
 }
