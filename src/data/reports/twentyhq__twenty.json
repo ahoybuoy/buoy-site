@@ -3,13 +3,13 @@
   "owner": "twentyhq",
   "name": "twenty",
   "description": "The open alternative to Salesforce, designed for AI.",
-  "stars": 60878,
+  "stars": 62074,
   "homepage": "https://twenty.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "5eab529876cc8bc0cf8cea9eacf939c177a0c33e",
-  "generatedAt": "2026-11-13T14:56:39.194Z",
-  "cliVersion": "0.8.23",
+  "commit": "cb9ff9029581e9444d178e3e0aa4716e7479fb51",
+  "generatedAt": "2026-12-09T21:38:28.084Z",
+  "cliVersion": "0.8.26",
   "score": 99,
   "tier": "Great",
   "pillars": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 4562,
+    "componentCount": 4841,
     "tokenCount": 76,
-    "hardcodedValueCount": 19,
+    "hardcodedValueCount": 18,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 19,
+    "totalDriftCount": 18,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -56,7 +56,7 @@
     "notedCount": 1,
     "topHardcodedColor": {
       "value": "#f0f9ff",
-      "count": 2
+      "count": 1
     },
     "worstFile": {
       "path": "packages/twenty-front/src/modules/navigation-menu-item/display/components/NavigationMenuItemIconWithOverlay.tsx",
@@ -73,13 +73,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 19 hardcoded values left to tokenize"
+    "Nearly there — just 18 hardcoded values left to tokenize"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 1,
-      "action": "Replace the hardcoded values in 8 of the 19 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 6 of the 18 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -98,13 +98,13 @@
     ]
   },
   "driftSummary": {
-    "total": 14,
+    "total": 13,
     "critical": 0,
     "warning": 4,
-    "info": 10
+    "info": 9
   },
   "driftByType": {
-    "hardcoded-value": 14
+    "hardcoded-value": 13
   },
   "topColors": [
     {
@@ -142,24 +142,24 @@
   ],
   "topSpacing": [
     {
+      "value": "2px",
+      "count": 3
+    },
+    {
       "value": "8px",
       "count": 3
+    },
+    {
+      "value": "12px",
+      "count": 2
     },
     {
       "value": "3rem",
       "count": 2
     },
     {
-      "value": "2px",
-      "count": 2
-    },
-    {
       "value": "4px",
       "count": 2
-    },
-    {
-      "value": "12px",
-      "count": 1
     },
     {
       "value": "20px",
@@ -169,15 +169,11 @@
   "worstFiles": [
     {
       "file": "packages/twenty-front/src/modules/salesfarce/styles/salesfarce-retro.css",
-      "count": 111
+      "count": 110
     },
     {
       "file": "packages/twenty-docs/custom.css",
       "count": 26
-    },
-    {
-      "file": "packages/twenty-companion/src/renderer/style.css",
-      "count": 9
     },
     {
       "file": "packages/twenty-ui/src/primitives/data-display/Avatar/Avatar.module.scss",
@@ -188,7 +184,11 @@
       "count": 5
     },
     {
-      "file": "packages/twenty-companion/src/renderer/components/OnboardingText.module.scss",
+      "file": "packages/twenty-front-component-renderer/src/remote/iframe/styles/frontComponentIframe.css",
+      "count": 4
+    },
+    {
+      "file": "packages/twenty-companion/src/renderer/style.css",
       "count": 2
     },
     {
@@ -196,7 +196,7 @@
       "count": 2
     },
     {
-      "file": "packages/twenty-ui/src/components/feedback/Callout/Callout.module.scss",
+      "file": "packages/twenty-ui/src/testing/ComponentStorybookLayout.module.scss",
       "count": 2
     }
   ],
@@ -209,11 +209,10 @@
       ]
     },
     {
-      "component": "packages/twenty-companion/src/renderer/components/OnboardingText.module.scss",
-      "location": "packages/twenty-companion/src/renderer/components/OnboardingText.module.scss:6",
+      "component": "NavigationMenuAddSectionButton",
+      "location": "packages/twenty-front/src/modules/navigation-menu-item/edit/components/NavigationMenuAddSectionButton.tsx:62",
       "entries": [
-        "line height: 1.2 (line 6)",
-        "line height: 1.4 (line 14)"
+        "size: 12px (line 168)"
       ]
     },
     {
@@ -221,8 +220,7 @@
       "location": "packages/twenty-companion/src/renderer/style.css:6",
       "entries": [
         "font size: 13px (line 6)",
-        "line height: 1.45 (line 8)",
-        "line height: 1.6 (line 33)"
+        "letter spacing: -0.3px (line 50)"
       ]
     },
     {
@@ -232,6 +230,15 @@
         "font weight: 300 (line 13)",
         "font weight: 300 (line 38)",
         "font weight: 300 (line 124)"
+      ]
+    },
+    {
+      "component": "packages/twenty-front-component-renderer/src/remote/iframe/styles/frontComponentIframe.css",
+      "location": "packages/twenty-front-component-renderer/src/remote/iframe/styles/frontComponentIframe.css:17",
+      "entries": [
+        "font weight: 500 (line 17)",
+        "font weight: 600 (line 26)",
+        "font size: 13px (line 33)"
       ]
     },
     {
@@ -261,26 +268,17 @@
       ]
     },
     {
-      "component": "packages/twenty-ui/src/components/feedback/Callout/Callout.module.scss",
-      "location": "packages/twenty-ui/src/components/feedback/Callout/Callout.module.scss:74",
+      "component": "packages/twenty-ui/src/components/charts/internal/components/ChartTooltip.module.scss",
+      "location": "packages/twenty-ui/src/components/charts/internal/components/ChartTooltip.module.scss:10",
       "entries": [
-        "line height: 1.4 (line 74)",
-        "line height: 1.4 (line 101)"
+        "spacing: 2px (line 10)"
       ]
     },
     {
       "component": "packages/twenty-ui/src/components/input/SegmentedControl/SegmentedControl.module.scss",
       "location": "packages/twenty-ui/src/components/input/SegmentedControl/SegmentedControl.module.scss:10",
       "entries": [
-        "spacing: 2px (line 10)",
-        "line height: 1.4 (line 79)"
-      ]
-    },
-    {
-      "component": "packages/twenty-ui/src/components/layout/LabeledSeparator/LabeledSeparator.module.scss",
-      "location": "packages/twenty-ui/src/components/layout/LabeledSeparator/LabeledSeparator.module.scss:39",
-      "entries": [
-        "line height: 1.4 (line 39)"
+        "spacing: 2px (line 10)"
       ]
     },
     {
@@ -300,5 +298,5 @@
       ]
     }
   ],
-  "scanSeconds": 181
+  "scanSeconds": 148
 }

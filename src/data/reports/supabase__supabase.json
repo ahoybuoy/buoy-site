@@ -3,13 +3,13 @@
   "owner": "supabase",
   "name": "supabase",
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-  "stars": 114970,
+  "stars": 115940,
   "homepage": "https://supabase.com",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "e59bf8de78f4fc4abd17e53cf6eb6d0703c54d9d",
-  "generatedAt": "2026-11-13T14:51:22.267Z",
-  "cliVersion": "0.8.23",
+  "commit": "efe05ab012adce3b54fc772b7fa957afbaa9cfae",
+  "generatedAt": "2026-12-09T21:34:07.208Z",
+  "cliVersion": "0.8.26",
   "score": 87,
   "tier": "Great",
   "pillars": {
@@ -31,8 +31,8 @@
     }
   },
   "metrics": {
-    "componentCount": 4965,
-    "tokenCount": 1130,
+    "componentCount": 5134,
+    "tokenCount": 1134,
     "hardcodedValueCount": 279,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
@@ -41,12 +41,12 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 288,
+    "totalDriftCount": 287,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 7,
     "orphanedComponentCount": 0,
     "semanticMismatchCount": 0,
-    "deprecatedPatternCount": 2,
+    "deprecatedPatternCount": 1,
     "orphanedTokenCount": 0,
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
@@ -62,7 +62,7 @@
       "path": "apps/studio/components/interfaces/Database/Policies/PolicyEditorPanel/LockedQuerySection.tsx",
       "issueCount": 3
     },
-    "uniqueSpacingValues": 5,
+    "uniqueSpacingValues": 6,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -76,7 +76,7 @@
     "Nearly there — just 277 hardcoded values left to tokenize. apps/studio/components/interfaces/Database/Policies/PolicyEditorPanel/LockedQuerySection.tsx has the most (3)",
     "2 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code",
     "7 repeated patterns — extract to shared components",
-    "2 deprecated patterns — migrate to current API"
+    "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
@@ -87,7 +87,7 @@
     {
       "pillar": "criticalIssues",
       "points": 2,
-      "action": "Migrate 2 deprecated patterns"
+      "action": "Migrate 1 deprecated pattern"
     }
   ],
   "noted": {
@@ -142,13 +142,13 @@
     ]
   },
   "driftSummary": {
-    "total": 285,
+    "total": 284,
     "critical": 0,
-    "warning": 67,
-    "info": 218
+    "warning": 65,
+    "info": 219
   },
   "driftByType": {
-    "deprecated-pattern": 2,
+    "deprecated-pattern": 1,
     "hardcoded-value": 276,
     "repeated-pattern": 7
   },
@@ -200,16 +200,16 @@
       "count": 8
     },
     {
-      "value": "4px",
-      "count": 7
-    },
-    {
       "value": "1rem",
       "count": 6
     },
     {
-      "value": "5px",
+      "value": "4px",
       "count": 6
+    },
+    {
+      "value": "5px",
+      "count": 5
     },
     {
       "value": "18px",
@@ -243,7 +243,7 @@
     },
     {
       "file": "apps/docs/styles/Home.module.css",
-      "count": 21
+      "count": 18
     },
     {
       "file": "apps/www/components/LaunchWeek/8/Releases/index.tsx",
@@ -251,7 +251,7 @@
     },
     {
       "file": "apps/www/styles/globals.css",
-      "count": 17
+      "count": 16
     }
   ],
   "samples": [
@@ -265,34 +265,41 @@
     },
     {
       "component": "CustomerStoriesSection",
-      "location": "apps/www/app/(home)/_components/CustomerStoriesSection.tsx:125",
+      "location": "apps/www/app/(home)/_components/CustomerStoriesSection.tsx:126",
       "entries": [
-        "color: #111 (line 177)",
-        "color: #888 (line 183)",
-        "color: rgba(255,255,255,0.6) (line 183)"
+        "color: #111 (line 179)",
+        "color: #888 (line 185)",
+        "color: rgba(255,255,255,0.6) (line 185)"
       ]
     },
     {
       "component": "FrameworksSectionClient",
-      "location": "apps/www/app/(home)/_components/FrameworksSectionClient.tsx:20",
+      "location": "apps/www/app/(home)/_components/FrameworksSectionClient.tsx:21",
       "entries": [
-        "fontSize: 0.8125rem (line 128)"
+        "fontSize: 0.8125rem (line 137)"
+      ]
+    },
+    {
+      "component": "NotFoundPage",
+      "location": "apps/studio/components/interfaces/App/NotFoundPage.tsx:8",
+      "entries": [
+        "fontSize: 28rem (line 45)"
       ]
     },
     {
       "component": "DiscordCTACard",
-      "location": "apps/studio/components/interfaces/Support/DiscordCTACard.tsx:15",
+      "location": "apps/studio/components/interfaces/Support/DiscordCTACard.tsx:14",
       "entries": [
-        "background: #404EED (line 36)",
-        "color: #404EED (line 72)"
+        "background: #404EED (line 35)",
+        "color: #404EED (line 74)"
       ]
     },
     {
       "component": "HelpPanel",
-      "location": "apps/studio/components/ui/HelpPanel/HelpPanel.tsx:23",
+      "location": "apps/studio/components/ui/HelpPanel/HelpPanel.tsx:22",
       "entries": [
-        "background: #404EED (line 105)",
-        "color: #404EED (line 128)"
+        "background: #404EED (line 103)",
+        "color: #404EED (line 122)"
       ]
     },
     {
@@ -336,14 +343,7 @@
       "entries": [
         "fontSize: 0.8125rem (line 147)"
       ]
-    },
-    {
-      "component": "PermissionsSectionClient",
-      "location": "apps/www/app/(products)/storage/_components/PermissionsSectionClient.tsx:17",
-      "entries": [
-        "fontSize: 0.8125rem (line 145)"
-      ]
     }
   ],
-  "scanSeconds": 153
+  "scanSeconds": 124
 }

@@ -2,14 +2,14 @@
   "repo": "LibreChat-AI/LibreChat",
   "owner": "LibreChat-AI",
   "name": "LibreChat",
-  "description": "Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active",
-  "stars": 47089,
+  "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+  "stars": 48031,
   "homepage": "https://librechat.ai/",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "2e6b23cb08b99b2b682ad83d92148c64e40e53f7",
-  "generatedAt": "2026-11-13T15:09:52.482Z",
-  "cliVersion": "0.8.23",
+  "commit": "5ced58ed657d322aa3809b69e16ab506de921392",
+  "generatedAt": "2026-12-09T21:50:03.798Z",
+  "cliVersion": "0.8.26",
   "score": 96,
   "tier": "Great",
   "pillars": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 1430,
-    "tokenCount": 638,
-    "hardcodedValueCount": 29,
+    "componentCount": 1759,
+    "tokenCount": 607,
+    "hardcodedValueCount": 34,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 30,
+    "totalDriftCount": 35,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -67,13 +67,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 29 hardcoded values left to tokenize. packages/chat/src/components/messages/Feedback.tsx has the most (3)"
+    "Nearly there — just 34 hardcoded values left to tokenize. packages/chat/src/components/messages/Feedback.tsx has the most (3)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 4,
-      "action": "Replace the hardcoded values in 26 of the 29 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "action": "Replace the hardcoded values in 30 of the 34 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -85,14 +85,14 @@
     "samples": [
       {
         "file": "client/src/style.css",
-        "line": 17,
+        "line": 20,
         "value": "v3 used gray-200, v4 uses currentColor.",
         "kind": "explained",
         "reason": "Tailwind v4 changed two preflight defaults this app was built against. Each rule below restores the v3 default rather t…"
       },
       {
         "file": "client/src/components/SidePanel/Parameters/DynamicCheckbox.tsx",
-        "line": 78,
+        "line": 79,
         "value": "mt-[0.125rem]",
         "kind": "optical-nudge",
         "reason": "mt-[0.125rem] is a 2-3px optical adjustment"
@@ -100,13 +100,13 @@
     ]
   },
   "driftSummary": {
-    "total": 30,
+    "total": 35,
     "critical": 0,
-    "warning": 3,
-    "info": 27
+    "warning": 7,
+    "info": 28
   },
   "driftByType": {
-    "hardcoded-value": 29,
+    "hardcoded-value": 34,
     "repeated-pattern": 1
   },
   "topColors": [],
@@ -116,11 +116,11 @@
       "count": 8
     },
     {
-      "value": "0.75em",
-      "count": 6
+      "value": "0.5rem",
+      "count": 7
     },
     {
-      "value": "0.5rem",
+      "value": "0.75em",
       "count": 6
     },
     {
@@ -136,22 +136,26 @@
       "count": 5
     },
     {
-      "value": "0.8em",
+      "value": "1.125rem",
       "count": 4
     },
     {
-      "value": "0.5714286em",
+      "value": "1em",
       "count": 4
     }
   ],
   "worstFiles": [
     {
+      "file": "packages/client/src/theme/prose.css",
+      "count": 91
+    },
+    {
       "file": "client/src/style.css",
-      "count": 124
+      "count": 15
     },
     {
       "file": "packages/client/src/theme/fonts.css",
-      "count": 5
+      "count": 7
     },
     {
       "file": "client/src/components/Nav/KeyboardShortcutsDialog.tsx",
@@ -162,20 +166,16 @@
       "count": 4
     },
     {
+      "file": "packages/client/src/theme/syntax.css",
+      "count": 4
+    },
+    {
       "file": "packages/chat/src/components/messages/Feedback.tsx",
       "count": 3
     },
     {
       "file": "client/src/components/Nav/ShortcutRecorder.tsx",
       "count": 3
-    },
-    {
-      "file": "client/src/components/Tools/ToolItem.tsx",
-      "count": 3
-    },
-    {
-      "file": "packages/chat/src/components/parts/ActionButton.tsx",
-      "count": 2
     }
   ],
   "samples": [
@@ -183,42 +183,43 @@
       "component": "RunCode",
       "location": "client/src/components/Messages/Content/RunCode.tsx:23",
       "entries": [
-        "size: 1.125rem (line 125)"
+        "size: 1.125rem (line 129)"
       ]
     },
     {
       "component": "FeedbackOptionButton",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:47",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:51",
       "entries": [
-        "size: 1.1875rem (line 62)"
+        "size: 1.1875rem (line 76)"
       ]
     },
     {
       "component": "FeedbackButtons",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:68",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:82",
       "entries": [
-        "size: 1.1875rem (line 151)"
+        "size: 1.1875rem (line 112)"
       ]
     },
     {
       "component": "Feedback",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:211",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:134",
       "entries": [
-        "size: 1.1875rem (line 281)"
-      ]
-    },
-    {
-      "component": "HoverButtons",
-      "location": "packages/chat/src/components/messages/HoverButtons.tsx:89",
-      "entries": [
-        "size: 1.1875rem (line 221)"
+        "size: 1.1875rem (line 211)"
       ]
     },
     {
       "component": "MinimalHoverButtons",
-      "location": "packages/chat/src/components/messages/MinimalHoverButtons.tsx:16",
+      "location": "packages/chat/src/components/messages/MinimalHoverButtons.tsx:17",
       "entries": [
-        "size: 1.1875rem (line 43)"
+        "size: 1.1875rem (line 45)",
+        "size: 1.125rem (line 59)"
+      ]
+    },
+    {
+      "component": "Options",
+      "location": "packages/chat/src/components/messages/Options.tsx:15",
+      "entries": [
+        "size: 1.1875rem (line 51)"
       ]
     },
     {
@@ -233,28 +234,28 @@
       "component": "MermaidDialog",
       "location": "client/src/components/Messages/Content/Mermaid/MermaidDialog.tsx:31",
       "entries": [
-        "size: 1.125rem (line 119)"
+        "size: 1.125rem (line 126)"
       ]
     },
     {
       "component": "client/src/components/Artifacts/Artifacts.tsx",
-      "location": "client/src/components/Artifacts/Artifacts.tsx:487",
+      "location": "client/src/components/Artifacts/Artifacts.tsx:569",
       "entries": [
-        "rounded-t-[20px] (line 487)"
+        "rounded-t-[20px] (line 569)"
       ]
     },
     {
       "component": "client/src/components/Artifacts/Artifacts.tsx",
-      "location": "client/src/components/Artifacts/Artifacts.tsx:486",
+      "location": "client/src/components/Artifacts/Artifacts.tsx:566",
       "entries": [
-        "shadow-[0_-10px_60px_rgba(0,0,0,0.35)] (line 486)"
+        "shadow-[0_-10px_60px_rgba(0,0,0,0.35)] (line 566)"
       ]
     },
     {
-      "component": "client/src/components/Chat/Messages/Content/MessageContent.tsx",
-      "location": "client/src/components/Chat/Messages/Content/MessageContent.tsx:28",
+      "component": "client/src/components/Chat/Session/Row.tsx",
+      "location": "client/src/components/Chat/Session/Row.tsx:204",
       "entries": [
-        "mb-[0.625rem] (line 28)"
+        "ms-[2.125rem] (line 204)"
       ]
     },
     {

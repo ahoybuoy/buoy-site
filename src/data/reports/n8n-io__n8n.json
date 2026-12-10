@@ -3,18 +3,18 @@
   "owner": "n8n-io",
   "name": "n8n",
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-  "stars": 210379,
+  "stars": 213584,
   "homepage": "https://n8n.io",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "d1c82f89374915df2e2b7816c5b1f4275e8206dc",
-  "generatedAt": "2026-11-13T15:00:14.053Z",
-  "cliVersion": "0.8.23",
-  "score": 62,
+  "commit": "68c19ba333c6b561173831e0bea53d7a811e0676",
+  "generatedAt": "2026-12-09T21:41:29.616Z",
+  "cliVersion": "0.8.26",
+  "score": 68,
   "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 24,
+      "score": 30,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 1422,
-    "tokenCount": 669,
-    "hardcodedValueCount": 254,
+    "componentCount": 1522,
+    "tokenCount": 672,
+    "hardcodedValueCount": 228,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 260,
+    "totalDriftCount": 234,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 4,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
-    "notedCount": 35,
+    "notedCount": 33,
     "topHardcodedColor": {
       "value": "#fff",
       "count": 2
@@ -72,14 +72,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 254 hardcoded values left to tokenize. packages/frontend/editor-ui/src/features/settings/communityNodes/components/ContactAdministratorToInstall.vue has the most (2)",
+    "Nearly there — just 228 hardcoded values left to tokenize. packages/frontend/editor-ui/src/features/settings/communityNodes/components/ContactAdministratorToInstall.vue has the most (2)",
     "2 deprecated patterns — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 36,
-      "action": "Replace the hardcoded values in 251 of the 254 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
+      "points": 30,
+      "action": "Replace the hardcoded values in 225 of the 228 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
     },
     {
       "pillar": "criticalIssues",
@@ -88,10 +88,10 @@
     }
   ],
   "noted": {
-    "count": 35,
+    "count": 33,
     "byKind": {
-      "optical-nudge": 31,
-      "explained": 4
+      "optical-nudge": 30,
+      "explained": 3
     },
     "samples": [
       {
@@ -102,13 +102,6 @@
         "reason": "min-height doesn't work in IE10 and IE11 https://github.com/philipwalton/flexbugs#3-min-height-on-a-flex-container-wont…"
       },
       {
-        "file": "packages/frontend/editor-ui/src/features/ai/chatHub/components/ChatSidebarContent.vue",
-        "line": 260,
-        "value": "-4px",
-        "kind": "explained",
-        "reason": "Adjust vertical alignment"
-      },
-      {
         "file": "packages/frontend/editor-ui/src/features/ai/evaluation.ee/views/EvaluationsView.vue",
         "line": 366,
         "value": "10px",
@@ -117,7 +110,7 @@
       },
       {
         "file": "packages/frontend/editor-ui/src/features/workflows/canvas/components/elements/selection/CanvasSelectionToolbar.vue",
-        "line": 177,
+        "line": 182,
         "value": "var.$index-popper",
         "kind": "explained",
         "reason": "Matches the design-system $index-popper tier (var.scss) — sits above vue-flow's elevated selected nodes so the per-node…"
@@ -135,24 +128,31 @@
         "value": "0.125rem",
         "kind": "optical-nudge",
         "reason": "margin-top: 0.125rem is a 2-3px optical adjustment"
+      },
+      {
+        "file": "packages/frontend/@n8n/chat/src/components/MessageTyping.vue",
+        "line": 75,
+        "value": "3px",
+        "kind": "optical-nudge",
+        "reason": "margin: 3px is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 260,
+    "total": 234,
     "critical": 0,
-    "warning": 109,
-    "info": 151
+    "warning": 108,
+    "info": 126
   },
   "driftByType": {
     "deprecated-pattern": 2,
-    "hardcoded-value": 254,
+    "hardcoded-value": 228,
     "orphaned-component": 4
   },
   "topColors": [
     {
       "value": "#fff",
-      "count": 6
+      "count": 5
     },
     {
       "value": "#ff6d5a",
@@ -185,23 +185,23 @@
   ],
   "topSpacing": [
     {
-      "value": "5px",
-      "count": 36
-    },
-    {
       "value": "10px",
       "count": 35
     },
     {
+      "value": "5px",
+      "count": 35
+    },
+    {
       "value": "8px",
-      "count": 27
+      "count": 25
+    },
+    {
+      "value": "16px",
+      "count": 15
     },
     {
       "value": "12px",
-      "count": 13
-    },
-    {
-      "value": "1em",
       "count": 13
     },
     {
@@ -209,26 +209,26 @@
       "count": 13
     },
     {
-      "value": "16px",
-      "count": 13
+      "value": "6px",
+      "count": 12
     },
     {
       "value": "20px",
-      "count": 13
+      "count": 12
     }
   ],
   "worstFiles": [
     {
       "file": "packages/@n8n/backend-docs-site/src/styles/custom.css",
-      "count": 68
-    },
-    {
-      "file": "packages/frontend/@n8n/design-system/src/components/DateRangePicker/DateRangePicker.vue",
-      "count": 26
+      "count": 64
     },
     {
       "file": "packages/frontend/@n8n/design-system/src/css/tabs.scss",
       "count": 26
+    },
+    {
+      "file": "packages/frontend/@n8n/design-system/src/components/DateRangePicker/DateRangePicker.vue",
+      "count": 25
     },
     {
       "file": "packages/frontend/@n8n/design-system/src/css/color-picker.scss",
@@ -276,6 +276,15 @@
       ]
     },
     {
+      "component": "packages/@n8n/mcp-apps/src/apps/workflow-form/App.vue",
+      "location": "packages/@n8n/mcp-apps/src/apps/workflow-form/App.vue:166",
+      "entries": [
+        "spacing: 16px (line 166)",
+        "font size: 14px (line 169)",
+        "spacing: 16px (line 172)"
+      ]
+    },
+    {
       "component": "packages/cli/src/public-api/swagger-theme.css",
       "location": "packages/cli/src/public-api/swagger-theme.css:2",
       "entries": [
@@ -302,11 +311,11 @@
     },
     {
       "component": "packages/frontend/@n8n/chat/src/components/Input.vue",
-      "location": "packages/frontend/@n8n/chat/src/components/Input.vue:473",
+      "location": "packages/frontend/@n8n/chat/src/components/Input.vue:477",
       "entries": [
-        "font size: 24px (line 473)",
-        "spacing: 8px (line 478)",
-        "spacing: 0.5rem (line 511)"
+        "font size: 24px (line 477)",
+        "spacing: 8px (line 482)",
+        "spacing: 0.5rem (line 515)"
       ]
     },
     {
@@ -340,15 +349,7 @@
         "font size: 14px (line 32)",
         "line height: 18px (line 33)"
       ]
-    },
-    {
-      "component": "packages/frontend/@n8n/design-system/src/components/CanvasPill/CanvasPill.vue",
-      "location": "packages/frontend/@n8n/design-system/src/components/CanvasPill/CanvasPill.vue:28",
-      "entries": [
-        "radius: 22px (line 28)",
-        "colour: rgba(65, 66, 68, 0.92) (line 30)"
-      ]
     }
   ],
-  "scanSeconds": 64
+  "scanSeconds": 56
 }

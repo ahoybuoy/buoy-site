@@ -3,18 +3,18 @@
   "owner": "homarr-labs",
   "name": "homarr",
   "description": "A modern and easy to use dashboard. 80+ integrations. 20K+ icons built in. Authentication out of the box. No YAML, drag and drop configuration.",
-  "stars": 5359,
+  "stars": 5525,
   "homepage": "https://homarr.dev",
   "language": "TypeScript",
   "defaultBranch": "dev",
-  "commit": "b47fa9fdc6264c150aa0638d64909e4c8d12813d",
-  "generatedAt": "2026-11-13T15:22:30.935Z",
-  "cliVersion": "0.8.23",
-  "score": 84,
+  "commit": "f2919cafcc3c9272c298b58a01ae5c7f8c9073a9",
+  "generatedAt": "2026-12-09T21:59:56.084Z",
+  "cliVersion": "0.8.26",
+  "score": 85,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 44,
+      "score": 45,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 1535,
+    "componentCount": 1662,
     "tokenCount": 98,
-    "hardcodedValueCount": 121,
+    "hardcodedValueCount": 128,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 121,
+    "totalDriftCount": 128,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +51,18 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 1,
+    "highDensityFileCount": 2,
     "vendoredDriftCount": 0,
-    "notedCount": 16,
+    "notedCount": 17,
     "topHardcodedColor": {
-      "value": "#242424",
-      "count": 2
+      "value": "#f8f9fa",
+      "count": 1
     },
     "worstFile": {
       "path": "packages/widgets/src/notebook/notebook.tsx",
       "issueCount": 5
     },
-    "uniqueSpacingValues": 14,
+    "uniqueSpacingValues": 17,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,19 +71,20 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 121 hardcoded values left to tokenize. packages/widgets/src/notebook/notebook.tsx has the most (5)"
+    "Nearly there — just 128 hardcoded values left to tokenize. packages/widgets/src/notebook/notebook.tsx has the most (5)",
+    "17 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 16,
-      "action": "Replace the hardcoded values in 118 of the 121 findings with tokens or scale steps"
+      "points": 15,
+      "action": "Replace the hardcoded values in 124 of the 128 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 16,
+    "count": 17,
     "byKind": {
-      "optical-nudge": 10,
+      "optical-nudge": 11,
       "vendored": 6
     },
     "samples": [
@@ -132,13 +133,13 @@
     ]
   },
   "driftSummary": {
-    "total": 121,
+    "total": 128,
     "critical": 0,
-    "warning": 16,
-    "info": 105
+    "warning": 17,
+    "info": 111
   },
   "driftByType": {
-    "hardcoded-value": 121
+    "hardcoded-value": 128
   },
   "topColors": [
     {
@@ -150,10 +151,6 @@
       "count": 6
     },
     {
-      "value": "#242424",
-      "count": 2
-    },
-    {
       "value": "#27272a",
       "count": 2
     },
@@ -162,7 +159,11 @@
       "count": 2
     },
     {
-      "value": "rgba(255, 255, 255, 0.22)",
+      "value": "rgba(0, 0, 0, 0.55)",
+      "count": 2
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.25)",
       "count": 2
     },
     {
@@ -177,19 +178,19 @@
   "topSpacing": [
     {
       "value": "1rem",
-      "count": 52
+      "count": 51
     },
     {
       "value": "8px",
-      "count": 38
+      "count": 43
     },
     {
       "value": "4px",
-      "count": 28
+      "count": 35
     },
     {
       "value": "6px",
-      "count": 26
+      "count": 34
     },
     {
       "value": "0.25rem",
@@ -205,41 +206,41 @@
     },
     {
       "value": "10px",
-      "count": 17
+      "count": 20
     }
   ],
   "worstFiles": [
     {
       "file": "packages/widgets/src/smart-home/controls/control-center/styles.module.css",
-      "count": 132
+      "count": 163
     },
     {
       "file": "apps/nextjs/src/components/assistant/assistant-panel.module.css",
-      "count": 107
+      "count": 95
     },
     {
       "file": "packages/widgets/src/smart-home/controls/technical/styles.module.css",
-      "count": 77
+      "count": 75
     },
     {
       "file": "apps/docs/src/components/pages/core-concepts/technical-diagrams.module.css",
-      "count": 54
-    },
-    {
-      "file": "apps/docs/src/pages/index.module.css",
-      "count": 46
+      "count": 48
     },
     {
       "file": "apps/docs/src/components/custom-jsx-component-reference.module.css",
       "count": 44
     },
     {
-      "file": "apps/docs/src/components/pages/getting-started/getting-started-overview.module.css",
-      "count": 33
+      "file": "apps/docs/src/pages/index.module.css",
+      "count": 41
     },
     {
-      "file": "apps/docs/src/app/global.css",
-      "count": 32
+      "file": "apps/docs/src/components/pages/getting-started/getting-started-overview.module.css",
+      "count": 29
+    },
+    {
+      "file": "tools/v2-showreel/src/style.css",
+      "count": 28
     }
   ],
   "samples": [
@@ -266,9 +267,9 @@
     },
     {
       "component": "InlineConfirmActionIcon",
-      "location": "packages/ui/src/components/inline-confirm-action.tsx:159",
+      "location": "packages/ui/src/components/inline-confirm-action.tsx:162",
       "entries": [
-        "size: 1rem (line 180)"
+        "size: 1rem (line 186)"
       ]
     },
     {
@@ -295,9 +296,9 @@
     },
     {
       "component": "ImportRepositorySelect",
-      "location": "packages/widgets/src/_inputs/widget-multiReleasesRepositories-input.tsx:699",
+      "location": "packages/widgets/src/_inputs/widget-multiReleasesRepositories-input.tsx:702",
       "entries": [
-        "size: 1em (line 784)"
+        "size: 1em (line 811)"
       ]
     },
     {
@@ -309,17 +310,17 @@
     },
     {
       "component": "SystemHealthMonitoring",
-      "location": "packages/widgets/src/health-monitoring/system-health.tsx:64",
+      "location": "packages/widgets/src/health-monitoring/system-health.tsx:66",
       "entries": [
-        "gap: 10px (line 180)",
-        "size: 1rem (line 245)"
+        "gap: 10px (line 187)",
+        "size: 1rem (line 252)"
       ]
     },
     {
       "component": "DiskStatus",
-      "location": "packages/widgets/src/health-monitoring/system-health.tsx:408",
+      "location": "packages/widgets/src/health-monitoring/system-health.tsx:415",
       "entries": [
-        "size: 1rem (line 438)"
+        "size: 1rem (line 439)"
       ]
     },
     {
@@ -330,5 +331,5 @@
       ]
     }
   ],
-  "scanSeconds": 38
+  "scanSeconds": 34
 }

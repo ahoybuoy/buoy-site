@@ -3,18 +3,18 @@
   "owner": "cline",
   "name": "cline",
   "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-  "stars": 71586,
+  "stars": 72152,
   "homepage": "https://cline.bot",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "72b3d7140553a733242126e51a7c2e87efe75c64",
-  "generatedAt": "2026-11-13T15:14:46.341Z",
-  "cliVersion": "0.8.23",
-  "score": 76,
+  "commit": "271201e0432e841a32e04ed4b00ee95d75cf7624",
+  "generatedAt": "2026-12-09T21:54:25.812Z",
+  "cliVersion": "0.8.26",
+  "score": 75,
   "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 36,
+      "score": 35,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 1083,
+    "componentCount": 1101,
     "tokenCount": 826,
-    "hardcodedValueCount": 136,
+    "hardcodedValueCount": 144,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 136,
+    "totalDriftCount": 144,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 5,
     "vendoredDriftCount": 7,
-    "notedCount": 10,
+    "notedCount": 12,
     "topHardcodedColor": {
       "value": "#fff",
       "count": 2
@@ -71,21 +71,21 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 129 hardcoded values left to tokenize. apps/vscode/webview-ui/src/components/settings/providers/OcaModelPicker.tsx has the most (4)",
+    "Nearly there — just 137 hardcoded values left to tokenize. apps/vscode/webview-ui/src/components/settings/providers/OcaModelPicker.tsx has the most (4)",
     "7 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code",
     "16 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 24,
-      "action": "Replace the hardcoded values in 127 of the 129 findings with tokens or scale steps"
+      "points": 25,
+      "action": "Replace the hardcoded values in 135 of the 137 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 10,
+    "count": 12,
     "byKind": {
-      "optical-nudge": 6,
+      "optical-nudge": 8,
       "vendored": 4
     },
     "samples": [
@@ -134,13 +134,13 @@
     ]
   },
   "driftSummary": {
-    "total": 136,
+    "total": 144,
     "critical": 0,
-    "warning": 8,
-    "info": 128
+    "warning": 9,
+    "info": 135
   },
   "driftByType": {
-    "hardcoded-value": 136
+    "hardcoded-value": 144
   },
   "topColors": [
     {
@@ -183,48 +183,48 @@
     },
     {
       "value": "8px",
-      "count": 27
+      "count": 28
     },
     {
       "value": "5px",
       "count": 21
     },
     {
+      "value": "0.5rem",
+      "count": 18
+    },
+    {
       "value": "4px",
-      "count": 13
+      "count": 14
     },
     {
       "value": "6px",
-      "count": 12
+      "count": 13
     },
     {
       "value": "10px",
       "count": 11
     },
     {
-      "value": "0.5rem",
-      "count": 10
-    },
-    {
       "value": "0.25rem",
-      "count": 7
+      "count": 9
     }
   ],
   "worstFiles": [
     {
       "file": "sdk/packages/ui/components/agent-ux-verification.css",
-      "count": 38
+      "count": 35
     },
     {
       "file": "sdk/packages/ui/components/markdown.css",
-      "count": 27
-    },
-    {
-      "file": "sdk/packages/ui/components/agent-chat/agent-chat.css",
-      "count": 21
+      "count": 24
     },
     {
       "file": "apps/cline-hub/src/webview/src/App.tsx",
+      "count": 19
+    },
+    {
+      "file": "sdk/packages/ui/components/agent-chat/agent-chat.css",
       "count": 19
     },
     {
@@ -240,8 +240,8 @@
       "count": 11
     },
     {
-      "file": "apps/vscode/webview-ui/src/components/mcp/configuration/tabs/installed/server-row/McpPromptRow.tsx",
-      "count": 9
+      "file": "apps/vscode/webview-ui/src/components/mcp/configuration/tabs/installed/server-row/McpToolRow.tsx",
+      "count": 10
     }
   ],
   "samples": [
@@ -341,5 +341,5 @@
       ]
     }
   ],
-  "scanSeconds": 25
+  "scanSeconds": 22
 }

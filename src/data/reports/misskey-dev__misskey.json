@@ -3,13 +3,13 @@
   "owner": "misskey-dev",
   "name": "misskey",
   "description": "🌎 A completely free and open interplanetary-microblogging platform 🚀",
-  "stars": 11391,
+  "stars": 11422,
   "homepage": "https://misskey-hub.net/",
   "language": "TypeScript",
   "defaultBranch": "develop",
-  "commit": "c08cecea8fd9af0d1e0e575f059394d1d8b8233f",
-  "generatedAt": "2026-11-13T15:28:23.490Z",
-  "cliVersion": "0.8.23",
+  "commit": "a999470c8a56211ab30434a229fa307630a9357b",
+  "generatedAt": "2026-12-09T22:04:40.790Z",
+  "cliVersion": "0.8.26",
   "score": null,
   "tier": "N/A",
   "pillars": {
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
-    "notedCount": 33,
+    "notedCount": 32,
     "worstFile": {
       "path": "packages/frontend-embed/src/components/EmAvatar.vue",
       "issueCount": 1
@@ -65,10 +65,10 @@
   ],
   "pathTo100": null,
   "noted": {
-    "count": 33,
+    "count": 32,
     "byKind": {
       "optical-nudge": 30,
-      "explained": 3
+      "explained": 2
     },
     "samples": [
       {
@@ -84,13 +84,6 @@
         "value": "black",
         "kind": "explained",
         "reason": "Hardcode to black because either --MI_THEME-bg or --MI_THEME-fg makes it hard to read in dark/light mode"
-      },
-      {
-        "file": "packages/frontend/src/components/grid/MkGrid.vue",
-        "line": 1297,
-        "value": "8px",
-        "kind": "explained",
-        "reason": "firefoxだとスクロールバーがセルに重なって見づらくなってしまうのでスペースを空けておく"
       },
       {
         "file": "packages/frontend-embed/src/components/EmLink.vue",
@@ -109,6 +102,13 @@
       {
         "file": "packages/frontend-embed/src/components/EmNoteSimple.vue",
         "line": 66,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "margin-bottom: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "packages/frontend-embed/src/components/EmNoteSub.vue",
+        "line": 109,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "margin-bottom: 2px is a 2-3px optical adjustment"
@@ -165,7 +165,7 @@
     },
     {
       "value": "16px",
-      "count": 166
+      "count": 165
     },
     {
       "value": "12px",
@@ -173,7 +173,7 @@
     },
     {
       "value": "4px",
-      "count": 79
+      "count": 80
     },
     {
       "value": "6px",
@@ -195,14 +195,14 @@
   "worstFiles": [
     {
       "file": "packages/frontend/src/pages/user/home.vue",
-      "count": 45
-    },
-    {
-      "file": "packages/frontend/src/components/MkNoteDetailed.vue",
-      "count": 36
+      "count": 43
     },
     {
       "file": "packages/frontend/src/components/MkNote.vue",
+      "count": 34
+    },
+    {
+      "file": "packages/frontend/src/components/MkNoteDetailed.vue",
       "count": 34
     },
     {
@@ -210,16 +210,16 @@
       "count": 31
     },
     {
-      "file": "packages/frontend-embed/src/components/EmNoteDetailed.vue",
-      "count": 30
-    },
-    {
       "file": "packages/frontend/src/components/MkPostForm.vue",
       "count": 29
     },
     {
+      "file": "packages/frontend-embed/src/components/EmNoteDetailed.vue",
+      "count": 28
+    },
+    {
       "file": "packages/frontend/src/style.scss",
-      "count": 27
+      "count": 26
     },
     {
       "file": "packages/backend/assets/misc/error.css",
@@ -331,5 +331,5 @@
       ]
     }
   ],
-  "scanSeconds": 6
+  "scanSeconds": 5
 }

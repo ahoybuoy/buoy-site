@@ -3,18 +3,18 @@
   "owner": "mermaid-js",
   "name": "mermaid-live-editor",
   "description": "Edit, preview and share mermaid charts/diagrams. New implementation of the live editor.",
-  "stars": 6906,
+  "stars": 6946,
   "homepage": "https://mermaid.live",
   "language": "TypeScript",
   "defaultBranch": "develop",
-  "commit": "7412771821d690897bd1ff2c8fd5f9e7cc175df8",
-  "generatedAt": "2026-11-13T15:28:10.919Z",
-  "cliVersion": "0.8.23",
-  "score": 68,
+  "commit": "169d489451db94623072417e14e02724df8e9c77",
+  "generatedAt": "2026-12-09T22:04:29.985Z",
+  "cliVersion": "0.8.26",
+  "score": 61,
   "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 28,
+      "score": 21,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 76,
-    "tokenCount": 54,
-    "hardcodedValueCount": 12,
+    "componentCount": 72,
+    "tokenCount": 45,
+    "hardcodedValueCount": 14,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 12,
+    "totalDriftCount": 14,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,16 +51,16 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 1,
     "vendoredDriftCount": 0,
     "notedCount": 1,
     "topHardcodedColor": {
       "value": "#E0095F",
-      "count": 9
+      "count": 8
     },
     "worstFile": {
-      "path": "src/lib/components/V13Tail.svelte",
-      "issueCount": 2
+      "path": "src/lib/components/migration/EditorChooserModal.svelte",
+      "issueCount": 4
     },
     "detectedFrameworkNames": [
       "svelte",
@@ -68,13 +68,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 12 hardcoded values left to tokenize. src/lib/components/V13Tail.svelte has the most (2)"
+    "Nearly there — just 14 hardcoded values left to tokenize. src/lib/components/migration/EditorChooserModal.svelte has the most (4)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 32,
-      "action": "Replace the hardcoded values in all 12 findings with tokens or scale steps"
+      "points": 39,
+      "action": "Replace the hardcoded values in all 14 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -85,7 +85,7 @@
     "samples": [
       {
         "file": "src/lib/components/AIPromptPopup.svelte",
-        "line": 138,
+        "line": 139,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "padding: 2px is a 2-3px optical adjustment"
@@ -93,49 +93,57 @@
     ]
   },
   "driftSummary": {
-    "total": 12,
+    "total": 14,
     "critical": 0,
-    "warning": 12,
-    "info": 0
+    "warning": 11,
+    "info": 3
   },
   "driftByType": {
-    "hardcoded-value": 12
+    "hardcoded-value": 14
   },
   "topColors": [
     {
       "value": "#E0095F",
-      "count": 6
+      "count": 5
     },
     {
       "value": "#261A56",
       "count": 3
     },
     {
+      "value": "#7c5cff",
+      "count": 3
+    },
+    {
+      "value": "#17151f",
+      "count": 3
+    },
+    {
+      "value": "#6b6880",
+      "count": 2
+    },
+    {
+      "value": "#9a98a8",
+      "count": 2
+    },
+    {
       "value": "#1E1A2E",
       "count": 2
     },
     {
-      "value": "#ff6154",
-      "count": 2
-    },
-    {
-      "value": "#e8eaf9",
-      "count": 1
-    },
-    {
-      "value": "#2e4d6b",
-      "count": 1
-    },
-    {
-      "value": "#9370db",
-      "count": 1
-    },
-    {
-      "value": "#f3f3f3",
+      "value": "#6a4be6",
       "count": 1
     }
   ],
   "topSpacing": [
+    {
+      "value": "15px",
+      "count": 3
+    },
+    {
+      "value": "18px",
+      "count": 1
+    },
     {
       "value": "4px",
       "count": 1
@@ -143,19 +151,19 @@
   ],
   "worstFiles": [
     {
+      "file": "src/lib/components/migration/EditorChooserModal.svelte",
+      "count": 38
+    },
+    {
+      "file": "src/lib/util/promos/PromoBanner.svelte",
+      "count": 5
+    },
+    {
       "file": "src/lib/components/DesktopEditor.svelte",
       "count": 4
     },
     {
       "file": "src/lib/components/V13Callout.svelte",
-      "count": 3
-    },
-    {
-      "file": "src/lib/util/promos/April2025.svelte",
-      "count": 3
-    },
-    {
-      "file": "src/lib/util/promos/JS2026.svelte",
       "count": 3
     },
     {
@@ -167,20 +175,20 @@
       "count": 2
     },
     {
-      "file": "src/lib/util/promos/FlowHunt.svelte",
+      "file": "src/lib/components/AIPromptPopup.svelte",
       "count": 2
     },
     {
-      "file": "src/lib/components/AIPromptPopup.svelte",
+      "file": "src/routes/(app)/+layout.svelte",
       "count": 2
     }
   ],
   "samples": [
     {
       "component": "src/lib/components/Navbar.svelte",
-      "location": "src/lib/components/Navbar.svelte:97",
+      "location": "src/lib/components/Navbar.svelte:100",
       "entries": [
-        "hover:text-[#261A56] (line 97)"
+        "hover:text-[#261A56] (line 100)"
       ]
     },
     {
@@ -215,61 +223,64 @@
       ]
     },
     {
-      "component": "src/lib/util/promos/April2025.svelte",
-      "location": "src/lib/util/promos/April2025.svelte:73",
+      "component": "src/lib/components/migration/EditorChooserModal.svelte",
+      "location": "src/lib/components/migration/EditorChooserModal.svelte:31",
       "entries": [
-        "bg-[#E0095F] (line 73)",
-        "bg-[#1E1A2E] (line 88)",
-        "hover:bg-[#261A56] (line 88)"
+        "bg-[#7c5cff] (line 31)",
+        "hover:bg-[#6a4be6] (line 31)",
+        "border-[#7c5cff] (line 32)"
       ]
     },
     {
-      "component": "src/lib/util/promos/FlowHunt.svelte",
-      "location": "src/lib/util/promos/FlowHunt.svelte:26",
+      "component": "src/lib/components/migration/EditorChooserModal.svelte",
+      "location": "src/lib/components/migration/EditorChooserModal.svelte:90",
       "entries": [
-        "bg-[#ff6154] (line 26)",
-        "text-[#ff6154] (line 47)"
+        "sm:px-[15px] (line 90)",
+        "sm:pt-[18px] (line 90)",
+        "sm:pb-[15px] (line 90)"
       ]
     },
     {
-      "component": "src/lib/util/promos/JS2026.svelte",
-      "location": "src/lib/util/promos/JS2026.svelte:15",
+      "component": "src/lib/components/migration/EditorChooserModal.svelte",
+      "location": "src/lib/components/migration/EditorChooserModal.svelte:82",
       "entries": [
-        "bg-[#E0095F] (line 15)",
-        "bg-[#1E1A2E] (line 25)",
-        "hover:bg-[#261A56] (line 25)"
+        "text-[22px] (line 82)",
+        "sm:leading-[29px] (line 82)",
+        "text-[15px] (line 95)"
+      ]
+    },
+    {
+      "component": "src/lib/components/migration/EditorChooserModal.svelte",
+      "location": "src/lib/components/migration/EditorChooserModal.svelte:66",
+      "entries": [
+        "shadow-[0_24px_32px_rgba(15,13,30,0.18)] (line 66)",
+        "dark:shadow-[0_24px_32px_rgba(0,0,0,0.5)] (line 66)"
+      ]
+    },
+    {
+      "component": "src/lib/util/promos/PromoBanner.svelte",
+      "location": "src/lib/util/promos/PromoBanner.svelte:33",
+      "entries": [
+        "bg-[#E0095F] (line 33)",
+        "bg-[#1E1A2E] (line 49)",
+        "hover:bg-[#261A56] (line 49)"
       ]
     },
     {
       "component": "src/lib/components/AIPromptPopup.svelte",
-      "location": "src/lib/components/AIPromptPopup.svelte:130",
+      "location": "src/lib/components/AIPromptPopup.svelte:131",
       "entries": [
-        "radius: 12px (line 130)",
-        "radius: 14px (line 137)"
+        "radius: 12px (line 131)",
+        "radius: 14px (line 138)"
       ]
     },
     {
       "component": "src/lib/components/DesktopEditor.svelte",
-      "location": "src/lib/components/DesktopEditor.svelte:257",
+      "location": "src/lib/components/DesktopEditor.svelte:250",
       "entries": [
-        "colour: #e8eaf9 (line 257)",
-        "spacing: 4px (line 260)",
-        "radius: 4px (line 265)"
-      ]
-    },
-    {
-      "component": "src/lib/components/V13Tail.svelte",
-      "location": "src/lib/components/V13Tail.svelte:44",
-      "entries": [
-        "colour: #9370db (line 44)"
-      ]
-    },
-    {
-      "component": "src/routes/(app)/+layout.svelte",
-      "location": "src/routes/(app)/+layout.svelte:59",
-      "entries": [
-        "colour: #f3f3f3 (line 59)",
-        "colour: #6365f1 (line 61)"
+        "colour: #e8eaf9 (line 250)",
+        "spacing: 4px (line 253)",
+        "radius: 4px (line 258)"
       ]
     }
   ],

@@ -3,18 +3,18 @@
   "owner": "karakeep-app",
   "name": "karakeep",
   "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
-  "stars": 30501,
+  "stars": 31145,
   "homepage": "https://karakeep.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "f7119ca01004f4840b8a7189d2899945ea3966a3",
-  "generatedAt": "2026-11-13T15:23:25.743Z",
-  "cliVersion": "0.8.23",
-  "score": 76,
+  "commit": "7e5d87b0fb374492f11983385f5d2826f45cbf48",
+  "generatedAt": "2026-12-09T22:00:43.243Z",
+  "cliVersion": "0.8.26",
+  "score": 77,
   "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 36,
+      "score": 37,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 825,
+    "componentCount": 845,
     "tokenCount": 87,
-    "hardcodedValueCount": 102,
+    "hardcodedValueCount": 101,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 102,
+    "totalDriftCount": 101,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,10 +53,10 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 8,
     "vendoredDriftCount": 2,
-    "notedCount": 23,
+    "notedCount": 22,
     "topHardcodedColor": {
-      "value": "#000",
-      "count": 3
+      "value": "#fff",
+      "count": 2
     },
     "worstFile": {
       "path": "apps/landing/src/Pricing.tsx",
@@ -72,21 +72,21 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 100 hardcoded values left to tokenize. apps/landing/src/Pricing.tsx has the most (5)",
+    "Nearly there — just 99 hardcoded values left to tokenize. apps/landing/src/Pricing.tsx has the most (5)",
     "2 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 24,
-      "action": "Replace the hardcoded values in 98 of the 100 findings with tokens or scale steps"
+      "points": 23,
+      "action": "Replace the hardcoded values in 97 of the 99 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 23,
+    "count": 22,
     "byKind": {
       "optical-nudge": 4,
-      "vendored": 19
+      "vendored": 18
     },
     "samples": [
       {
@@ -134,13 +134,13 @@
     ]
   },
   "driftSummary": {
-    "total": 102,
+    "total": 101,
     "critical": 0,
-    "warning": 21,
-    "info": 81
+    "warning": 19,
+    "info": 82
   },
   "driftByType": {
-    "hardcoded-value": 102
+    "hardcoded-value": 101
   },
   "topColors": [
     {
@@ -154,10 +154,6 @@
     {
       "value": "#ececec",
       "count": 4
-    },
-    {
-      "value": "#000",
-      "count": 3
     },
     {
       "value": "#171717",
@@ -174,6 +170,10 @@
     {
       "value": "#f1f3f5",
       "count": 3
+    },
+    {
+      "value": "#fff",
+      "count": 2
     }
   ],
   "topSpacing": [
@@ -194,6 +194,10 @@
       "count": 4
     },
     {
+      "value": "0.25rem",
+      "count": 4
+    },
+    {
       "value": "11px",
       "count": 3
     },
@@ -203,10 +207,6 @@
     },
     {
       "value": "0.5rem",
-      "count": 2
-    },
-    {
-      "value": "0.25rem",
       "count": 2
     }
   ],
@@ -232,15 +232,15 @@
       "count": 15
     },
     {
-      "file": "apps/web/components/wrapped/WrappedContent.tsx",
-      "count": 15
-    },
-    {
       "file": "apps/landing/src/components/TerminalCard.tsx",
       "count": 10
     },
     {
       "file": "apps/landing/src/components/showcase/RuleCardMockup.tsx",
+      "count": 10
+    },
+    {
+      "file": "apps/landing/src/components/showcase/TagsCardMockup.tsx",
       "count": 10
     }
   ],
@@ -260,13 +260,6 @@
       ]
     },
     {
-      "component": "CustomHeadersModal",
-      "location": "apps/mobile/components/CustomHeadersModal.tsx:19",
-      "entries": [
-        "color: #ef4444 (line 148)"
-      ]
-    },
-    {
       "component": "BookmarkHtmlHighlighterDom",
       "location": "apps/mobile/components/bookmarks/BookmarkHtmlHighlighterDom.tsx:14",
       "entries": [
@@ -277,24 +270,17 @@
     },
     {
       "component": "BottomActions",
-      "location": "apps/mobile/components/bookmarks/BottomActions.tsx:516",
+      "location": "apps/mobile/components/bookmarks/BottomActions.tsx:558",
       "entries": [
-        "color: #000 (line 650)"
+        "color: #000 (line 707)"
       ]
     },
     {
       "component": "UsageStatsScreen",
-      "location": "apps/mobile/components/settings/UsageStatsScreen.tsx:523",
+      "location": "apps/mobile/components/settings/UsageStatsScreen.tsx:524",
       "entries": [
-        "color: #34C759 (line 682)",
-        "color: #AF52DE (line 689)"
-      ]
-    },
-    {
-      "component": "ToolbarSettingsPage",
-      "location": "apps/mobile/app/dashboard/settings/toolbar-settings.tsx:27",
-      "entries": [
-        "color: #000 (line 101)"
+        "color: #34C759 (line 683)",
+        "color: #AF52DE (line 690)"
       ]
     },
     {
@@ -307,9 +293,9 @@
     },
     {
       "component": "BookmarkActionsSection",
-      "location": "apps/mobile/app/dashboard/bookmarks/[slug]/info.tsx:354",
+      "location": "apps/mobile/app/dashboard/bookmarks/[slug]/info.tsx:356",
       "entries": [
-        "color: #ebb434 (line 405)"
+        "color: #ebb434 (line 407)"
       ]
     },
     {
@@ -327,12 +313,30 @@
       ]
     },
     {
-      "component": "apps/browser-extension/src/OptionsPage.tsx",
-      "location": "apps/browser-extension/src/OptionsPage.tsx:172",
+      "component": "apps/landing/src/Pricing.tsx",
+      "location": "apps/landing/src/Pricing.tsx:153",
       "entries": [
-        "text-[10px] (line 172)"
+        "bg-[#171717] (line 153)",
+        "text-[#fde047] (line 155)",
+        "text-[#a3a3a3] (line 161)"
+      ]
+    },
+    {
+      "component": "apps/landing/src/Pricing.tsx",
+      "location": "apps/landing/src/Pricing.tsx:119",
+      "entries": [
+        "gap-[13px] (line 119)",
+        "lg:gap-[72px] (line 153)",
+        "gap-[18px] (line 154)"
+      ]
+    },
+    {
+      "component": "apps/landing/src/Pricing.tsx",
+      "location": "apps/landing/src/Pricing.tsx:37",
+      "entries": [
+        "rounded-[10px] (line 37)"
       ]
     }
   ],
-  "scanSeconds": 20
+  "scanSeconds": 18
 }

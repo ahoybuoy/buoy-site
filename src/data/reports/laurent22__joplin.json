@@ -3,13 +3,13 @@
   "owner": "laurent22",
   "name": "joplin",
   "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
-  "stars": 57165,
+  "stars": 57536,
   "homepage": "https://joplinapp.org",
   "language": "TypeScript",
   "defaultBranch": "dev",
-  "commit": "7aeed5a4a955d2b8db1d9e799c98ef54863d304d",
-  "generatedAt": "2026-11-13T15:23:52.882Z",
-  "cliVersion": "0.8.23",
+  "commit": "406522898c2d1ef082bda29cd970deeefa81d12d",
+  "generatedAt": "2026-12-09T22:01:00.979Z",
+  "cliVersion": "0.8.26",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,7 +31,7 @@
     }
   },
   "metrics": {
-    "componentCount": 159,
+    "componentCount": 160,
     "tokenCount": 35,
     "hardcodedValueCount": 67,
     "unusedTokenCount": 0,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
-    "notedCount": 7,
+    "notedCount": 6,
     "worstFile": {
       "path": "packages/pdf-viewer/ui/ZoomControls.tsx",
       "issueCount": 1
@@ -75,19 +75,11 @@
     }
   ],
   "noted": {
-    "count": 7,
+    "count": 6,
     "byKind": {
-      "optical-nudge": 6,
-      "explained": 1
+      "optical-nudge": 6
     },
     "samples": [
-      {
-        "file": "Assets/WebsiteAssets/css/site.css",
-        "line": 1009,
-        "value": "1em",
-        "kind": "explained",
-        "reason": "text-align: center;"
-      },
       {
         "file": "Assets/PluginDocTheme/assets/css/main.css",
         "line": 2111,
@@ -117,6 +109,13 @@
         "reason": "margin-top: 2px is a 2-3px optical adjustment"
       },
       {
+        "file": "packages/app-desktop/gui/styles/copyable-code.scss",
+        "line": 23,
+        "value": "3px",
+        "kind": "optical-nudge",
+        "reason": "margin-top: 3px is a 2-3px optical adjustment"
+      },
+      {
         "file": "packages/editor/ProseMirror/styles/link-tooltip.css",
         "line": 9,
         "value": "3px",
@@ -128,8 +127,8 @@
   "driftSummary": {
     "total": 67,
     "critical": 0,
-    "warning": 11,
-    "info": 56
+    "warning": 10,
+    "info": 57
   },
   "driftByType": {
     "hardcoded-value": 67
@@ -170,20 +169,20 @@
   ],
   "topSpacing": [
     {
-      "value": "10px",
-      "count": 48
-    },
-    {
       "value": "20px",
-      "count": 46
+      "count": 49
     },
     {
-      "value": "5px",
-      "count": 23
+      "value": "10px",
+      "count": 49
     },
     {
       "value": "8px",
-      "count": 21
+      "count": 28
+    },
+    {
+      "value": "5px",
+      "count": 22
     },
     {
       "value": "30px",
@@ -194,18 +193,18 @@
       "count": 13
     },
     {
-      "value": "15px",
-      "count": 12
+      "value": "6px",
+      "count": 13
     },
     {
-      "value": "16px",
-      "count": 12
+      "value": "4px",
+      "count": 13
     }
   ],
   "worstFiles": [
     {
       "file": "Assets/WebsiteAssets/css/site.css",
-      "count": 231
+      "count": 232
     },
     {
       "file": "Assets/PluginDocTheme/assets/css/main.css",
@@ -213,27 +212,27 @@
     },
     {
       "file": "Assets/WebsiteAssets/css/brand.css",
-      "count": 90
+      "count": 83
     },
     {
       "file": "packages/app-desktop/gui/NoteEditor/NoteBody/WhiteboardEditor/style.scss",
-      "count": 60
+      "count": 56
     },
     {
-      "file": "packages/renderer/assets/katex/katex.css",
-      "count": 47
+      "file": "packages/app-desktop/gui/NoteEditor/NoteTitle/ConflictTitle.scss",
+      "count": 33
     },
     {
       "file": "packages/app-desktop/main.scss",
       "count": 23
     },
     {
-      "file": "packages/app-desktop/gui/ChatPanel/style.scss",
-      "count": 22
-    },
-    {
       "file": "packages/app-clipper/popup/src/App.css",
       "count": 20
+    },
+    {
+      "file": "packages/app-desktop/gui/ChatPanel/style.scss",
+      "count": 18
     }
   ],
   "samples": [
@@ -258,9 +257,9 @@
       "component": "Assets/WebsiteAssets/css/brand.css",
       "location": "Assets/WebsiteAssets/css/brand.css:1",
       "entries": [
-        "line height: 1.15 (line 1)",
         "font size: 2em (line 1)",
-        "font size: 1em (line 1)"
+        "font size: 1em (line 1)",
+        "spacing: 0.7em (line 23)"
       ]
     },
     {
@@ -296,7 +295,7 @@
       "entries": [
         "font weight: 600 (line 23)",
         "font size: 0.8em (line 48)",
-        "line height: 1.3 (line 52)"
+        "spacing: 8px (line 63)"
       ]
     },
     {
@@ -321,8 +320,7 @@
       "location": "packages/app-desktop/gui/ConfigScreen/controls/AiStatus.scss:2",
       "entries": [
         "spacing: 16px (line 2)",
-        "radius: 4px (line 4)",
-        "line height: 1.4 (line 5)"
+        "radius: 4px (line 4)"
       ]
     },
     {
@@ -344,5 +342,5 @@
       ]
     }
   ],
-  "scanSeconds": 24
+  "scanSeconds": 14
 }

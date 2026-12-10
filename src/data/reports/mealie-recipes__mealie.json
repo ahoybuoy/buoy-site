@@ -3,13 +3,13 @@
   "owner": "mealie-recipes",
   "name": "mealie",
   "description": "Mealie is a self hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend application built in Vue for a pleasant user experience for the whole family. Easily add recipes into your database by providing the url and mealie will automatically import the relevant data or add a family recipe with the UI editor",
-  "stars": 13888,
+  "stars": 14134,
   "homepage": "https://docs.mealie.io",
   "language": "Python",
   "defaultBranch": "mealie-next",
-  "commit": "1624c22bf70988c7fe404ad586e2f9689f77748d",
-  "generatedAt": "2026-11-13T15:28:07.176Z",
-  "cliVersion": "0.8.23",
+  "commit": "cdc5fca567a6022faa0c7a6f7ea6d9e3310fbbbd",
+  "generatedAt": "2026-12-09T22:04:26.739Z",
+  "cliVersion": "0.8.26",
   "score": null,
   "tier": "N/A",
   "pillars": {
@@ -33,7 +33,7 @@
   "metrics": {
     "componentCount": 0,
     "tokenCount": 18,
-    "hardcodedValueCount": 40,
+    "hardcodedValueCount": 44,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 40,
+    "totalDriftCount": 44,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
-    "notedCount": 9,
+    "notedCount": 7,
     "topHardcodedColor": {
       "value": "#ffffff",
       "count": 1
@@ -69,27 +69,11 @@
   ],
   "pathTo100": null,
   "noted": {
-    "count": 9,
+    "count": 7,
     "byKind": {
-      "optical-nudge": 7,
-      "explained": 1,
-      "known-debt": 1
+      "optical-nudge": 7
     },
     "samples": [
-      {
-        "file": "frontend/app/components/Domain/Recipe/RecipeOrganizerSelector.vue",
-        "line": 237,
-        "value": "6px",
-        "kind": "explained",
-        "reason": "This aligns the input with other standard input fields"
-      },
-      {
-        "file": "frontend/app/pages/shopping-lists/[id].vue",
-        "line": 575,
-        "value": "0.55",
-        "kind": "known-debt",
-        "reason": "the row's action icons are secondary to the item text, so they sit back until used"
-      },
       {
         "file": "frontend/app/components/Domain/Recipe/RecipeIngredientListItem.vue",
         "line": 129,
@@ -117,17 +101,31 @@
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "padding-top: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/app/pages/shopping-lists/[id].vue",
+        "line": 543,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "padding-bottom: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/app/pages/shopping-lists/[id].vue",
+        "line": 548,
+        "value": "3px",
+        "kind": "optical-nudge",
+        "reason": "margin-top: 3px is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 40,
+    "total": 44,
     "critical": 0,
     "warning": 8,
-    "info": 32
+    "info": 36
   },
   "driftByType": {
-    "hardcoded-value": 40
+    "hardcoded-value": 44
   },
   "topColors": [
     {
@@ -166,14 +164,18 @@
   "topSpacing": [
     {
       "value": "8px",
-      "count": 11
+      "count": 12
     },
     {
       "value": "0.5rem",
-      "count": 6
+      "count": 7
     },
     {
       "value": "1rem",
+      "count": 3
+    },
+    {
+      "value": "6px",
       "count": 3
     },
     {
@@ -183,10 +185,6 @@
     {
       "value": "-2.5rem",
       "count": 3
-    },
-    {
-      "value": "6px",
-      "count": 2
     },
     {
       "value": "0.25rem",
@@ -200,19 +198,11 @@
   "worstFiles": [
     {
       "file": "frontend/app/components/Domain/Recipe/RecipePrintView.vue",
-      "count": 9
+      "count": 8
     },
     {
       "file": "docs/docs/assets/stylesheets/custom.css",
       "count": 6
-    },
-    {
-      "file": "frontend/app/components/Domain/Recipe/RecipeIngredientListItem.vue",
-      "count": 5
-    },
-    {
-      "file": "frontend/app/components/Domain/Recipe/RecipePage/RecipePageParts/RecipePageInstructions.vue",
-      "count": 5
     },
     {
       "file": "frontend/app/pages/admin/setup.vue",
@@ -223,11 +213,19 @@
       "count": 5
     },
     {
-      "file": "frontend/app/pages/shopping-lists/[id].vue",
-      "count": 5
+      "file": "frontend/app/components/Domain/Recipe/RecipeIngredientListItem.vue",
+      "count": 4
     },
     {
-      "file": "frontend/app/components/Domain/Recipe/RecipeIngredientSubstitutions.vue",
+      "file": "frontend/app/components/Domain/Recipe/RecipePage/RecipePageParts/RecipePageInstructions.vue",
+      "count": 4
+    },
+    {
+      "file": "frontend/app/components/Domain/User/UserRegistrationForm.vue",
+      "count": 4
+    },
+    {
+      "file": "frontend/app/pages/register/index.vue",
       "count": 4
     }
   ],
@@ -312,12 +310,12 @@
       ]
     },
     {
-      "component": "frontend/app/components/Domain/Household/HouseholdPreferencesEditor.vue",
-      "location": "frontend/app/components/Domain/Household/HouseholdPreferencesEditor.vue:148",
+      "component": "frontend/app/components/Domain/Announcement/Announcements/2026-11-15_1_enrich-non-ai-imports.vue",
+      "location": "frontend/app/components/Domain/Announcement/Announcements/2026-11-15_1_enrich-non-ai-imports.vue:47",
       "entries": [
-        "spacing: 0.5rem (line 148)"
+        "spacing: 8px (line 47)"
       ]
     }
   ],
-  "scanSeconds": 5
+  "scanSeconds": 4
 }

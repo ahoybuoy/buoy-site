@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro'
 import Nav from '../components/Nav.astro'
 import Footer from '../components/Footer.astro'
+import MarkPattern from '../components/MarkPattern.astro'
 
 const services = [
   {
@@ -23,80 +24,59 @@ const services = [
 >
   <Nav />
 
-  <section class="relative pt-32 pb-16">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      <!-- Header -->
-      <div class="text-center mb-12">
-        <h1 class="text-3xl sm:text-4xl font-bold text-light mb-4">
-          System Status
-        </h1>
-        <div id="overall-status" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-navy border border-navy-light/20">
-          <span class="status-dot w-3 h-3 rounded-full bg-slate animate-pulse"></span>
-          <span class="status-text text-slate">Checking...</span>
-        </div>
+  <main class="ui-nav-offset">
+  <section class="ui-section ui-section--first ui-section--last ui-section--patterned">
+    <MarkPattern pattern="pulse" drift={0.2} fade class="ui-pattern !opacity-[0.07]" />
+    <div class="ui-wrap">
+      <div class="ui-head">
+        <h1>System status</h1>
+        <p id="overall-status" class="ui-lede flex items-center gap-2.5">
+          <span class="status-dot w-2.5 h-2.5 rounded-full bg-slate motion-safe:animate-pulse"></span>
+          <span class="status-text text-slate font-medium">Checking...</span>
+        </p>
       </div>
 
-      <!-- Services -->
-      <div class="space-y-4 mb-12">
+      <div class="grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] gap-12 mt-10 items-start">
+      <div>
+      <div class="border-t border-[var(--color-line-strong)]">
         {services.map((service) => (
-          <div
-            class="service-card bg-navy border border-navy-light/20 rounded-xl p-6"
-            data-endpoint={service.endpoint}
-            data-name={service.name}
-          >
-            <div class="flex items-center justify-between">
+          <div class="service-card py-6 border-b border-[var(--color-line)]" data-endpoint={service.endpoint} data-name={service.name}>
+            <div class="flex items-center justify-between gap-4">
               <div>
-                <h3 class="font-semibold text-light">{service.name}</h3>
-                <p class="text-sm text-slate">{service.description}</p>
+                <h2 class="text-[length:var(--text-h3)]">{service.name}</h2>
+                <p class="text-sm mt-1">{service.description}</p>
               </div>
-              <div class="flex items-center gap-2">
-                <span class="service-status text-sm text-slate">Checking...</span>
-                <span class="service-dot w-3 h-3 rounded-full bg-slate animate-pulse"></span>
+              <div class="flex items-center gap-2 shrink-0">
+                <span class="service-status text-sm text-[var(--color-muted)]">Checking...</span>
+                <span class="service-dot w-2.5 h-2.5 rounded-full bg-slate motion-safe:animate-pulse"></span>
               </div>
             </div>
-            <div class="service-details mt-4 pt-4 border-t border-navy-light/20 hidden">
-              <div class="grid grid-cols-2 gap-4 text-sm">
-                <div>
-                  <span class="text-slate">Response time</span>
-                  <p class="response-time text-light font-mono">—</p>
-                </div>
-                <div>
-                  <span class="text-slate">Last checked</span>
-                  <p class="last-checked text-light font-mono">—</p>
-                </div>
-              </div>
+            <div class="service-details mt-4 hidden">
+              <dl class="grid grid-cols-2 gap-4 text-sm">
+                <div><dt class="text-[var(--color-muted)]">Response time</dt><dd class="response-time text-[var(--color-ink)] font-[family-name:var(--font-mono)] ui-tnum">—</dd></div>
+                <div><dt class="text-[var(--color-muted)]">Last checked</dt><dd class="last-checked text-[var(--color-ink)] font-[family-name:var(--font-mono)] ui-tnum">—</dd></div>
+              </dl>
             </div>
           </div>
         ))}
       </div>
 
-      <!-- Info -->
-      <div class="bg-navy-dark border border-navy-light/20 rounded-xl p-6">
-        <h2 class="font-semibold text-light mb-4">About this page</h2>
-        <div class="space-y-3 text-sm text-slate">
-          <p>
-            This page checks Buoy service health in real-time from your browser.
-            Status updates every 30 seconds.
-          </p>
-          <p>
-            For incident reports or to report an issue, contact us at{' '}
-            <a href="mailto:support@buoy.design" class="text-buoy hover:underline">
-              support@buoy.design
-            </a>
-          </p>
-        </div>
+      <div class="mt-10 space-y-3 text-[15px] max-w-xl">
+        <p>This page checks Buoy service health in real-time from your browser. Status updates every 30 seconds.</p>
+        <p>For incident reports or to report an issue, contact us at{' '}<a href="mailto:support@buoy.design" class="ui-link">support@buoy.design</a></p>
+        <p class="ui-note">Uptime history coming soon</p>
+      </div>
       </div>
 
-      <!-- History placeholder -->
-      <div class="mt-8 text-center">
-        <p class="text-sm text-slate">
-          Uptime history coming soon
-        </p>
+      <div class="ui-term">
+        <div class="ui-term-bar">Checks from this browser</div>
+        <pre class="min-h-[220px] max-h-[360px] overflow-y-auto whitespace-pre-wrap" id="status-log"><span class="ui-t-prompt">$</span> curl https://api.buoy.design/health
+<span class="ui-t-dim">waiting for the first check…</span></pre>
       </div>
-
+      </div>
     </div>
   </section>
+  </main>
 
   <Footer />
 </Layout>
@@ -111,6 +91,21 @@ const services = [
   }
 
   const statuses: ServiceStatus[] = [];
+  const logEl = document.getElementById('status-log');
+  let logged = 0;
+  function log(name: string, ok: boolean, detail: string) {
+    if (!logEl) return;
+    if (logged === 0) logEl.querySelector('.ui-t-dim:last-child')?.remove();
+    logged++;
+    const line = document.createElement('span');
+    line.className = 'block';
+    const t = document.createElement('span'); t.className = 'ui-t-dim'; t.textContent = new Date().toLocaleTimeString() + '  ';
+    const n = document.createElement('span'); n.className = 'ui-t-hi'; n.textContent = name.padEnd(9);
+    const r = document.createElement('span'); r.className = ok ? 'ui-t-ok' : 'ui-t-crit'; r.textContent = (ok ? 'ok    ' : 'down  ') + detail;
+    line.append(t, n, r);
+    logEl.append(line);
+    logEl.scrollTop = logEl.scrollHeight;
+  }
 
   async function checkService(card: HTMLElement): Promise<ServiceStatus> {
     const endpoint = card.dataset.endpoint;
@@ -129,6 +124,7 @@ const services = [
         dotEl.classList.remove('bg-slate', 'animate-pulse');
         dotEl.classList.add('bg-success');
       }
+      log(name, true, 'served this page');
       return { name, status: 'operational', lastChecked: new Date() };
     }
 
@@ -151,6 +147,7 @@ const services = [
         if (responseTimeEl) responseTimeEl.textContent = `${elapsed}ms`;
         if (lastCheckedEl) lastCheckedEl.textContent = new Date().toLocaleTimeString();
 
+        log(name, true, `${elapsed}ms`);
         return { name, status: 'operational', responseTime: elapsed, lastChecked: new Date() };
       } else {
         throw new Error('Unhealthy response');
@@ -164,6 +161,7 @@ const services = [
       if (detailsEl) detailsEl.classList.remove('hidden');
       if (lastCheckedEl) lastCheckedEl.textContent = new Date().toLocaleTimeString();
 
+      log(name, false, 'no healthy response');
       return { name, status: 'down', lastChecked: new Date() };
     }
   }

@@ -3,13 +3,13 @@
   "owner": "gitroomhq",
   "name": "postiz-app",
   "description": "📨 The ultimate agentic social media scheduling tool 🤖",
-  "stars": 41516,
+  "stars": 43426,
   "homepage": "https://postiz.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "23f29c458ab3cd79d785c1c45ed9c9888d5005bf",
-  "generatedAt": "2026-11-13T15:20:20.075Z",
-  "cliVersion": "0.8.23",
+  "commit": "820a02f08cf2633af6e402e76fdffe54e549cc2a",
+  "generatedAt": "2026-12-09T21:58:00.994Z",
+  "cliVersion": "0.8.26",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 514,
-    "tokenCount": 113,
-    "hardcodedValueCount": 491,
+    "componentCount": 558,
+    "tokenCount": 119,
+    "hardcodedValueCount": 538,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,9 +41,9 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 491,
+    "totalDriftCount": 539,
     "unusedComponentCount": 0,
-    "repeatedPatternCount": 0,
+    "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
     "semanticMismatchCount": 0,
     "deprecatedPatternCount": 0,
@@ -51,12 +51,12 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 110,
+    "highDensityFileCount": 123,
     "vendoredDriftCount": 4,
-    "notedCount": 62,
+    "notedCount": 68,
     "topHardcodedColor": {
       "value": "#612BD3",
-      "count": 34
+      "count": 37
     },
     "worstFile": {
       "path": "apps/frontend/src/components/launches/ai.image.tsx",
@@ -71,74 +71,75 @@
     ]
   },
   "suggestions": [
-    "487 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/frontend/src/components/launches/ai.image.tsx (5 issues)",
+    "534 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/frontend/src/components/launches/ai.image.tsx (5 issues)",
     "4 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 486 of the 487 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 533 of the 534 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
-    "count": 62,
+    "count": 68,
     "byKind": {
-      "optical-nudge": 62
+      "optical-nudge": 68
     },
     "samples": [
       {
-        "file": "apps/frontend/src/components/developer/developer.component.tsx",
-        "line": 240,
+        "file": "apps/frontend/src/components/automations/automation.modal.tsx",
+        "line": 104,
+        "value": "mt-[2px]",
+        "kind": "optical-nudge",
+        "reason": "mt-[2px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/frontend/src/components/automations/automation.modal.tsx",
+        "line": 197,
+        "value": "pe-[2px]",
+        "kind": "optical-nudge",
+        "reason": "pe-[2px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/frontend/src/components/automations/automation.modal.tsx",
+        "line": 370,
         "value": "mt-[2px]",
         "kind": "optical-nudge",
         "reason": "mt-[2px] is a 2-3px optical adjustment"
       },
       {
         "file": "apps/frontend/src/components/developer/developer.component.tsx",
-        "line": 247,
+        "line": 257,
+        "value": "mt-[2px]",
+        "kind": "optical-nudge",
+        "reason": "mt-[2px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/frontend/src/components/developer/developer.component.tsx",
+        "line": 264,
         "value": "pt-[2px]",
         "kind": "optical-nudge",
         "reason": "pt-[2px] is a 2-3px optical adjustment"
       },
       {
         "file": "apps/frontend/src/components/developer/developer.component.tsx",
-        "line": 292,
+        "line": 309,
         "value": "mt-[2px]",
         "kind": "optical-nudge",
         "reason": "mt-[2px] is a 2-3px optical adjustment"
-      },
-      {
-        "file": "apps/frontend/src/components/developer/developer.component.tsx",
-        "line": 403,
-        "value": "mt-[2px]",
-        "kind": "optical-nudge",
-        "reason": "mt-[2px] is a 2-3px optical adjustment"
-      },
-      {
-        "file": "apps/frontend/src/components/developer/developer.component.tsx",
-        "line": 410,
-        "value": "pt-[2px]",
-        "kind": "optical-nudge",
-        "reason": "pt-[2px] is a 2-3px optical adjustment"
-      },
-      {
-        "file": "apps/frontend/src/components/launches/calendar.tsx",
-        "line": 1030,
-        "value": "pt-[3px]",
-        "kind": "optical-nudge",
-        "reason": "pt-[3px] is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 491,
+    "total": 539,
     "critical": 0,
-    "warning": 64,
-    "info": 427
+    "warning": 69,
+    "info": 470
   },
   "driftByType": {
-    "hardcoded-value": 491
+    "hardcoded-value": 538,
+    "repeated-pattern": 1
   },
   "topColors": [
     {
@@ -147,7 +148,7 @@
     },
     {
       "value": "#612BD3",
-      "count": 72
+      "count": 75
     },
     {
       "value": "#5f6b7c",
@@ -176,42 +177,42 @@
   ],
   "topSpacing": [
     {
-      "value": "16px",
-      "count": 293
-    },
-    {
       "value": "8px",
-      "count": 285
+      "count": 338
     },
     {
       "value": "12px",
-      "count": 279
+      "count": 333
+    },
+    {
+      "value": "16px",
+      "count": 319
     },
     {
       "value": "10px",
-      "count": 239
+      "count": 266
     },
     {
       "value": "20px",
-      "count": 228
+      "count": 240
     },
     {
       "value": "6px",
-      "count": 168
+      "count": 194
     },
     {
       "value": "4px",
-      "count": 117
+      "count": 129
     },
     {
       "value": "24px",
-      "count": 109
+      "count": 115
     }
   ],
   "worstFiles": [
     {
       "file": "apps/frontend/src/app/polonto.css",
-      "count": 1947
+      "count": 1943
     },
     {
       "file": "apps/frontend/src/components/onboarding/onboarding.modal.tsx",
@@ -226,6 +227,10 @@
       "count": 185
     },
     {
+      "file": "apps/frontend/src/components/layout/impersonate.tsx",
+      "count": 121
+    },
+    {
       "file": "apps/frontend/src/components/billing/main.billing.component.tsx",
       "count": 117
     },
@@ -234,12 +239,8 @@
       "count": 116
     },
     {
-      "file": "apps/frontend/src/components/media/media.component.tsx",
-      "count": 95
-    },
-    {
-      "file": "apps/frontend/src/components/launches/calendar.tsx",
-      "count": 93
+      "file": "apps/frontend/src/components/automations/automations.tsx",
+      "count": 105
     }
   ],
   "samples": [
@@ -287,17 +288,17 @@
     },
     {
       "component": "FacebookSettings",
-      "location": "apps/frontend/src/components/new-launch/providers/facebook/facebook.provider.tsx:31",
+      "location": "apps/frontend/src/components/new-launch/providers/facebook/facebook.provider.tsx:32",
       "entries": [
-        "background: #ffffff (line 96)",
-        "color: #1c1e21 (line 96)"
+        "background: #ffffff (line 104)",
+        "color: #1c1e21 (line 104)"
       ]
     },
     {
       "component": "RenderRedditComponent",
-      "location": "apps/frontend/src/components/new-launch/providers/reddit/reddit.provider.tsx:23",
+      "location": "apps/frontend/src/components/new-launch/providers/reddit/reddit.provider.tsx:24",
       "entries": [
-        "fontSize: 14px (line 44)"
+        "fontSize: 14px (line 47)"
       ]
     },
     {
@@ -336,5 +337,5 @@
       ]
     }
   ],
-  "scanSeconds": 15
+  "scanSeconds": 12
 }

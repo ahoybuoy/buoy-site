@@ -3,18 +3,18 @@
   "owner": "novuhq",
   "name": "novu",
   "description": "The open-source communication infrastructure for agents and products",
-  "stars": 40334,
+  "stars": 40491,
   "homepage": "https://go.novu.co/github",
   "language": "TypeScript",
   "defaultBranch": "next",
-  "commit": "a4c9f615fefbbaccd0153538a7e754a665d68c2a",
-  "generatedAt": "2026-11-13T14:53:04.052Z",
-  "cliVersion": "0.8.23",
-  "score": 63,
-  "tier": "Good",
+  "commit": "86848db70075565712d76d886128086f0df13df4",
+  "generatedAt": "2026-12-09T21:35:33.482Z",
+  "cliVersion": "0.8.26",
+  "score": 59,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 23,
+      "score": 19,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 3110,
+    "componentCount": 3433,
     "tokenCount": 828,
-    "hardcodedValueCount": 596,
+    "hardcodedValueCount": 719,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 598,
+    "totalDriftCount": 721,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 2,
     "orphanedComponentCount": 0,
@@ -51,18 +51,18 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 59,
+    "highDensityFileCount": 77,
     "vendoredDriftCount": 18,
-    "notedCount": 42,
+    "notedCount": 39,
     "topHardcodedColor": {
-      "value": "#dd2476",
-      "count": 8
+      "value": "#f4f4f5",
+      "count": 10
     },
     "worstFile": {
       "path": "apps/dashboard/src/pages/usecase-select-page.tsx",
       "issueCount": 8
     },
-    "uniqueSpacingValues": 3,
+    "uniqueSpacingValues": 1,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -72,77 +72,75 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 578 hardcoded values left to tokenize. apps/dashboard/src/pages/usecase-select-page.tsx has the most (8)",
+    "Nearly there — just 701 hardcoded values left to tokenize. apps/dashboard/src/pages/usecase-select-page.tsx has the most (8)",
     "18 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 37,
-      "action": "Replace the hardcoded values in 571 of the 578 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
+      "points": 41,
+      "action": "Replace the hardcoded values in 693 of the 701 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
     }
   ],
   "noted": {
-    "count": 42,
+    "count": 39,
     "byKind": {
-      "optical-nudge": 24,
-      "explained": 4,
-      "known-debt": 3,
+      "optical-nudge": 28,
       "vendored": 11
     },
     "samples": [
       {
-        "file": "apps/dashboard/src/components/auth/auth-side-banner.tsx",
-        "line": 163,
-        "value": "text-[#525866]",
-        "kind": "explained",
-        "reason": "Inline text flow (not flex) so the copy wraps word-by-word and fills each line; inline-flex pills sit mid-line via alig…"
+        "file": "apps/dashboard/src/components/primitives/chart.tsx",
+        "line": 190,
+        "value": "border-[1.5px]",
+        "kind": "vendored",
+        "reason": "shadcn/ui component (components.json)"
       },
       {
-        "file": "apps/human-dashboard/src/components/connect/host-setup-box.tsx",
-        "line": 615,
-        "value": "bg-[#1f1f1f]",
-        "kind": "known-debt",
-        "reason": "Until the sliding tile has been placed, the chosen tab draws its own."
+        "file": "apps/dashboard/src/components/primitives/chart.tsx",
+        "line": 159,
+        "value": "text-[12px], text-[12px], text-[11px], text-[11px]",
+        "kind": "vendored",
+        "reason": "shadcn/ui component (components.json)"
       },
       {
-        "file": "apps/human-dashboard/src/components/dashboard/share-dialog.tsx",
-        "line": 50,
-        "value": "rounded-[14px]",
-        "kind": "explained",
-        "reason": "On a short screen, such as a phone on its side, it scrolls rather than lose its buttons off the edge."
+        "file": "apps/dashboard/src/components/primitives/input-group.tsx",
+        "line": 41,
+        "value": "has-[>button]:ml-[-0.45rem], has-[>kbd]:ml-[-0.35rem], has-[>button]:mr-[-0.4rem], has-[>kbd]:mr-[-0.35rem]",
+        "kind": "vendored",
+        "reason": "shadcn/ui component (components.json)"
       },
       {
-        "file": "apps/human-dashboard/src/components/dashboard/share-dialog.tsx",
-        "line": 50,
-        "value": "shadow-[0_24px_60px_0_rgb(0_0_0/0.55)]",
-        "kind": "explained",
-        "reason": "On a short screen, such as a phone on its side, it scrolls rather than lose its buttons off the edge."
-      },
-      {
-        "file": "apps/human-dashboard/src/components/public-card/tilt-card.tsx",
+        "file": "apps/dashboard/src/components/primitives/input.tsx",
         "line": 31,
-        "value": "rounded-[14px]",
-        "kind": "explained",
-        "reason": "edge. Where it leans, where the glare is and which edge is lit are CSS variables its own frames set, so nothing re-rend…"
+        "value": "has-[input:focus]:ring-[3px], focus-within:ring-[3px]",
+        "kind": "vendored",
+        "reason": "shadcn/ui component (components.json)"
       },
       {
-        "file": "apps/human-dashboard/src/components/say-hi/host-screen.tsx",
-        "line": 81,
-        "value": "text-[11px]",
-        "kind": "known-debt",
-        "reason": "Every tile has its border, see-through until picked, inside the design's 12px/9px padding, and keeps room for its name …"
+        "file": "apps/dashboard/src/components/primitives/kbd.tsx",
+        "line": 6,
+        "value": "px-[5px]",
+        "kind": "vendored",
+        "reason": "shadcn/ui component (components.json)"
+      },
+      {
+        "file": "apps/dashboard/src/components/primitives/kbd.tsx",
+        "line": 13,
+        "value": "border-b-[1.5px]",
+        "kind": "vendored",
+        "reason": "shadcn/ui component (components.json)"
       }
     ]
   },
   "driftSummary": {
-    "total": 598,
+    "total": 721,
     "critical": 0,
-    "warning": 116,
-    "info": 482
+    "warning": 137,
+    "info": 584
   },
   "driftByType": {
-    "hardcoded-value": 596,
+    "hardcoded-value": 719,
     "repeated-pattern": 2
   },
   "topColors": [
@@ -151,11 +149,11 @@
       "count": 22
     },
     {
-      "value": "#dd2476",
-      "count": 20
+      "value": "#525866",
+      "count": 21
     },
     {
-      "value": "#525866",
+      "value": "#dd2476",
       "count": 20
     },
     {
@@ -167,11 +165,11 @@
       "count": 18
     },
     {
-      "value": "#fafafa",
-      "count": 14
+      "value": "#0e121b",
+      "count": 15
     },
     {
-      "value": "#0e121b",
+      "value": "#fafafa",
       "count": 14
     },
     {
@@ -186,7 +184,11 @@
     },
     {
       "value": "5px",
-      "count": 16
+      "count": 19
+    },
+    {
+      "value": "18px",
+      "count": 15
     },
     {
       "value": "2rem",
@@ -201,10 +203,6 @@
       "count": 13
     },
     {
-      "value": "18px",
-      "count": 13
-    },
-    {
       "value": "1.5rem",
       "count": 11
     },
@@ -216,11 +214,11 @@
   "worstFiles": [
     {
       "file": "packages/novu/src/commands/init/templates/app-react-email/ts/app/page.module.css",
-      "count": 125
+      "count": 122
     },
     {
       "file": "packages/novu/src/commands/connect/templates/web-chat/ts/globals.css",
-      "count": 106
+      "count": 98
     },
     {
       "file": "apps/human-dashboard/src/styles/home.css",
@@ -235,16 +233,16 @@
       "count": 40
     },
     {
+      "file": "apps/dashboard/src/components/integrations/components/integration-store-zero-state.tsx",
+      "count": 34
+    },
+    {
       "file": "packages/novu/src/commands/init/templates/app-agent-ai-sdk/ts/app/page.module.css",
-      "count": 32
+      "count": 30
     },
     {
       "file": "packages/novu/src/commands/init/templates/app-agent-langchain/ts/app/page.module.css",
-      "count": 32
-    },
-    {
-      "file": "packages/novu/src/commands/init/templates/app-agent/ts/app/page.module.css",
-      "count": 32
+      "count": 30
     }
   ],
   "samples": [
@@ -279,24 +277,10 @@
       ]
     },
     {
-      "component": "LayoutUsageIndicator",
-      "location": "apps/dashboard/src/components/header-navigation/layout-usage-indicator.tsx:12",
-      "entries": [
-        "fontSize: 8px (line 75)"
-      ]
-    },
-    {
-      "component": "WorkflowHoverCard",
-      "location": "apps/dashboard/src/components/header-navigation/workflow-hover-card.tsx:19",
-      "entries": [
-        "fontSize: 10px (line 196)"
-      ]
-    },
-    {
       "component": "StepButton",
-      "location": "apps/dashboard/src/components/welcome/framework-guides.tsx:334",
+      "location": "apps/dashboard/src/components/welcome/framework-guides.tsx:329",
       "entries": [
-        "fontSize: 12px (line 386)"
+        "fontSize: 12px (line 381)"
       ]
     },
     {
@@ -335,7 +319,21 @@
         "borderColor: rgba(125,82,244,0.05) (line 202)",
         "backgroundColor: rgba(251,55,72,0.1) (line 213)"
       ]
+    },
+    {
+      "component": "packages/novu/src/commands/connect/templates/web-chat/ts/assistant-ui/elements/approval-card.tsx",
+      "location": "packages/novu/src/commands/connect/templates/web-chat/ts/assistant-ui/elements/approval-card.tsx:49",
+      "entries": [
+        "rounded-[20px] (line 49)"
+      ]
+    },
+    {
+      "component": "packages/novu/src/commands/connect/templates/web-chat/ts/assistant-ui/elements/approval-card.tsx",
+      "location": "packages/novu/src/commands/connect/templates/web-chat/ts/assistant-ui/elements/approval-card.tsx:59",
+      "entries": [
+        "text-[13.5px] (line 59)"
+      ]
     }
   ],
-  "scanSeconds": 71
+  "scanSeconds": 62
 }

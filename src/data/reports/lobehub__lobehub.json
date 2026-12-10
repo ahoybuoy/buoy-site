@@ -3,18 +3,18 @@
   "owner": "lobehub",
   "name": "lobehub",
   "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-  "stars": 85306,
+  "stars": 86566,
   "homepage": "https://lobehub.com",
   "language": "TypeScript",
   "defaultBranch": "canary",
-  "commit": "9a1eed0a1865f4c205dd06f8d3278c2b13c8566e",
-  "generatedAt": "2026-11-13T15:26:30.532Z",
-  "cliVersion": "0.8.23",
-  "score": 94,
+  "commit": "96910c67a6578f242a256d917d9ebc6b9237df26",
+  "generatedAt": "2026-12-09T22:03:09.263Z",
+  "cliVersion": "0.8.26",
+  "score": 87,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 58,
+      "score": 51,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 4930,
-    "tokenCount": 7,
-    "hardcodedValueCount": 38,
+    "componentCount": 5450,
+    "tokenCount": 14,
+    "hardcodedValueCount": 236,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 2,
@@ -41,7 +41,7 @@
     "colorContrastCount": 2,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 40,
+    "totalDriftCount": 238,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,15 +51,15 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 3,
     "vendoredDriftCount": 0,
-    "notedCount": 0,
+    "notedCount": 2,
     "topHardcodedColor": {
       "value": "#000",
       "count": 5
     },
     "worstFile": {
-      "path": "src/spa/router/authRouter.config.tsx",
+      "path": "src/features/Conversation/Messages/EditedFilesCard/index.tsx",
       "issueCount": 3
     },
     "uniqueSpacingValues": 10,
@@ -70,14 +70,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 38 hardcoded values left to tokenize. src/spa/router/authRouter.config.tsx has the most (3)",
+    "Nearly there — just 236 hardcoded values left to tokenize. src/features/Conversation/Messages/EditedFilesCard/index.tsx has the most (3)",
     "2 color contrast issues — fix immediately"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 2,
-      "action": "Replace the hardcoded values in 26 of the 38 findings with tokens or scale steps"
+      "points": 9,
+      "action": "Replace the hardcoded values in 223 of the 236 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -86,18 +86,35 @@
     }
   ],
   "noted": {
-    "count": 0,
-    "byKind": {},
-    "samples": []
+    "count": 2,
+    "byKind": {
+      "optical-nudge": 2
+    },
+    "samples": [
+      {
+        "file": "packages/canvas-runtime/src/base.css",
+        "line": 549,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "padding-block: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "src/styles/global.css",
+        "line": 211,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "padding-block: 2px is a 2-3px optical adjustment"
+      }
+    ]
   },
   "driftSummary": {
-    "total": 29,
+    "total": 141,
     "critical": 2,
-    "warning": 13,
-    "info": 14
+    "warning": 14,
+    "info": 125
   },
   "driftByType": {
-    "hardcoded-value": 27,
+    "hardcoded-value": 139,
     "color-contrast": 2
   },
   "topColors": [
@@ -114,10 +131,6 @@
       "count": 2
     },
     {
-      "value": "#1668dc",
-      "count": 1
-    },
-    {
       "value": "#f8f8f8",
       "count": 1
     },
@@ -132,50 +145,58 @@
     {
       "value": "#5865F2",
       "count": 1
+    },
+    {
+      "value": "#999",
+      "count": 1
     }
   ],
   "topSpacing": [
     {
+      "value": "1em",
+      "count": 120
+    },
+    {
       "value": "12px",
-      "count": 5
+      "count": 11
+    },
+    {
+      "value": "8px",
+      "count": 9
     },
     {
       "value": "16px",
+      "count": 7
+    },
+    {
+      "value": "6px",
+      "count": 7
+    },
+    {
+      "value": "14px",
       "count": 5
     },
     {
-      "value": "1em",
+      "value": "4px",
       "count": 4
     },
     {
       "value": "2em",
       "count": 3
-    },
-    {
-      "value": "14px",
-      "count": 3
-    },
-    {
-      "value": "8px",
-      "count": 3
-    },
-    {
-      "value": "10px",
-      "count": 2
-    },
-    {
-      "value": "24px",
-      "count": 2
     }
   ],
   "worstFiles": [
+    {
+      "file": "packages/canvas-runtime/src/base.css",
+      "count": 49
+    },
     {
       "file": "apps/desktop/shell/update/style.css",
       "count": 19
     },
     {
-      "file": "packages/canvas-runtime/src/base.css",
-      "count": 15
+      "file": "src/styles/global.css",
+      "count": 12
     },
     {
       "file": "src/spa/router/authRouter.config.tsx",
@@ -190,35 +211,52 @@
       "count": 3
     },
     {
-      "file": "src/features/MCPPluginDetail/Score/TotalScore.tsx",
+      "file": "src/features/CommunityWorkspaceSettings/index.tsx",
       "count": 3
     },
     {
-      "file": "src/features/CommunityWorkspaceSettings/index.tsx",
-      "count": 2
-    },
-    {
-      "file": "src/features/WorkspaceSetting/AdminOnly.tsx",
-      "count": 2
+      "file": "src/features/MCPPluginDetail/Score/TotalScore.tsx",
+      "count": 3
     }
   ],
   "samples": [
     {
       "component": "NotFound",
-      "location": "src/components/404/index.tsx:10",
+      "location": "src/components/404/index.tsx:11",
       "entries": [
-        "marginTop: 1em (line 36)",
-        "marginBottom: 2em (line 39)",
-        "marginTop: 0.5em (line 41)"
+        "marginTop: 1em (line 39)",
+        "marginBottom: 2em (line 42)",
+        "marginTop: 0.5em (line 44)"
+      ]
+    },
+    {
+      "component": "TemplateItem",
+      "location": "src/components/ChatGroupWizard/ChatGroupWizard.tsx:105",
+      "entries": [
+        "size: 1em (line 136)"
+      ]
+    },
+    {
+      "component": "CollapsibleContent",
+      "location": "src/components/CollapsibleContent/index.tsx:79",
+      "entries": [
+        "size: 1em (line 148)"
       ]
     },
     {
       "component": "ErrorCapture",
-      "location": "src/components/Error/index.tsx:19",
+      "location": "src/components/Error/index.tsx:20",
       "entries": [
-        "marginTop: 1em (line 42)",
-        "marginBottom: 2em (line 45)",
-        "marginBottom: 1em (line 56)"
+        "marginTop: 1em (line 43)",
+        "marginBottom: 2em (line 46)",
+        "marginBottom: 1em (line 57)"
+      ]
+    },
+    {
+      "component": "HtmlPreviewDrawer",
+      "location": "src/components/HtmlPreview/PreviewDrawer.tsx:22",
+      "entries": [
+        "size: 1em (line 49)"
       ]
     },
     {
@@ -229,72 +267,47 @@
       ]
     },
     {
-      "component": "SkillAvatar",
-      "location": "src/components/SkillAvatar/index.tsx:13",
+      "component": "MCPStdioCommandInput",
+      "location": "src/components/MCPStdioCommandInput/index.tsx:36",
       "entries": [
-        "color: #000 (line 20)"
+        "size: 1em (line 52)"
       ]
     },
     {
-      "component": "UsageTrendChart",
-      "location": "src/features/AgentUsage/UsageTrendChart.tsx:24",
+      "component": "DocumentExplorerTree",
+      "location": "src/features/AgentDocumentsExplorer/DocumentExplorerTree.tsx:148",
       "entries": [
-        "color: #1668dc (line 99)"
+        "size: 1em (line 442)"
       ]
     },
     {
-      "component": "CommunityWorkspaceSettings",
-      "location": "src/features/CommunityWorkspaceSettings/index.tsx:243",
+      "component": "GoalDetailPage",
+      "location": "src/features/AgentGoals/GoalDetailPage.tsx:78",
       "entries": [
-        "background: rgba(0,0,0,0.4) (line 617)",
-        "color: #fff (line 633)"
+        "size: 1em (line 343)"
       ]
     },
     {
-      "component": "PageExplorerPlaceholder",
-      "location": "src/features/PageExplorer/PageExplorerPlaceholder.tsx:82",
+      "component": "CaseTrigger",
+      "location": "src/features/AgentMockDevtools/CaseTrigger.tsx:210",
       "entries": [
-        "color: #fff (line 263)"
+        "size: 1em (line 231)"
       ]
     },
     {
-      "component": "Forbidden",
-      "location": "src/features/WorkspaceSetting/AdminOnly.tsx:12",
+      "component": "StatusDot",
+      "location": "src/features/AgentTopicManager/StatusDot.tsx:24",
       "entries": [
-        "marginTop: 1em (line 30)",
-        "marginBottom: 2em (line 33)"
+        "size: 1em (line 43)"
       ]
     },
     {
-      "component": "AuthErrorBoundary",
-      "location": "src/spa/router/authRouter.config.tsx:29",
+      "component": "Toolbar",
+      "location": "src/features/AgentTopicManager/Toolbar.tsx:247",
       "entries": [
-        "background: #000 (line 44)",
-        "background: #f8f8f8 (line 44)",
-        "color: #e6e6e6 (line 45)"
-      ]
-    },
-    {
-      "component": "FeishuQuickCreate",
-      "location": "src/features/AgentChannel/quickSetup/FeishuQuickCreate.tsx:62",
-      "entries": [
-        "color: #000 (line 167)"
-      ]
-    },
-    {
-      "component": "TaskDetailBodySkeleton",
-      "location": "src/features/AgentTasks/AgentTaskDetail/TaskDetailSkeleton.tsx:34",
-      "entries": [
-        "padding: 12px (line 88)"
-      ]
-    },
-    {
-      "component": "CommandInput",
-      "location": "src/features/CommandMenu/components/CommandInput.tsx:22",
-      "entries": [
-        "fontSize: 14px (line 134)"
+        "size: 1em (line 316)"
       ]
     }
   ],
-  "scanSeconds": 147
+  "scanSeconds": 119
 }

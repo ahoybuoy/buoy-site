@@ -3,13 +3,13 @@
   "owner": "open-webui",
   "name": "open-webui",
   "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-  "stars": 158549,
+  "stars": 160661,
   "homepage": "https://openwebui.com",
   "language": "Svelte",
   "defaultBranch": "main",
-  "commit": "b0e6098e940942281d9c83f3529ea117287a3a22",
-  "generatedAt": "2026-11-13T15:28:54.869Z",
-  "cliVersion": "0.8.23",
+  "commit": "f8e9e6cef585b4bb83029d717ac4bef47ddb2a28",
+  "generatedAt": "2026-12-09T22:05:18.769Z",
+  "cliVersion": "0.8.26",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 714,
-    "tokenCount": 26,
-    "hardcodedValueCount": 316,
+    "componentCount": 831,
+    "tokenCount": 84,
+    "hardcodedValueCount": 378,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 316,
+    "totalDriftCount": 378,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,31 +51,31 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 8,
+    "highDensityFileCount": 11,
     "vendoredDriftCount": 0,
     "notedCount": 5,
     "topHardcodedColor": {
-      "value": "#4f7a5a",
-      "count": 3
+      "value": "#5e6ad2",
+      "count": 4
     },
     "worstFile": {
-      "path": "src/lib/components/common/DocxPreview.svelte",
+      "path": "src/lib/components/chat/Settings/UsageExportCard.svelte",
       "issueCount": 4
     },
-    "uniqueSpacingValues": 1,
+    "uniqueSpacingValues": 2,
     "detectedFrameworkNames": [
       "svelte",
       "tailwind"
     ]
   },
   "suggestions": [
-    "316 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/lib/components/common/DocxPreview.svelte (4 issues)"
+    "378 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/lib/components/chat/Settings/UsageExportCard.svelte (4 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 315 of the 316 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 376 of the 378 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -85,36 +85,36 @@
     },
     "samples": [
       {
-        "file": "src/lib/components/chat/ChatTabs/Browser.svelte",
-        "line": 301,
+        "file": "src/lib/components/chat/Tabs/Browser.svelte",
+        "line": 292,
         "value": "py-[3px]",
         "kind": "optical-nudge",
         "reason": "py-[3px] is a 2-3px optical adjustment"
       },
       {
         "file": "src/lib/components/layout/Sidebar/ChannelItem.svelte",
-        "line": 86,
+        "line": 84,
         "value": "py-[0.1875rem]",
         "kind": "optical-nudge",
         "reason": "py-[0.1875rem] is a 2-3px optical adjustment"
       },
       {
         "file": "src/app.css",
-        "line": 754,
+        "line": 748,
         "value": "0.125rem",
         "kind": "optical-nudge",
         "reason": "margin-block: 0.125rem is a 2-3px optical adjustment"
       },
       {
         "file": "src/app.css",
-        "line": 857,
+        "line": 851,
         "value": "0.125rem",
         "kind": "optical-nudge",
         "reason": "padding-left: 0.125rem is a 2-3px optical adjustment"
       },
       {
         "file": "src/app.css",
-        "line": 858,
+        "line": 852,
         "value": "0.125rem",
         "kind": "optical-nudge",
         "reason": "padding-right: 0.125rem is a 2-3px optical adjustment"
@@ -122,64 +122,64 @@
     ]
   },
   "driftSummary": {
-    "total": 316,
+    "total": 378,
     "critical": 0,
-    "warning": 30,
-    "info": 286
+    "warning": 27,
+    "info": 351
   },
   "driftByType": {
-    "hardcoded-value": 316
+    "hardcoded-value": 378
   },
   "topColors": [
     {
-      "value": "#6b7280",
+      "value": "#7a7a7a",
       "count": 12
     },
     {
-      "value": "#9ca3af",
-      "count": 8
+      "value": "#5e6ad2",
+      "count": 6
     },
     {
       "value": "rgba(128, 128, 128, 0.15)",
       "count": 6
     },
     {
-      "value": "#374151",
-      "count": 6
+      "value": "#919eff",
+      "count": 4
     },
     {
-      "value": "#d1d5db",
-      "count": 6
-    },
-    {
-      "value": "#fff",
-      "count": 5
-    },
-    {
-      "value": "#4f7a5a",
+      "value": "#0550ae",
       "count": 3
     },
     {
-      "value": "#8db395",
+      "value": "#79c0ff",
+      "count": 3
+    },
+    {
+      "value": "#8b949e",
+      "count": 3
+    },
+    {
+      "value": "rgba(59, 130, 246, 0.06)",
       "count": 3
     }
   ],
   "topSpacing": [
     {
-      "value": "0.0625rem",
-      "count": 14
-    },
-    {
       "value": "0.375rem",
-      "count": 10
+      "count": 18
     },
     {
-      "value": "1rem",
-      "count": 9
+      "value": "0.0625rem",
+      "count": 15
     },
     {
       "value": "0.3125rem",
-      "count": 9
+      "count": 15
+    },
+    {
+      "value": "8px",
+      "count": 7
     },
     {
       "value": "0.5rem",
@@ -190,42 +190,42 @@
       "count": 6
     },
     {
-      "value": "8px",
-      "count": 6
+      "value": "12px",
+      "count": 4
     },
     {
-      "value": "11px",
-      "count": 3
+      "value": "1rem",
+      "count": 4
     }
   ],
   "worstFiles": [
     {
-      "file": "src/lib/components/chat/FileNav/NotebookView.svelte",
-      "count": 72
+      "file": "src/lib/components/admin/Users/Groups/Permissions.svelte",
+      "count": 75
+    },
+    {
+      "file": "src/lib/components/chat/Settings/UsageExportCard.svelte",
+      "count": 53
     },
     {
       "file": "src/app.css",
-      "count": 72
+      "count": 48
     },
     {
-      "file": "src/lib/components/chat/Messages/DiffBlock.svelte",
-      "count": 37
+      "file": "src/lib/components/chat/FileNav/NotebookView.svelte",
+      "count": 47
+    },
+    {
+      "file": "src/lib/components/chat/Tabs/GitPullRequests.svelte",
+      "count": 38
     },
     {
       "file": "src/lib/components/chat/MessageInput/CallOverlay/BridgeCallOverlay.svelte",
       "count": 28
     },
     {
-      "file": "src/lib/components/chat/ChatTabs/GitBar.svelte",
-      "count": 25
-    },
-    {
-      "file": "src/lib/components/chat/FileNav/FilePreview.svelte",
-      "count": 25
-    },
-    {
-      "file": "src/lib/components/chat/FileNav/SqliteView.svelte",
-      "count": 25
+      "file": "src/lib/components/chat/Tabs/GitBar.svelte",
+      "count": 26
     },
     {
       "file": "src/lib/components/chat/MessageInput/Commands/SlashCommands.svelte",
@@ -234,10 +234,41 @@
   ],
   "samples": [
     {
+      "component": "TaskList",
+      "location": "src/lib/components/tasks/TaskList.svelte:1",
+      "entries": [
+        "padding-bottom: 1.5rem (template)"
+      ]
+    },
+    {
       "component": "ManageOllama",
       "location": "src/lib/components/admin/Settings/Models/Manage/ManageOllama.svelte:1",
       "entries": [
         "font-size: 0.5rem (template)"
+      ]
+    },
+    {
+      "component": "src/lib/components/AddConnectionModal.svelte",
+      "location": "src/lib/components/AddConnectionModal.svelte:541",
+      "entries": [
+        "text-[0.6875rem] (line 541)"
+      ]
+    },
+    {
+      "component": "src/lib/components/AddMachineModal.svelte",
+      "location": "src/lib/components/AddMachineModal.svelte:703",
+      "entries": [
+        "text-[0.6875rem] (line 703)",
+        "text-[0.6875rem] (line 758)"
+      ]
+    },
+    {
+      "component": "src/lib/components/AutomationModal.svelte",
+      "location": "src/lib/components/AutomationModal.svelte:285",
+      "entries": [
+        "text-[0.6875rem] (line 285)",
+        "text-[0.6875rem] (line 323)",
+        "text-[0.6875rem] (line 365)"
       ]
     },
     {
@@ -257,19 +288,19 @@
       ]
     },
     {
-      "component": "src/lib/components/NotificationToast.svelte",
-      "location": "src/lib/components/NotificationToast.svelte:113",
+      "component": "src/lib/components/OnBoarding.svelte",
+      "location": "src/lib/components/OnBoarding.svelte:82",
       "entries": [
-        "text-[0.8125rem] (line 113)"
+        "text-[0.6875rem] (line 82)",
+        "tracking-[0.18em] (line 82)",
+        "text-[22px] (line 87)"
       ]
     },
     {
-      "component": "src/lib/components/OnBoarding.svelte",
-      "location": "src/lib/components/OnBoarding.svelte:78",
+      "component": "src/lib/components/UserProfileModal.svelte",
+      "location": "src/lib/components/UserProfileModal.svelte:180",
       "entries": [
-        "text-[0.6875rem] (line 78)",
-        "tracking-[0.18em] (line 78)",
-        "text-[22px] (line 83)"
+        "text-[0.8125rem] (line 180)"
       ]
     },
     {
@@ -283,11 +314,11 @@
     },
     {
       "component": "src/lib/components/admin/Analytics/Dashboard.svelte",
-      "location": "src/lib/components/admin/Analytics/Dashboard.svelte:563",
+      "location": "src/lib/components/admin/Analytics/Dashboard.svelte:565",
       "entries": [
-        "text-[0.6875rem] (line 563)",
-        "text-[0.6875rem] (line 796)",
-        "text-[0.6875rem] (line 964)"
+        "text-[0.6875rem] (line 565)",
+        "text-[0.6875rem] (line 800)",
+        "text-[0.6875rem] (line 967)"
       ]
     },
     {
@@ -298,43 +329,7 @@
         "text-[0.6875rem] (line 297)",
         "text-[0.6875rem] (line 359)"
       ]
-    },
-    {
-      "component": "src/lib/components/admin/Analytics/SessionExplorer.svelte",
-      "location": "src/lib/components/admin/Analytics/SessionExplorer.svelte:259",
-      "entries": [
-        "text-[0.6875rem] (line 259)",
-        "text-[0.6875rem] (line 311)",
-        "text-[0.6875rem] (line 401)"
-      ]
-    },
-    {
-      "component": "src/lib/components/admin/Analytics/SessionSignals.svelte",
-      "location": "src/lib/components/admin/Analytics/SessionSignals.svelte:32",
-      "entries": [
-        "text-[0.6875rem] (line 32)",
-        "text-[0.6875rem] (line 46)",
-        "text-[0.6875rem] (line 68)"
-      ]
-    },
-    {
-      "component": "src/lib/components/admin/Analytics/SessionUsageChart.svelte",
-      "location": "src/lib/components/admin/Analytics/SessionUsageChart.svelte:67",
-      "entries": [
-        "text-[0.6875rem] (line 67)",
-        "text-[0.6875rem] (line 90)",
-        "text-[0.6875rem] (line 121)"
-      ]
-    },
-    {
-      "component": "src/lib/components/admin/Analytics/SessionWaterfall.svelte",
-      "location": "src/lib/components/admin/Analytics/SessionWaterfall.svelte:46",
-      "entries": [
-        "text-[0.6875rem] (line 46)",
-        "text-[0.625rem] (line 66)",
-        "text-[0.6875rem] (line 83)"
-      ]
     }
   ],
-  "scanSeconds": 19
+  "scanSeconds": 25
 }

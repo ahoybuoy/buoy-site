@@ -3,13 +3,13 @@
   "owner": "zitadel",
   "name": "zitadel",
   "description": "ZITADEL - Identity infrastructure, simplified for you.",
-  "stars": 15575,
+  "stars": 15755,
   "homepage": "https://zitadel.com",
   "language": "Go",
   "defaultBranch": "main",
-  "commit": "e339894d05fed3843c3d937d7f175617d3bf51fe",
-  "generatedAt": "2026-11-13T15:35:35.928Z",
-  "cliVersion": "0.8.23",
+  "commit": "c782a2588f844fffc59aa2e1212a9bcf728a4615",
+  "generatedAt": "2026-12-09T22:10:50.939Z",
+  "cliVersion": "0.8.26",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 161,
+    "componentCount": 162,
     "tokenCount": 86,
-    "hardcodedValueCount": 224,
+    "hardcodedValueCount": 225,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 224,
+    "totalDriftCount": 225,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -71,14 +71,14 @@
     ]
   },
   "suggestions": [
-    "222 hardcoded values across your components — high density. Most common: #187aff (3×). Add values to your Tailwind theme config instead of using arbitrary values",
+    "223 hardcoded values across your components — high density. Most common: #187aff (3×). Add values to your Tailwind theme config instead of using arbitrary values",
     "2 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 222 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 223 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -96,7 +96,7 @@
       },
       {
         "file": "apps/login/src/components/session-clear-item.tsx",
-        "line": 93,
+        "line": 96,
         "value": "py-[2px]",
         "kind": "optical-nudge",
         "reason": "py-[2px] is a 2-3px optical adjustment"
@@ -132,13 +132,13 @@
     ]
   },
   "driftSummary": {
-    "total": 224,
+    "total": 225,
     "critical": 0,
     "warning": 148,
-    "info": 76
+    "info": 77
   },
   "driftByType": {
-    "hardcoded-value": 224
+    "hardcoded-value": 225
   },
   "topColors": [
     {
@@ -181,7 +181,7 @@
     },
     {
       "value": "0.5rem",
-      "count": 223
+      "count": 224
     },
     {
       "value": "2rem",
@@ -193,7 +193,7 @@
     },
     {
       "value": "1.5rem",
-      "count": 24
+      "count": 25
     },
     {
       "value": "3rem",
@@ -211,11 +211,11 @@
   "worstFiles": [
     {
       "file": "console/src/app/pages/projects/apps/app-detail/app-detail.component.scss",
-      "count": 46
+      "count": 45
     },
     {
       "file": "apps/docs/app/global.css",
-      "count": 42
+      "count": 40
     },
     {
       "file": "console/src/app/modules/policies/private-labeling-policy/private-labeling-policy.component.scss",
@@ -273,10 +273,10 @@
     },
     {
       "component": "apps/login/src/components/session-clear-item.tsx",
-      "location": "apps/login/src/components/session-clear-item.tsx:93",
+      "location": "apps/login/src/components/session-clear-item.tsx:96",
       "entries": [
-        "bg-[#ff0000]/10 (line 93)",
-        "dark:bg-[#ff0000]/10 (line 93)"
+        "bg-[#ff0000]/10 (line 96)",
+        "dark:bg-[#ff0000]/10 (line 96)"
       ]
     },
     {
@@ -333,5 +333,5 @@
       ]
     }
   ],
-  "scanSeconds": 19
+  "scanSeconds": 16
 }

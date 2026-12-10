@@ -3,18 +3,18 @@
   "owner": "mastodon",
   "name": "mastodon",
   "description": "Your self-hosted, globally interconnected microblogging community",
-  "stars": 50598,
+  "stars": 50645,
   "homepage": "https://joinmastodon.org",
   "language": "Ruby",
   "defaultBranch": "main",
-  "commit": "8a5d4191fc5f7a222df1619fb6955e5545c218e2",
-  "generatedAt": "2026-11-13T15:27:55.113Z",
-  "cliVersion": "0.8.23",
-  "score": 74,
+  "commit": "0de93163c80dbf94627cd8fcca8c02b5e618207c",
+  "generatedAt": "2026-12-09T22:04:16.152Z",
+  "cliVersion": "0.8.26",
+  "score": 75,
   "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 40,
+      "score": 41,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 624,
+    "componentCount": 633,
     "tokenCount": 7,
-    "hardcodedValueCount": 61,
+    "hardcodedValueCount": 59,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 61,
+    "totalDriftCount": 59,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -60,13 +60,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 61 hardcoded values left to tokenize"
+    "Nearly there — just 59 hardcoded values left to tokenize"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 20,
-      "action": "Replace the hardcoded values in 60 of the 61 findings with tokens or scale steps"
+      "points": 19,
+      "action": "Replace the hardcoded values in 58 of the 59 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -83,7 +83,7 @@
     "samples": [
       {
         "file": "app/javascript/styles/mastodon/components.scss",
-        "line": 1047,
+        "line": 937,
         "value": "$height + 1px",
         "kind": "explained",
         "reason": "to visually center the numbers"
@@ -111,14 +111,14 @@
       },
       {
         "file": "app/javascript/mastodon/components/status/styles.module.scss",
-        "line": 123,
+        "line": 108,
         "value": "-2px",
         "kind": "optical-nudge",
         "reason": "margin-inline: -2px is a 2-3px optical adjustment"
       },
       {
         "file": "app/javascript/mastodon/components/status/styles.module.scss",
-        "line": 187,
+        "line": 172,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "margin-block: 2px is a 2-3px optical adjustment"
@@ -126,13 +126,13 @@
     ]
   },
   "driftSummary": {
-    "total": 61,
+    "total": 59,
     "critical": 0,
     "warning": 4,
-    "info": 57
+    "info": 55
   },
   "driftByType": {
-    "hardcoded-value": 61
+    "hardcoded-value": 59
   },
   "topColors": [
     {
@@ -171,31 +171,31 @@
   "topSpacing": [
     {
       "value": "8px",
-      "count": 117
+      "count": 113
     },
     {
       "value": "16px",
-      "count": 96
+      "count": 94
     },
     {
       "value": "10px",
-      "count": 86
+      "count": 74
     },
     {
       "value": "4px",
-      "count": 61
+      "count": 56
     },
     {
       "value": "20px",
-      "count": 51
+      "count": 48
     },
     {
       "value": "15px",
-      "count": 50
+      "count": 46
     },
     {
       "value": "12px",
-      "count": 41
+      "count": 38
     },
     {
       "value": "24px",
@@ -205,11 +205,11 @@
   "worstFiles": [
     {
       "file": "app/javascript/styles/mastodon/components.scss",
-      "count": 647
+      "count": 583
     },
     {
       "file": "app/javascript/styles/mastodon/admin.scss",
-      "count": 261
+      "count": 250
     },
     {
       "file": "app/javascript/styles/entrypoints/mailer.scss",
@@ -217,11 +217,11 @@
     },
     {
       "file": "app/javascript/mastodon/components/account_header/styles.module.scss",
-      "count": 51
+      "count": 41
     },
     {
       "file": "app/javascript/mastodon/features/custom_homepage/styles.module.scss",
-      "count": 29
+      "count": 28
     },
     {
       "file": "app/javascript/mastodon/features/account_edit/modals/styles.module.scss",
@@ -247,26 +247,19 @@
     },
     {
       "component": "app/javascript/mastodon/components/account_header/styles.module.scss",
-      "location": "app/javascript/mastodon/components/account_header/styles.module.scss:31",
+      "location": "app/javascript/mastodon/components/account_header/styles.module.scss:33",
       "entries": [
-        "spacing: 16px (line 31)",
-        "spacing: -64px (line 36)",
-        "spacing: 8px (line 41)"
+        "spacing: 16px (line 33)",
+        "spacing: -64px (line 38)",
+        "spacing: 8px (line 43)"
       ]
     },
     {
       "component": "app/javascript/mastodon/components/account_list_item/styles.module.scss",
-      "location": "app/javascript/mastodon/components/account_list_item/styles.module.scss:4",
+      "location": "app/javascript/mastodon/components/account_list_item/styles.module.scss:6",
       "entries": [
-        "spacing: 12px (line 4)",
-        "spacing: 16px (line 5)"
-      ]
-    },
-    {
-      "component": "app/javascript/mastodon/components/badge/redesign.module.scss",
-      "location": "app/javascript/mastodon/components/badge/redesign.module.scss:6",
-      "entries": [
-        "line height: 1.1 (line 6)"
+        "spacing: 12px (line 6)",
+        "spacing: 16px (line 7)"
       ]
     },
     {
@@ -334,7 +327,14 @@
         "font size: 13px (line 36)",
         "spacing: 4px (line 45)"
       ]
+    },
+    {
+      "component": "app/javascript/mastodon/components/form_fields/copy_link_field.module.scss",
+      "location": "app/javascript/mastodon/components/form_fields/copy_link_field.module.scss:13",
+      "entries": [
+        "spacing: 7px (line 13)"
+      ]
     }
   ],
-  "scanSeconds": 16
+  "scanSeconds": 13
 }

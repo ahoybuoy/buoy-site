@@ -3,18 +3,18 @@
   "owner": "triggerdotdev",
   "name": "trigger.dev",
   "description": "Trigger.dev – build and deploy durable AI agents and workflows",
-  "stars": 16757,
+  "stars": 16928,
   "homepage": "https://trigger.dev/changelog",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "2fbd5c7cf4e9c8e19b88e2b72a7133795611e33d",
-  "generatedAt": "2026-11-13T15:06:24.552Z",
-  "cliVersion": "0.8.23",
-  "score": 91,
+  "commit": "dddde1471d18643a3a53412988e0e5503189d779",
+  "generatedAt": "2026-12-09T21:47:12.427Z",
+  "cliVersion": "0.8.26",
+  "score": 87,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 51,
+      "score": 47,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 2050,
-    "tokenCount": 276,
-    "hardcodedValueCount": 96,
+    "componentCount": 2820,
+    "tokenCount": 492,
+    "hardcodedValueCount": 189,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 96,
+    "totalDriftCount": 189,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,20 +51,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 8,
     "vendoredDriftCount": 0,
-    "notedCount": 3,
+    "notedCount": 7,
     "topHardcodedColor": {
-      "value": "#14B8A6",
-      "count": 1
+      "value": "#121317",
+      "count": 2
     },
     "worstFile": {
-      "path": "apps/webapp/app/components/alerts/ChartLegend.tsx",
-      "issueCount": 2
+      "path": "apps/docs/components/dashboard-figures/alerts-channels.tsx",
+      "issueCount": 3
     },
     "uniqueSpacingValues": 1,
     "detectedFrameworkNames": [
       "react",
+      "next",
       "tailwind",
       "headlessui",
       "ariakit",
@@ -72,57 +73,81 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 96 hardcoded values left to tokenize. apps/webapp/app/components/alerts/ChartLegend.tsx has the most (2)"
+    "Nearly there — just 189 hardcoded values left to tokenize. apps/docs/components/dashboard-figures/alerts-channels.tsx has the most (3)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 9,
-      "action": "Replace the hardcoded values in 91 of the 96 findings with tokens or scale steps"
+      "points": 13,
+      "action": "Replace the hardcoded values in 182 of the 189 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 3,
+    "count": 7,
     "byKind": {
-      "explained": 1,
-      "optical-nudge": 2
+      "optical-nudge": 7
     },
     "samples": [
       {
-        "file": "apps/webapp/app/components/dashboard-agent/panel-layout.tsx",
-        "line": 348,
-        "value": "light:shadow-[0_0_20px_rgb(0_0_0/0.08),0_0_6px_rgb(0_0_0/0.04)]",
-        "kind": "explained",
-        "reason": "Light themes need far less shadow to lift the panel off the page, and an even one: any offset reads as a heavier bottom…"
-      },
-      {
         "file": "apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.concurrency/route.tsx",
-        "line": 1073,
+        "line": 1066,
         "value": "pb-[3px]",
         "kind": "optical-nudge",
         "reason": "pb-[3px] is a 2-3px optical adjustment"
       },
       {
         "file": "apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.concurrency/route.tsx",
-        "line": 2322,
+        "line": 2294,
         "value": "pb-[3px]",
         "kind": "optical-nudge",
         "reason": "pb-[3px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/docs/components/dashboard-figures/form-parts.tsx",
+        "line": 277,
+        "value": "pr-[3px]",
+        "kind": "optical-nudge",
+        "reason": "pr-[3px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/docs/components/dashboard-figures/prompt-override.tsx",
+        "line": 41,
+        "value": "pr-[3px]",
+        "kind": "optical-nudge",
+        "reason": "pr-[3px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/docs/components/dashboard-figures/query.tsx",
+        "line": 56,
+        "value": "pr-[3px]",
+        "kind": "optical-nudge",
+        "reason": "pr-[3px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/docs/components/dashboard-figures/webhook-endpoint.tsx",
+        "line": 332,
+        "value": "pr-[3px]",
+        "kind": "optical-nudge",
+        "reason": "pr-[3px] is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 96,
+    "total": 189,
     "critical": 0,
-    "warning": 11,
-    "info": 85
+    "warning": 15,
+    "info": 174
   },
   "driftByType": {
-    "hardcoded-value": 96
+    "hardcoded-value": 189
   },
   "topColors": [
     {
       "value": "#1B2334",
+      "count": 2
+    },
+    {
+      "value": "#121317",
       "count": 2
     },
     {
@@ -148,86 +173,82 @@
     {
       "value": "#2F1D24",
       "count": 1
-    },
-    {
-      "value": "#121317",
-      "count": 1
     }
   ],
   "topSpacing": [
     {
       "value": "0.9rem",
-      "count": 8
+      "count": 11
     },
     {
       "value": "0.86rem",
-      "count": 7
-    },
-    {
-      "value": "0.13rem",
-      "count": 3
-    },
-    {
-      "value": "3px",
-      "count": 2
-    },
-    {
-      "value": "6px",
-      "count": 2
+      "count": 10
     },
     {
       "value": "0.4rem",
-      "count": 2
+      "count": 9
     },
     {
-      "value": "0.15em",
-      "count": 2
+      "value": "0.1rem",
+      "count": 6
     },
     {
-      "value": "2.9rem",
-      "count": 1
+      "value": "5px",
+      "count": 5
+    },
+    {
+      "value": "3px",
+      "count": 4
+    },
+    {
+      "value": "6px",
+      "count": 4
+    },
+    {
+      "value": "0.13rem",
+      "count": 4
     }
   ],
   "worstFiles": [
+    {
+      "file": "apps/docs/components/dashboard-figures/chrome.tsx",
+      "count": 21
+    },
+    {
+      "file": "apps/docs/app/global.css",
+      "count": 14
+    },
+    {
+      "file": "apps/docs/components/mintlify.tsx",
+      "count": 13
+    },
+    {
+      "file": "apps/docs/components/dashboard-figures/concurrency.tsx",
+      "count": 12
+    },
+    {
+      "file": "apps/docs/components/dashboard-figures/run-parts.tsx",
+      "count": 9
+    },
     {
       "file": "apps/webapp/app/routes/admin.data-stores.tsx",
       "count": 8
     },
     {
-      "file": "apps/webapp/app/components/navigation/SideMenu.tsx",
-      "count": 6
+      "file": "apps/docs/components/dashboard-figures/webhook-endpoint.tsx",
+      "count": 8
     },
     {
-      "file": "apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.playground.$agentParam/route.tsx",
-      "count": 6
-    },
-    {
-      "file": "apps/webapp/app/tailwind.css",
-      "count": 6
-    },
-    {
-      "file": "apps/webapp/app/components/dashboard-agent/InvestigationCard.tsx",
-      "count": 5
-    },
-    {
-      "file": "apps/webapp/app/components/runs/v3/ai/AIChatMessages.tsx",
-      "count": 5
-    },
-    {
-      "file": "apps/webapp/app/components/navigation/EnvironmentSelector.tsx",
-      "count": 4
-    },
-    {
-      "file": "apps/webapp/app/components/navigation/SideMenuItem.tsx",
-      "count": 4
+      "file": "apps/docs/components/dashboard-figures/query.tsx",
+      "count": 7
     }
   ],
   "samples": [
     {
       "component": "DashboardAgent",
-      "location": "apps/webapp/app/components/dashboard-agent/DashboardAgent.tsx:52",
+      "location": "apps/webapp/app/components/dashboard-agent/DashboardAgent.tsx:57",
       "entries": [
-        "size: 3px (line 364)"
+        "size: 3px (line 391)"
       ]
     },
     {
@@ -238,10 +259,10 @@
       ]
     },
     {
-      "component": "Page",
-      "location": "apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.agents.$agentParam/route.tsx:212",
+      "component": "SessionsBand",
+      "location": "apps/webapp/app/routes/_app.orgs.$organizationSlug.projects.$projectParam.env.$envParam.agents.$agentParam/route.tsx:317",
       "entries": [
-        "color: #14B8A6 (line 310)"
+        "color: #14B8A6 (line 371)"
       ]
     },
     {
@@ -253,9 +274,9 @@
     },
     {
       "component": "RadioDot",
-      "location": "apps/webapp/app/routes/_app.orgs.$organizationSlug.settings._index/route.tsx:727",
+      "location": "apps/webapp/app/routes/_app.orgs.$organizationSlug.settings._index/route.tsx:730",
       "entries": [
-        "backgroundColor: #6366f1 (line 737)"
+        "backgroundColor: #6366f1 (line 740)"
       ]
     },
     {
@@ -295,9 +316,9 @@
     },
     {
       "component": "apps/webapp/app/components/alerts/LegacyAlertChannelsPage.tsx",
-      "location": "apps/webapp/app/components/alerts/LegacyAlertChannelsPage.tsx:196",
+      "location": "apps/webapp/app/components/alerts/LegacyAlertChannelsPage.tsx:190",
       "entries": [
-        "p-[0.86rem] (line 196)"
+        "p-[0.86rem] (line 190)"
       ]
     },
     {
@@ -308,5 +329,5 @@
       ]
     }
   ],
-  "scanSeconds": 37
+  "scanSeconds": 48
 }

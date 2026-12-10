@@ -3,18 +3,18 @@
   "owner": "jellyfin",
   "name": "jellyfin-web",
   "description": "The Free Software Media System - Official Web Client",
-  "stars": 3985,
+  "stars": 4036,
   "homepage": "https://jellyfin.org",
   "language": "JavaScript",
   "defaultBranch": "master",
-  "commit": "b67d04465ee36680c39acfdc0ca61d908d40c8cc",
-  "generatedAt": "2026-11-13T15:22:59.679Z",
-  "cliVersion": "0.8.23",
-  "score": 52,
+  "commit": "a96b4015dc8414b220c3a4b9db4063fc16a4833e",
+  "generatedAt": "2026-12-09T22:00:20.606Z",
+  "cliVersion": "0.8.26",
+  "score": 51,
   "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 12,
+      "score": 11,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 343,
+    "componentCount": 344,
     "tokenCount": 251,
-    "hardcodedValueCount": 83,
+    "hardcodedValueCount": 84,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 83,
+    "totalDriftCount": 84,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
-    "notedCount": 7,
+    "notedCount": 6,
     "worstFile": {
       "path": "src/apps/dashboard/features/devices/components/DeviceNameCell.tsx",
       "issueCount": 1
@@ -66,20 +66,20 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 83 hardcoded values left to tokenize"
+    "Nearly there — just 84 hardcoded values left to tokenize"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 48,
-      "action": "Replace the hardcoded values in all 83 findings with tokens or scale steps"
+      "points": 49,
+      "action": "Replace the hardcoded values in all 84 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 7,
+    "count": 6,
     "byKind": {
       "optical-nudge": 2,
-      "explained": 4,
+      "explained": 3,
       "known-debt": 1
     },
     "samples": [
@@ -105,13 +105,6 @@
         "reason": "FIXME: 'sliderContainer' is used to wrap slider's pieces"
       },
       {
-        "file": "src/styles/fonts.sized.scss",
-        "line": 13,
-        "value": "27px",
-        "kind": "explained",
-        "reason": "This is supposed to be 1080p, but had to reduce the min height to account for possible browser chrome"
-      },
-      {
         "file": "src/styles/librarybrowser.scss",
         "line": 1155,
         "value": "0.622em 0",
@@ -124,17 +117,24 @@
         "value": "3px",
         "kind": "optical-nudge",
         "reason": "margin-right: 3px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "src/styles/videoosd.scss",
+        "line": 195,
+        "value": "0.125rem",
+        "kind": "optical-nudge",
+        "reason": "margin-right: 0.125rem is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 83,
+    "total": 84,
     "critical": 0,
-    "warning": 45,
+    "warning": 46,
     "info": 38
   },
   "driftByType": {
-    "hardcoded-value": 83
+    "hardcoded-value": 84
   },
   "topColors": [
     {
@@ -143,7 +143,7 @@
     },
     {
       "value": "#00a4dc",
-      "count": 27
+      "count": 28
     },
     {
       "value": "#000",
@@ -207,7 +207,7 @@
   "worstFiles": [
     {
       "file": "src/styles/librarybrowser.scss",
-      "count": 102
+      "count": 101
     },
     {
       "file": "src/components/cardbuilder/card.scss",
@@ -335,5 +335,5 @@
       ]
     }
   ],
-  "scanSeconds": 10
+  "scanSeconds": 9
 }

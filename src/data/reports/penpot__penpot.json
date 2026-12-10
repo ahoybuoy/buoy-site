@@ -3,13 +3,13 @@
   "owner": "penpot",
   "name": "penpot",
   "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
-  "stars": 62321,
+  "stars": 63344,
   "homepage": "https://penpot.app",
   "language": "Clojure",
   "defaultBranch": "develop",
-  "commit": "8715450f535d3cb0da43f8d61ce0d76f1ae081bb",
-  "generatedAt": "2026-11-13T15:31:39.933Z",
-  "cliVersion": "0.8.23",
+  "commit": "10f3fae719b241f4cec1a1685fabad682db34851",
+  "generatedAt": "2026-12-09T22:07:38.604Z",
+  "cliVersion": "0.8.26",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -32,8 +32,8 @@
   },
   "metrics": {
     "componentCount": 7,
-    "tokenCount": 360,
-    "hardcodedValueCount": 62,
+    "tokenCount": 359,
+    "hardcodedValueCount": 45,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 62,
+    "totalDriftCount": 45,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,38 +53,31 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
-    "notedCount": 29,
+    "notedCount": 26,
     "topHardcodedColor": {
-      "value": "#c0c0c2",
+      "value": "#8f9da3",
       "count": 1
     },
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "62 hardcoded values across your components — high density. Most common: #c0c0c2 (1×). Create a design token file (e.g., tokens.css with CSS custom properties)"
+    "45 hardcoded values across your components — high density. Most common: #8f9da3 (1×). Create a design token file (e.g., tokens.css with CSS custom properties)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 62 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 45 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 29,
+    "count": 26,
     "byKind": {
       "optical-nudge": 7,
-      "known-debt": 20,
+      "known-debt": 17,
       "explained": 2
     },
     "samples": [
-      {
-        "file": "frontend/src/app/main/ui/dashboard/import.scss",
-        "line": 413,
-        "value": "\"worksans\", \"vazirmatn\", sans-serif",
-        "kind": "known-debt",
-        "reason": "TODO: Typography does not match any existing DS typography token."
-      },
       {
         "file": "frontend/src/app/main/ui/inspect/code.scss",
         "line": 40,
@@ -119,17 +112,24 @@
         "value": "10",
         "kind": "known-debt",
         "reason": "TODO: no DS z-index token for 10; it keeps the list above the viewer content."
+      },
+      {
+        "file": "frontend/src/app/main/ui/viewer/header.scss",
+        "line": 179,
+        "value": "10",
+        "kind": "known-debt",
+        "reason": "TODO: no DS z-index token for 10; it keeps the menus above the viewer content."
       }
     ]
   },
   "driftSummary": {
-    "total": 62,
+    "total": 45,
     "critical": 0,
-    "warning": 19,
-    "info": 43
+    "warning": 18,
+    "info": 27
   },
   "driftByType": {
-    "hardcoded-value": 62
+    "hardcoded-value": 45
   },
   "topColors": [
     {
@@ -191,22 +191,18 @@
       "count": 4
     },
     {
-      "value": "4px",
+      "value": "4rem",
       "count": 4
     },
     {
-      "value": "4rem",
+      "value": "1.4rem",
       "count": 4
     }
   ],
   "worstFiles": [
     {
       "file": "docs/css/index.css",
-      "count": 149
-    },
-    {
-      "file": "frontend/text-editor/src/fonts.css",
-      "count": 70
+      "count": 142
     },
     {
       "file": "backend/resources/app/templates/styles.css",
@@ -217,12 +213,12 @@
       "count": 34
     },
     {
-      "file": "docs/css/prism-base16-monokai.dark.css",
+      "file": "frontend/resources/styles/common/dependencies/_hljs-light-theme.scss",
       "count": 19
     },
     {
-      "file": "frontend/resources/styles/common/dependencies/_hljs-light-theme.scss",
-      "count": 19
+      "file": "docs/css/prism-base16-monokai.dark.css",
+      "count": 18
     },
     {
       "file": "frontend/resources/styles/common/dependencies/_hljs-dark-theme.scss",
@@ -231,6 +227,10 @@
     {
       "file": "plugins/apps/plugin-api-test-suite/src/ui.css",
       "count": 16
+    },
+    {
+      "file": "frontend/src/app/main/ui/static.scss",
+      "count": 7
     }
   ],
   "samples": [
@@ -254,11 +254,11 @@
     },
     {
       "component": "docs/css/index.css",
-      "location": "docs/css/index.css:74",
+      "location": "docs/css/index.css:77",
       "entries": [
-        "line height: 1.6 (line 74)",
         "spacing: 2rem (line 77)",
-        "spacing: 1rem (line 78)"
+        "spacing: 1rem (line 78)",
+        "spacing: 1rem (line 81)"
       ]
     },
     {
@@ -266,8 +266,8 @@
       "location": "docs/css/prism-base16-monokai.dark.css:4",
       "entries": [
         "font size: 14px (line 4)",
-        "line height: 1.375 (line 5)",
-        "colour: #272822 (line 18)"
+        "colour: #272822 (line 18)",
+        "colour: #f8f8f2 (line 19)"
       ]
     },
     {
@@ -305,15 +305,6 @@
       ]
     },
     {
-      "component": "frontend/resources/styles/common/refactor/mixins.scss",
-      "location": "frontend/resources/styles/common/refactor/mixins.scss:44",
-      "entries": [
-        "line height: 1.2 (line 44)",
-        "line height: 1.2 (line 52)",
-        "line height: 1.2 (line 59)"
-      ]
-    },
-    {
       "component": "frontend/resources/styles/debug.scss",
       "location": "frontend/resources/styles/debug.scss:13",
       "entries": [
@@ -321,21 +312,29 @@
       ]
     },
     {
-      "component": "frontend/src/app/main/ui/alert.scss",
-      "location": "frontend/src/app/main/ui/alert.scss:51",
+      "component": "frontend/src/app/main/ui/auth/login_modal.scss",
+      "location": "frontend/src/app/main/ui/auth/login_modal.scss:78",
       "entries": [
-        "line height: 1.5 (line 51)",
-        "line height: 1.5 (line 62)"
+        "font weight: 500 (line 78)"
       ]
     },
     {
-      "component": "frontend/src/app/main/ui/auth/common.scss",
-      "location": "frontend/src/app/main/ui/auth/common.scss:113",
+      "component": "frontend/src/app/main/ui/comments.scss",
+      "location": "frontend/src/app/main/ui/comments.scss:109",
       "entries": [
-        "line height: 1.2 (line 113)",
-        "line height: 1.2 (line 142)"
+        "font size: 0.75rem (line 109)",
+        "colour: rgb(0 0 0 / 0.5) (line 124)",
+        "font size: 0.75rem (line 457)"
+      ]
+    },
+    {
+      "component": "frontend/src/app/main/ui/components/context_menu_a11y.scss",
+      "location": "frontend/src/app/main/ui/components/context_menu_a11y.scss:72",
+      "entries": [
+        "spacing: 0.5rem (line 72)",
+        "spacing: 1.5rem (line 174)"
       ]
     }
   ],
-  "scanSeconds": 15
+  "scanSeconds": 16
 }

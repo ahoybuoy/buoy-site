@@ -2,19 +2,19 @@
   "repo": "formbricks/formbricks",
   "owner": "formbricks",
   "name": "formbricks",
-  "description": "Open Source Qualtrics Alternative",
-  "stars": 13237,
+  "description": "The Open Source Qualtrics Alternative",
+  "stars": 13351,
   "homepage": "https://formbricks.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "6fa661f909cd415a33710fdefb5af78097fd0672",
-  "generatedAt": "2026-11-13T14:57:09.126Z",
-  "cliVersion": "0.8.23",
-  "score": 94,
+  "commit": "0e0c31161f1166c5cc57db495007f80c4c904253",
+  "generatedAt": "2026-12-09T21:38:54.954Z",
+  "cliVersion": "0.8.26",
+  "score": 93,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 54,
+      "score": 53,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 377,
-    "tokenCount": 295,
-    "hardcodedValueCount": 18,
+    "componentCount": 389,
+    "tokenCount": 296,
+    "hardcodedValueCount": 21,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,9 +41,9 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 18,
+    "totalDriftCount": 22,
     "unusedComponentCount": 0,
-    "repeatedPatternCount": 0,
+    "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
     "semanticMismatchCount": 0,
     "deprecatedPatternCount": 0,
@@ -71,14 +71,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 11 hardcoded values left to tokenize",
+    "Nearly there — just 14 hardcoded values left to tokenize",
     "7 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 6,
-      "action": "Replace the hardcoded values in all 11 findings with tokens or scale steps"
+      "points": 7,
+      "action": "Replace the hardcoded values in all 14 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -90,14 +90,14 @@
     "samples": [
       {
         "file": "packages/survey-ui/src/components/general/calendar.tsx",
-        "line": 242,
+        "line": 244,
         "value": "day:ring-[3px]",
         "kind": "explained",
         "reason": "(4.19:1 against the card, below AA 4.5, and worse the lighter the survey's brand colour is). A tint this light keeps th…"
       },
       {
         "file": "apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/summary/components/SummaryDropOffs.tsx",
-        "line": 21,
+        "line": 22,
         "value": "mt-[3px]",
         "kind": "optical-nudge",
         "reason": "mt-[3px] is a 2-3px optical adjustment"
@@ -133,13 +133,14 @@
     ]
   },
   "driftSummary": {
-    "total": 18,
+    "total": 22,
     "critical": 0,
-    "warning": 6,
-    "info": 12
+    "warning": 7,
+    "info": 15
   },
   "driftByType": {
-    "hardcoded-value": 18
+    "hardcoded-value": 21,
+    "repeated-pattern": 1
   },
   "topColors": [
     {
@@ -167,11 +168,11 @@
       "count": 2
     },
     {
-      "value": "#dd4a68",
+      "value": "rgb(0 0 0/0.8)",
       "count": 1
     },
     {
-      "value": "#999",
+      "value": "#dd4a68",
       "count": 1
     }
   ],
@@ -253,9 +254,9 @@
     },
     {
       "component": "apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/components/export-modal.tsx",
-      "location": "apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/components/export-modal.tsx:204",
+      "location": "apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/components/export-modal.tsx:206",
       "entries": [
-        "pb-[7px] (line 204)"
+        "pb-[7px] (line 206)"
       ]
     },
     {
@@ -281,17 +282,17 @@
     },
     {
       "component": "packages/survey-ui/src/components/general/calendar.tsx",
-      "location": "packages/survey-ui/src/components/general/calendar.tsx:149",
+      "location": "packages/survey-ui/src/components/general/calendar.tsx:152",
       "entries": [
-        "has-focus:ring-[3px] (line 149)"
+        "has-focus:ring-[3px] (line 152)"
       ]
     },
     {
       "component": "packages/survey-ui/src/components/general/calendar.tsx",
-      "location": "packages/survey-ui/src/components/general/calendar.tsx:163",
+      "location": "packages/survey-ui/src/components/general/calendar.tsx:165",
       "entries": [
-        "text-[0.8rem] (line 163)",
-        "text-[0.8rem] (line 168)"
+        "text-[0.8rem] (line 165)",
+        "text-[0.8rem] (line 170)"
       ]
     },
     {
@@ -303,31 +304,31 @@
       ]
     },
     {
+      "component": "packages/survey-ui/src/components/general/date-dropdowns.tsx",
+      "location": "packages/survey-ui/src/components/general/date-dropdowns.tsx:94",
+      "entries": [
+        "focus-visible:ring-[3px] (line 94)"
+      ]
+    },
+    {
+      "component": "packages/survey-ui/src/components/general/dropdown-search.tsx",
+      "location": "packages/survey-ui/src/components/general/dropdown-search.tsx:194",
+      "entries": [
+        "max-sm:text-[16px] (line 194)"
+      ]
+    },
+    {
+      "component": "packages/survey-ui/src/components/general/image-lightbox.tsx",
+      "location": "packages/survey-ui/src/components/general/image-lightbox.tsx:99",
+      "entries": [
+        "backdrop:bg-[rgb(0_0_0/0.8)] (line 99)"
+      ]
+    },
+    {
       "component": "packages/survey-ui/src/components/general/input.tsx",
-      "location": "packages/survey-ui/src/components/general/input.tsx:43",
+      "location": "packages/survey-ui/src/components/general/input.tsx:45",
       "entries": [
-        "focus-visible:ring-[3px] (line 43)"
-      ]
-    },
-    {
-      "component": "packages/survey-ui/src/components/general/radio-group.tsx",
-      "location": "packages/survey-ui/src/components/general/radio-group.tsx:34",
-      "entries": [
-        "focus-visible:ring-[3px] (line 34)"
-      ]
-    },
-    {
-      "component": "packages/survey-ui/src/components/general/textarea.tsx",
-      "location": "packages/survey-ui/src/components/general/textarea.tsx:17",
-      "entries": [
-        "focus-visible:ring-[3px] (line 17)"
-      ]
-    },
-    {
-      "component": "packages/surveys/src/components/general/ending-card.tsx",
-      "location": "packages/surveys/src/components/general/ending-card.tsx:92",
-      "entries": [
-        "mb-[10px] (line 92)"
+        "focus-visible:ring-[3px] (line 45)"
       ]
     }
   ],

@@ -3,13 +3,13 @@
   "owner": "actualbudget",
   "name": "actual",
   "description": "A local-first personal finance app",
-  "stars": 30222,
+  "stars": 30788,
   "homepage": "https://actualbudget.org",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "435750e0c16b0119d8c9d1749a530b3bbe7d32af",
-  "generatedAt": "2026-11-13T15:12:37.433Z",
-  "cliVersion": "0.8.23",
+  "commit": "10a8b3486f73d46021ffda6a24bd581c5e70a8d5",
+  "generatedAt": "2026-12-09T21:52:32.153Z",
+  "cliVersion": "0.8.26",
   "score": 91,
   "tier": "Great",
   "pillars": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 1354,
-    "tokenCount": 25,
-    "hardcodedValueCount": 62,
+    "componentCount": 1374,
+    "tokenCount": 26,
+    "hardcodedValueCount": 60,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 62,
+    "totalDriftCount": 60,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -68,14 +68,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 62 hardcoded values left to tokenize. packages/desktop-client/src/components/reports/reports/Summary.tsx has the most (3)",
+    "Nearly there — just 60 hardcoded values left to tokenize. packages/desktop-client/src/components/reports/reports/Summary.tsx has the most (3)",
     "30 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 9,
-      "action": "Replace the hardcoded values in 59 of the 62 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 57 of the 60 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -86,7 +86,7 @@
     "samples": [
       {
         "file": "packages/desktop-client/src/components/autocomplete/Autocomplete.tsx",
-        "line": 695,
+        "line": 703,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "margin: 2px is a 2-3px optical adjustment"
@@ -108,13 +108,13 @@
     ]
   },
   "driftSummary": {
-    "total": 62,
+    "total": 60,
     "critical": 0,
-    "warning": 8,
-    "info": 54
+    "warning": 9,
+    "info": 51
   },
   "driftByType": {
-    "hardcoded-value": 62
+    "hardcoded-value": 60
   },
   "topColors": [
     {
@@ -156,15 +156,15 @@
       "count": 9
     },
     {
-      "value": "10px",
-      "count": 7
-    },
-    {
       "value": "0.5rem",
       "count": 7
     },
     {
       "value": "1rem",
+      "count": 6
+    },
+    {
+      "value": "10px",
       "count": 6
     },
     {
@@ -176,11 +176,11 @@
       "count": 4
     },
     {
-      "value": "6px",
+      "value": "12px",
       "count": 4
     },
     {
-      "value": "12px",
+      "value": "4rem",
       "count": 4
     }
   ],
@@ -221,17 +221,17 @@
   "samples": [
     {
       "component": "ColorSwatchPicker",
-      "location": "packages/component-library/src/ColorPicker.tsx:85",
+      "location": "packages/component-library/src/ColorPicker.tsx:86",
       "entries": [
-        "gap: 8px (line 133)"
+        "gap: 8px (line 136)"
       ]
     },
     {
       "component": "ColorPicker",
-      "location": "packages/component-library/src/ColorPicker.tsx:152",
+      "location": "packages/component-library/src/ColorPicker.tsx:155",
       "entries": [
-        "padding: 15px (line 177)",
-        "gap: 8px (line 180)"
+        "padding: 15px (line 180)",
+        "gap: 8px (line 183)"
       ]
     },
     {
@@ -245,15 +245,7 @@
       "component": "Notification",
       "location": "packages/desktop-client/src/components/Notifications.tsx:91",
       "entries": [
-        "backgroundColor: rgba(0, 0, 0, .05) (line 336)"
-      ]
-    },
-    {
-      "component": "SharedArrayBufferWarning",
-      "location": "packages/desktop-client/src/components/SharedArrayBufferWarning.tsx:13",
-      "entries": [
-        "marginTop: 10px (line 36)",
-        "marginLeft: 6px (line 54)"
+        "backgroundColor: rgba(0, 0, 0, .05) (line 337)"
       ]
     },
     {
@@ -278,7 +270,7 @@
       "entries": [
         "gap: 1em (line 38)",
         "fontSize: 0.75em (line 45)",
-        "marginTop: 12em (line 264)"
+        "marginTop: 12em (line 271)"
       ]
     },
     {
@@ -291,26 +283,33 @@
     },
     {
       "component": "AccountSyncSidebar",
-      "location": "packages/desktop-client/src/components/accounts/Header.tsx:596",
+      "location": "packages/desktop-client/src/components/accounts/Header.tsx:599",
       "entries": [
-        "marginRight: 4px (line 608)"
+        "marginRight: 4px (line 611)"
       ]
     },
     {
       "component": "ReconcileMenu",
-      "location": "packages/desktop-client/src/components/accounts/Reconcile.tsx:130",
+      "location": "packages/desktop-client/src/components/accounts/Reconcile.tsx:132",
       "entries": [
-        "marginTop: 8px (line 211)"
+        "marginTop: 8px (line 221)"
       ]
     },
     {
       "component": "NearbyPayeeItem",
-      "location": "packages/desktop-client/src/components/autocomplete/PayeeAutocomplete.tsx:809",
+      "location": "packages/desktop-client/src/components/autocomplete/PayeeAutocomplete.tsx:815",
       "entries": [
-        "fontSize: 10px (line 896)",
-        "fontSize: 11px (line 915)"
+        "fontSize: 10px (line 902)",
+        "fontSize: 11px (line 921)"
+      ]
+    },
+    {
+      "component": "FieldMapping",
+      "location": "packages/desktop-client/src/components/banksync/FieldMapping.tsx:45",
+      "entries": [
+        "paddingLeft: 10px (line 111)"
       ]
     }
   ],
-  "scanSeconds": 20
+  "scanSeconds": 16
 }

@@ -3,18 +3,18 @@
   "owner": "usememos",
   "name": "memos",
   "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-  "stars": 64439,
+  "stars": 64990,
   "homepage": "https://usememos.com",
-  "language": "Go",
+  "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "d0c6e2a7afc6de17220f9b439bb077a5aa12f83f",
-  "generatedAt": "2026-11-13T15:34:09.936Z",
-  "cliVersion": "0.8.23",
-  "score": 85,
+  "commit": "a8689b759acd4518bc74044b66a682223a49d539",
+  "generatedAt": "2026-12-09T22:09:37.429Z",
+  "cliVersion": "0.8.26",
+  "score": 84,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 45,
+      "score": 44,
       "max": 60
     },
     "tokenHealth": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 329,
+    "componentCount": 362,
     "tokenCount": 3,
-    "hardcodedValueCount": 25,
+    "hardcodedValueCount": 29,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 25,
+    "totalDriftCount": 29,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -53,7 +53,7 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
-    "notedCount": 3,
+    "notedCount": 5,
     "worstFile": {
       "path": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx",
       "issueCount": 2
@@ -63,62 +63,87 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 25 hardcoded values left to tokenize. web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx has the most (2)"
+    "Nearly there — just 29 hardcoded values left to tokenize. web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx has the most (2)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 15,
-      "action": "Replace the hardcoded values in all 25 findings with tokens or scale steps"
+      "points": 16,
+      "action": "Replace the hardcoded values in all 29 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 3,
+    "count": 5,
     "byKind": {
-      "optical-nudge": 2,
-      "explained": 1
+      "optical-nudge": 5
     },
     "samples": [
       {
-        "file": "web/src/components/SpaceMark.tsx",
-        "line": 10,
-        "value": "rounded-[6px]",
-        "kind": "explained",
-        "reason": "Primary chrome: kept in step with MemosLogo's header scale."
+        "file": "web/src/components/AppSidebar/SidebarAccount.tsx",
+        "line": 100,
+        "value": "pe-[3px]",
+        "kind": "optical-nudge",
+        "reason": "pe-[3px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "web/src/components/AppSidebar/SidebarAccount.tsx",
+        "line": 103,
+        "value": "pe-[3px]",
+        "kind": "optical-nudge",
+        "reason": "pe-[3px] is a 2-3px optical adjustment"
       },
       {
         "file": "web/src/components/AppSidebar/SpaceSwitcher.tsx",
-        "line": 193,
+        "line": 250,
         "value": "me-[3px]",
         "kind": "optical-nudge",
         "reason": "me-[3px] is a 2-3px optical adjustment"
       },
       {
         "file": "web/src/components/CalendarView/CalendarDayCell.tsx",
-        "line": 95,
+        "line": 117,
         "value": "p-[3px]",
         "kind": "optical-nudge",
         "reason": "p-[3px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "web/src/components/MemoEditor/edit/components/EditorSuggestions.tsx",
+        "line": 66,
+        "value": "ps-[3px]",
+        "kind": "optical-nudge",
+        "reason": "ps-[3px] is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 25,
+    "total": 29,
     "critical": 0,
     "warning": 0,
-    "info": 25
+    "info": 29
   },
   "driftByType": {
-    "hardcoded-value": 25
+    "hardcoded-value": 29
   },
   "topColors": [],
   "topSpacing": [
     {
+      "value": "7px",
+      "count": 4
+    },
+    {
       "value": "5px",
-      "count": 1
+      "count": 3
+    },
+    {
+      "value": "9px",
+      "count": 2
     },
     {
       "value": "3px",
+      "count": 1
+    },
+    {
+      "value": "13px",
       "count": 1
     },
     {
@@ -132,18 +157,6 @@
     {
       "value": "26rem",
       "count": 1
-    },
-    {
-      "value": "22rem",
-      "count": 1
-    },
-    {
-      "value": "7px",
-      "count": 1
-    },
-    {
-      "value": "22px",
-      "count": 1
     }
   ],
   "worstFiles": [
@@ -156,11 +169,19 @@
       "count": 4
     },
     {
+      "file": "web/src/components/SpaceMark.tsx",
+      "count": 4
+    },
+    {
       "file": "web/src/index.css",
       "count": 4
     },
     {
       "file": "web/src/components/AttachmentLibrary/AttachmentFileRows.tsx",
+      "count": 3
+    },
+    {
+      "file": "web/src/components/CalendarView/CalendarGrid.tsx",
       "count": 3
     },
     {
@@ -170,14 +191,6 @@
     {
       "file": "web/src/components/PreviewImageDialog.tsx",
       "count": 3
-    },
-    {
-      "file": "web/src/components/SpaceMark.tsx",
-      "count": 3
-    },
-    {
-      "file": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx",
-      "count": 2
     }
   ],
   "samples": [
@@ -213,25 +226,41 @@
     },
     {
       "component": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx",
-      "location": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx:91",
+      "location": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx:95",
       "entries": [
-        "tracking-[0.24em] (line 91)"
+        "tracking-[0.24em] (line 95)"
       ]
     },
     {
       "component": "web/src/components/CalendarView/CalendarDayCell.tsx",
-      "location": "web/src/components/CalendarView/CalendarDayCell.tsx:91",
+      "location": "web/src/components/CalendarView/CalendarDayCell.tsx:113",
       "entries": [
-        "px-[5px] (line 91)",
-        "gap-[3px] (line 148)"
+        "px-[5px] (line 113)",
+        "gap-[3px] (line 190)"
       ]
     },
     {
       "component": "web/src/components/CalendarView/CalendarDayCell.tsx",
-      "location": "web/src/components/CalendarView/CalendarDayCell.tsx:95",
+      "location": "web/src/components/CalendarView/CalendarDayCell.tsx:117",
       "entries": [
-        "rounded-[9px] (line 95)",
-        "rounded-[3px] (line 132)"
+        "rounded-[9px] (line 117)",
+        "rounded-[3px] (line 174)"
+      ]
+    },
+    {
+      "component": "web/src/components/CalendarView/CalendarGrid.tsx",
+      "location": "web/src/components/CalendarView/CalendarGrid.tsx:113",
+      "entries": [
+        "ps-[7px] (line 113)",
+        "sm:ps-[9px] (line 113)",
+        "sm:ps-[13px] (line 113)"
+      ]
+    },
+    {
+      "component": "web/src/components/CalendarView/CalendarYear.tsx",
+      "location": "web/src/components/CalendarView/CalendarYear.tsx:184",
+      "entries": [
+        "p-[7px] (line 184)"
       ]
     },
     {
@@ -239,8 +268,8 @@
       "location": "web/src/components/IdentityLabel.tsx:5",
       "entries": [
         "text-[2rem] (line 5)",
-        "leading-[1.25] (line 31)",
-        "tracking-[-0.015em] (line 31)"
+        "leading-[1.25] (line 38)",
+        "tracking-[-0.015em] (line 38)"
       ]
     },
     {
@@ -259,21 +288,7 @@
         "shadow-[0_1px_4px_rgba(15,23,42,0.4)] (line 36)",
         "shadow-[0_1px_3px_rgba(15,23,42,0.35)] (line 183)"
       ]
-    },
-    {
-      "component": "web/src/components/MemoActionMenu/MemoShareImagePreview.tsx",
-      "location": "web/src/components/MemoActionMenu/MemoShareImagePreview.tsx:48",
-      "entries": [
-        "sm:text-[15px] (line 48)"
-      ]
-    },
-    {
-      "component": "web/src/components/MemoEditor/edit/Toolbar/AudienceMenu.tsx",
-      "location": "web/src/components/MemoEditor/edit/Toolbar/AudienceMenu.tsx:100",
-      "entries": [
-        "rounded-[5px] (line 100)"
-      ]
     }
   ],
-  "scanSeconds": 9
+  "scanSeconds": 8
 }

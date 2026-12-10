@@ -3,18 +3,18 @@
   "owner": "langfuse",
   "name": "langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-  "stars": 37392,
+  "stars": 38416,
   "homepage": "https://langfuse.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "bcd03aedff51cc3a825174acab777d1b26794d09",
-  "generatedAt": "2026-11-13T15:05:46.367Z",
-  "cliVersion": "0.8.23",
-  "score": 92,
+  "commit": "58c78f6cdd9d2f8c5e1db08ec4af1d389f9b49c3",
+  "generatedAt": "2026-12-09T21:46:23.886Z",
+  "cliVersion": "0.8.26",
+  "score": 95,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 54,
+      "score": 55,
       "max": 60
     },
     "tokenHealth": {
@@ -26,14 +26,14 @@
       "max": 10
     },
     "criticalIssues": {
-      "score": 8,
+      "score": 10,
       "max": 10
     }
   },
   "metrics": {
-    "componentCount": 2607,
-    "tokenCount": 352,
-    "hardcodedValueCount": 79,
+    "componentCount": 2972,
+    "tokenCount": 374,
+    "hardcodedValueCount": 78,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,12 +41,12 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "totalDriftCount": 80,
+    "totalDriftCount": 78,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
     "semanticMismatchCount": 0,
-    "deprecatedPatternCount": 1,
+    "deprecatedPatternCount": 0,
     "orphanedTokenCount": 0,
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
@@ -62,7 +62,7 @@
       "path": "web/src/features/traces/components/AdvancedJsonViewer/SimpleMultiSectionViewer.tsx",
       "issueCount": 2
     },
-    "uniqueSpacingValues": 8,
+    "uniqueSpacingValues": 9,
     "detectedFrameworkNames": [
       "react",
       "tailwind",
@@ -70,19 +70,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 79 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/SimpleMultiSectionViewer.tsx has the most (2)",
-    "1 deprecated pattern — migrate to current API"
+    "Nearly there — just 78 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/SimpleMultiSectionViewer.tsx has the most (2)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 6,
-      "action": "Replace the hardcoded values in 73 of the 79 findings with tokens or scale steps"
-    },
-    {
-      "pillar": "criticalIssues",
-      "points": 2,
-      "action": "Migrate 1 deprecated pattern"
+      "points": 5,
+      "action": "Replace the hardcoded values in 71 of the 78 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -92,36 +86,36 @@
     },
     "samples": [
       {
-        "file": "web/src/features/traces/components/TraceTimelineDense/TimelineDense.tsx",
-        "line": 1932,
-        "value": "2px",
-        "kind": "optical-nudge",
-        "reason": "right: 2px is a 2-3px optical adjustment"
-      },
-      {
         "file": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowFixed.tsx",
-        "line": 97,
+        "line": 90,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "top: 2px is a 2-3px optical adjustment"
       },
       {
         "file": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowFixed.tsx",
-        "line": 98,
+        "line": 91,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "right: 2px is a 2-3px optical adjustment"
       },
       {
         "file": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowScrollable.tsx",
-        "line": 97,
+        "line": 93,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "marginLeft: 2px is a 2-3px optical adjustment"
       },
       {
+        "file": "web/src/features/traces/components/TraceTimeline/components/Timeline/Timeline.tsx",
+        "line": 2466,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "right: 2px is a 2-3px optical adjustment"
+      },
+      {
         "file": "web/src/components/table/data-table.tsx",
-        "line": 530,
+        "line": 567,
         "value": "pb-[3px]",
         "kind": "optical-nudge",
         "reason": "pb-[3px] is a 2-3px optical adjustment"
@@ -129,14 +123,13 @@
     ]
   },
   "driftSummary": {
-    "total": 80,
+    "total": 78,
     "critical": 0,
-    "warning": 5,
-    "info": 75
+    "warning": 4,
+    "info": 74
   },
   "driftByType": {
-    "deprecated-pattern": 1,
-    "hardcoded-value": 79
+    "hardcoded-value": 78
   },
   "topColors": [
     {
@@ -150,36 +143,36 @@
   ],
   "topSpacing": [
     {
+      "value": "0.5rem",
+      "count": 6
+    },
+    {
       "value": "4px",
       "count": 5
     },
     {
-      "value": "0.3rem",
-      "count": 4
-    },
-    {
-      "value": "0.2rem",
-      "count": 4
-    },
-    {
       "value": "8px",
-      "count": 3
+      "count": 5
     },
     {
       "value": "5px",
+      "count": 4
+    },
+    {
+      "value": "0.25rem",
       "count": 3
     },
     {
-      "value": "0.5rem",
+      "value": "0.3rem",
       "count": 2
     },
     {
-      "value": "10px",
+      "value": "0.2rem",
       "count": 2
     },
     {
-      "value": "9px",
-      "count": 2
+      "value": "0.75rem",
+      "count": 1
     }
   ],
   "worstFiles": [
@@ -188,8 +181,8 @@
       "count": 7
     },
     {
-      "file": "web/src/features/topics/map/TopicMapExplorer.tsx",
-      "count": 6
+      "file": "web/src/features/app-shell/components/sidebarMotion.module.css",
+      "count": 7
     },
     {
       "file": "web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx",
@@ -208,7 +201,7 @@
       "count": 4
     },
     {
-      "file": "web/src/components/design-system/QueryInput/QueryInput.tsx",
+      "file": "web/src/components/design-system/fields/QueryInput/QueryInput.tsx",
       "count": 4
     },
     {
@@ -219,9 +212,9 @@
   "samples": [
     {
       "component": "Codeblock",
-      "location": "web/src/components/design-system/Codeblock/Codeblock.tsx:112",
+      "location": "web/src/components/design-system/Codeblock/Codeblock.tsx:123",
       "entries": [
-        "fontSize: 0.75rem (line 306)"
+        "fontSize: 0.75rem (line 319)"
       ]
     },
     {
@@ -253,21 +246,6 @@
       ]
     },
     {
-      "component": "TimelineDense",
-      "location": "web/src/features/traces/components/TraceTimelineDense/TimelineDense.tsx:327",
-      "entries": [
-        "fontSize: 10px (line 1368)",
-        "fontSize: 9px (line 1442)"
-      ]
-    },
-    {
-      "component": "GutterContent",
-      "location": "web/src/features/traces/components/TraceTimelineDense/TimelineDense.tsx:1819",
-      "entries": [
-        "fontSize: 10px (line 1942)"
-      ]
-    },
-    {
       "component": "CopyButton",
       "location": "web/src/features/traces/components/AdvancedJsonViewer/components/CopyButton.tsx:21",
       "entries": [
@@ -276,19 +254,19 @@
     },
     {
       "component": "JsonRowFixed",
-      "location": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowFixed.tsx:29",
+      "location": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowFixed.tsx:26",
       "entries": [
-        "paddingLeft: 4px (line 63)",
-        "paddingRight: 4px (line 64)",
-        "fontSize: 9px (line 105)"
+        "paddingLeft: 4px (line 57)",
+        "paddingRight: 4px (line 58)",
+        "fontSize: 9px (line 98)"
       ]
     },
     {
       "component": "JsonRowScrollable",
-      "location": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowScrollable.tsx:29",
+      "location": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowScrollable.tsx:27",
       "entries": [
-        "paddingRight: 4px (line 76)",
-        "marginRight: 4px (line 98)"
+        "paddingRight: 4px (line 72)",
+        "marginRight: 4px (line 94)"
       ]
     },
     {
@@ -304,7 +282,24 @@
       "entries": [
         "color: #6b7280 (line 62)"
       ]
+    },
+    {
+      "component": "MultiSectionJsonViewerHeader",
+      "location": "web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx:24",
+      "entries": [
+        "marginRight: 8px (line 44)",
+        "marginLeft: 8px (line 61)",
+        "fontSize: 0.65rem (line 64)"
+      ]
+    },
+    {
+      "component": "Timeline",
+      "location": "web/src/features/traces/components/TraceTimeline/components/Timeline/Timeline.tsx:490",
+      "entries": [
+        "fontSize: 11px (line 1921)",
+        "fontSize: 10px (line 2264)"
+      ]
     }
   ],
-  "scanSeconds": 74
+  "scanSeconds": 72
 }

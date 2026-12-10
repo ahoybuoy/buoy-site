@@ -3,22 +3,22 @@
   "owner": "frappe",
   "name": "crm",
   "description": "Fully featured, open source CRM",
-  "stars": 3968,
+  "stars": 4107,
   "homepage": "https://frappe.io/crm",
   "language": "Vue",
   "defaultBranch": "develop",
-  "commit": "73ec05a1712909ea2ad0e631e088baa5fa3ea4a5",
-  "generatedAt": "2026-11-13T15:19:39.075Z",
-  "cliVersion": "0.8.23",
-  "score": 59,
-  "tier": "OK",
+  "commit": "966ffb0b52acd099b2e71f1b6a4789aafc1e509f",
+  "generatedAt": "2026-12-09T21:57:25.790Z",
+  "cliVersion": "0.8.26",
+  "score": 85,
+  "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 39,
+      "score": 45,
       "max": 60
     },
     "tokenHealth": {
-      "score": 0,
+      "score": 20,
       "max": 20
     },
     "consistency": {
@@ -31,9 +31,9 @@
     }
   },
   "metrics": {
-    "componentCount": 381,
-    "tokenCount": 0,
-    "hardcodedValueCount": 40,
+    "componentCount": 558,
+    "tokenCount": 19,
+    "hardcodedValueCount": 42,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
@@ -41,7 +41,7 @@
     "colorContrastCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "totalDriftCount": 40,
+    "totalDriftCount": 42,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,51 +51,52 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 2,
+    "highDensityFileCount": 1,
     "vendoredDriftCount": 0,
-    "notedCount": 7,
+    "notedCount": 9,
     "topHardcodedColor": {
       "value": "#FF5F57",
       "count": 1
     },
     "worstFile": {
-      "path": "frontend/src/components/Settings/WorkflowAutomations/WorkflowFlow.vue",
-      "issueCount": 4
+      "path": "frontend/src/components/Settings/ThemeSwitcher.vue",
+      "issueCount": 3
     },
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "Nearly there — just 40 hardcoded values left to tokenize. frontend/src/components/Settings/WorkflowAutomations/WorkflowFlow.vue has the most (4)",
-    "No design token system detected — add CSS custom properties or a utility framework like Tailwind"
+    "Nearly there — just 42 hardcoded values left to tokenize. frontend/src/components/Settings/ThemeSwitcher.vue has the most (3)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 21,
-      "action": "Replace the hardcoded values in all 40 findings with tokens or scale steps"
-    },
-    {
-      "pillar": "tokenHealth",
-      "points": 20,
-      "action": "Add a token system: CSS custom properties, a tokens file or a Tailwind theme"
+      "points": 15,
+      "action": "Replace the hardcoded values in 41 of the 42 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 7,
+    "count": 9,
     "byKind": {
-      "optical-nudge": 7
+      "optical-nudge": 9
     },
     "samples": [
       {
         "file": "frontend/src/components/Controls/Link.vue",
-        "line": 2,
+        "line": 24,
         "value": "px-[2px]",
         "kind": "optical-nudge",
         "reason": "px-[2px] is a 2-3px optical adjustment"
       },
       {
+        "file": "frontend/src/components/SLASection.vue",
+        "line": 89,
+        "value": "mt-[3px]",
+        "kind": "optical-nudge",
+        "reason": "mt-[3px] is a 2-3px optical adjustment"
+      },
+      {
         "file": "frontend/src/components/Settings/Settings.vue",
-        "line": 20,
+        "line": 23,
         "value": "my-[3px]",
         "kind": "optical-nudge",
         "reason": "my-[3px] is a 2-3px optical adjustment"
@@ -120,24 +121,17 @@
         "value": "py-[3px]",
         "kind": "optical-nudge",
         "reason": "py-[3px] is a 2-3px optical adjustment"
-      },
-      {
-        "file": "frontend/src/components/Settings/ThemeSwitcher.vue",
-        "line": 143,
-        "value": "py-[3px]",
-        "kind": "optical-nudge",
-        "reason": "py-[3px] is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 40,
+    "total": 42,
     "critical": 0,
     "warning": 4,
-    "info": 36
+    "info": 38
   },
   "driftByType": {
-    "hardcoded-value": 40
+    "hardcoded-value": 42
   },
   "topColors": [
     {
@@ -157,103 +151,114 @@
       "count": 4
     },
     {
-      "value": "rgb(237, 237, 237)",
-      "count": 2
+      "value": "oklch(1 0 0)",
+      "count": 3
     },
     {
       "value": "#171717",
       "count": 2
     },
     {
-      "value": "#c5c2c2",
+      "value": "oklch(0.967 0.045 91.733)",
       "count": 1
     },
     {
-      "value": "#000",
+      "value": "#c5c2c2",
       "count": 1
     }
   ],
   "topSpacing": [
     {
-      "value": "2rem",
-      "count": 6
-    },
-    {
       "value": "7px",
-      "count": 5
+      "count": 11
     },
     {
       "value": "3px",
-      "count": 5
+      "count": 6
     },
     {
-      "value": "22px",
-      "count": 5
-    },
-    {
-      "value": "9px",
-      "count": 4
+      "value": "8px",
+      "count": 6
     },
     {
       "value": "5px",
+      "count": 5
+    },
+    {
+      "value": "16px",
+      "count": 4
+    },
+    {
+      "value": "4px",
+      "count": 4
+    },
+    {
+      "value": "10px",
+      "count": 4
+    },
+    {
+      "value": "2rem",
       "count": 3
-    },
-    {
-      "value": "15px",
-      "count": 2
-    },
-    {
-      "value": "0.5rem",
-      "count": 2
     }
   ],
   "worstFiles": [
+    {
+      "file": "crm/templates/includes/crm_book.css",
+      "count": 65
+    },
     {
       "file": "frontend/src/components/Settings/ThemeSwitcher.vue",
       "count": 22
     },
     {
-      "file": "frontend/src/components/Settings/WorkflowAutomations/WorkflowFlow.vue",
-      "count": 9
+      "file": "crm/templates/includes/crm_public_form.css",
+      "count": 18
+    },
+    {
+      "file": "frontend/src/components/Calendar/CalendarEventPanel.vue",
+      "count": 12
     },
     {
       "file": "frontend/src/components/Settings/Sla/SlaHolidays.vue",
       "count": 8
     },
     {
-      "file": "frontend/src/components/SidePanelLayout.vue",
-      "count": 6
-    },
-    {
       "file": "frontend/src/components/Activities/AudioPlayer.vue",
       "count": 6
     },
     {
-      "file": "frontend/src/components/Setup/SetupScene.vue",
+      "file": "frontend/src/components/Settings/Enrichment/EnrichmentSettings.vue",
       "count": 4
     },
     {
-      "file": "frontend/src/components/Controls/Grid.vue",
-      "count": 3
-    },
-    {
-      "file": "frontend/src/components/Settings/Settings.vue",
+      "file": "frontend/src/components/GenericRecord/RecordSummary.vue",
       "count": 3
     }
   ],
   "samples": [
     {
-      "component": "frontend/src/components/Activities/CommentArea.vue",
-      "location": "frontend/src/components/Activities/CommentArea.vue:31",
+      "component": "frontend/src/components/Calendar/CalendarEventPanel.vue",
+      "location": "frontend/src/components/Calendar/CalendarEventPanel.vue:56",
       "entries": [
-        "py-[7.5px] (line 31)"
+        "my-[5px] (line 56)",
+        "gap-[3px] (line 61)",
+        "py-[7px] (line 355)"
       ]
     },
     {
-      "component": "frontend/src/components/Controls/Grid.vue",
-      "location": "frontend/src/components/Controls/Grid.vue:13",
+      "component": "frontend/src/components/Calendar/CalendarEventPanel.vue",
+      "location": "frontend/src/components/Calendar/CalendarEventPanel.vue:191",
       "entries": [
-        "rounded-t-[7px] (line 13)"
+        "text-[8px] (line 191)",
+        "text-[8px] (line 240)",
+        "leading-[1.13rem] (line 437)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/Contacts/ContactValueField.vue",
+      "location": "frontend/src/components/Contacts/ContactValueField.vue:53",
+      "entries": [
+        "pl-[35px] (line 53)"
       ]
     },
     {
@@ -264,10 +269,54 @@
       ]
     },
     {
-      "component": "frontend/src/components/Filter.vue",
-      "location": "frontend/src/components/Filter.vue:12",
+      "component": "frontend/src/components/EventNotificationsArea.vue",
+      "location": "frontend/src/components/EventNotificationsArea.vue:34",
       "entries": [
-        "rounded-[5px] (line 12)"
+        "rounded-[8px] (line 34)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/EventNotificationsArea.vue",
+      "location": "frontend/src/components/EventNotificationsArea.vue:37",
+      "entries": [
+        "text-[8px] (line 37)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/Filter.vue",
+      "location": "frontend/src/components/Filter.vue:13",
+      "entries": [
+        "rounded-[5px] (line 13)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/GenericRecord/RecordSummary.vue",
+      "location": "frontend/src/components/GenericRecord/RecordSummary.vue:14",
+      "entries": [
+        "rounded-[10px] (line 14)",
+        "rounded-[10px] (line 31)",
+        "rounded-[10px] (line 53)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/GenericRecord/RecordTimeline.vue",
+      "location": "frontend/src/components/GenericRecord/RecordTimeline.vue:28",
+      "entries": [
+        "sm:[&_.activity-timeline>div]:pl-[13px] (line 28)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/GenericRecord/timeline/TimelineLine.vue",
+      "location": "frontend/src/components/GenericRecord/timeline/TimelineLine.vue:4",
+      "entries": [
+        "ps-[13px] (line 4)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/GroupSummaryTable.vue",
+      "location": "frontend/src/components/GroupSummaryTable.vue:10",
+      "entries": [
+        "rounded-[10px] (line 10)"
       ]
     },
     {
@@ -276,64 +325,7 @@
       "entries": [
         "leading-[0] (line 4)"
       ]
-    },
-    {
-      "component": "frontend/src/components/LayoutHeader.vue",
-      "location": "frontend/src/components/LayoutHeader.vue:5",
-      "entries": [
-        "py-[7px] (line 5)"
-      ]
-    },
-    {
-      "component": "frontend/src/components/Notifications.vue",
-      "location": "frontend/src/components/Notifications.vue:16",
-      "entries": [
-        "pt-[15px] (line 16)"
-      ]
-    },
-    {
-      "component": "frontend/src/components/Settings/Settings.vue",
-      "location": "frontend/src/components/Settings/Settings.vue:17",
-      "entries": [
-        "mt-[5px] (line 17)",
-        "py-[7px] (line 20)",
-        "space-y-[3px] (line 24)"
-      ]
-    },
-    {
-      "component": "frontend/src/components/Settings/ThemeSwitcher.vue",
-      "location": "frontend/src/components/Settings/ThemeSwitcher.vue:15",
-      "entries": [
-        "bg-[#FF5F57] (line 15)",
-        "bg-[#FEBC2D] (line 16)",
-        "bg-[#28C840] (line 17)"
-      ]
-    },
-    {
-      "component": "frontend/src/components/Settings/ThemeSwitcher.vue",
-      "location": "frontend/src/components/Settings/ThemeSwitcher.vue:14",
-      "entries": [
-        "gap-[3px] (line 14)",
-        "gap-[5px] (line 31)",
-        "gap-[3px] (line 62)"
-      ]
-    },
-    {
-      "component": "frontend/src/components/Settings/ThemeSwitcher.vue",
-      "location": "frontend/src/components/Settings/ThemeSwitcher.vue:12",
-      "entries": [
-        "rounded-t-[10.5px] (line 12)",
-        "rounded-t-[10.5px] (line 60)",
-        "rounded-tl-[10.5px] (line 112)"
-      ]
-    },
-    {
-      "component": "frontend/src/components/Settings/WorkflowAutomations/WorkflowFlow.vue",
-      "location": "frontend/src/components/Settings/WorkflowAutomations/WorkflowFlow.vue:166",
-      "entries": [
-        "py-[7px] (line 166)"
-      ]
     }
   ],
-  "scanSeconds": 9
+  "scanSeconds": 10
 }
