@@ -3,18 +3,18 @@
   "owner": "umami-software",
   "name": "umami",
   "description": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
-  "stars": 40695,
+  "stars": 40719,
   "homepage": "https://umami.is",
   "language": "TypeScript",
   "defaultBranch": "master",
   "commit": "71b7be542490e6b7b342e4cf6873af592fbc1833",
-  "generatedAt": "2026-12-09T21:40:23.664Z",
-  "cliVersion": "0.8.26",
-  "score": 87,
-  "tier": "Great",
+  "generatedAt": "2026-12-10T23:30:30.211Z",
+  "cliVersion": "0.8.27",
+  "score": 61,
+  "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 51,
+      "score": 25,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 553,
-    "tokenCount": 12,
-    "hardcodedValueCount": 24,
+    "hardcodedValueCount": 96,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 24,
+    "totalDriftCount": 96,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,31 +47,35 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 8,
     "vendoredDriftCount": 0,
-    "notedCount": 1,
     "topHardcodedColor": {
       "value": "rgba(0, 0, 0, 0.8)",
       "count": 4
     },
     "worstFile": {
-      "path": "src/app/(main)/websites/[websiteId]/settings/SharesTable.tsx",
-      "issueCount": 2
+      "path": "src/components/common/Badge.module.css",
+      "issueCount": 22
     },
     "uniqueSpacingValues": 8,
+    "componentCount": 553,
+    "tokenCount": 12,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 1,
     "detectedFrameworkNames": [
       "react",
       "next"
     ]
   },
   "suggestions": [
-    "Nearly there — just 24 hardcoded values left to tokenize. src/app/(main)/websites/[websiteId]/settings/SharesTable.tsx has the most (2)"
+    "96 hardcoded values to extract. Focus on src/components/common/Badge.module.css (22 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 9,
-      "action": "Replace the hardcoded values in 23 of the 24 findings with tokens or scale steps"
+      "points": 35,
+      "action": "Replace the hardcoded values in 95 of the 96 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -100,6 +100,7 @@
   },
   "driftSummary": {
     "total": 24,
+    "hardcodedValues": 96,
     "critical": 0,
     "warning": 7,
     "info": 17
@@ -151,6 +152,10 @@
       "count": 7
     },
     {
+      "value": "12.25px",
+      "count": 4
+    },
+    {
       "value": "24px",
       "count": 3
     },
@@ -164,10 +169,6 @@
     },
     {
       "value": "12px",
-      "count": 2
-    },
-    {
-      "value": "12.25px",
       "count": 2
     },
     {
@@ -198,11 +199,11 @@
     },
     {
       "file": "src/components/charts/ChartAnnotationMarkers.tsx",
-      "count": 4
+      "count": 5
     },
     {
       "file": "src/components/charts/ChartTooltip.tsx",
-      "count": 4
+      "count": 5
     },
     {
       "file": "src/components/modals/TwoFactorSuccessModal.module.css",
@@ -299,5 +300,5 @@
       ]
     }
   ],
-  "scanSeconds": 15
+  "scanSeconds": 21
 }

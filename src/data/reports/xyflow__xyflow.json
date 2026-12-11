@@ -3,18 +3,18 @@
   "owner": "xyflow",
   "name": "xyflow",
   "description": "React Flow | Svelte Flow | Vue Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev), Svelte (https://svelteflow.dev) and Vue (https://vueflow.dev). Ready out-of-the-box and infinitely customizable.",
-  "stars": 39337,
+  "stars": 39351,
   "homepage": "https://xyflow.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "b3d570725e1e36cfe380417a417159a444c2ac3c",
-  "generatedAt": "2026-12-09T22:10:34.800Z",
-  "cliVersion": "0.8.26",
-  "score": 92,
+  "commit": "a50bf035631cc993177a5d93745363433bba71ab",
+  "generatedAt": "2026-12-11T00:08:36.036Z",
+  "cliVersion": "0.8.27",
+  "score": 82,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 52,
+      "score": 42,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 144,
-    "tokenCount": 29,
-    "hardcodedValueCount": 6,
+    "hardcodedValueCount": 13,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 6,
+    "totalDriftCount": 13,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,8 +47,20 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 3,
     "vendoredDriftCount": 0,
+    "topHardcodedColor": {
+      "value": "#999",
+      "count": 1
+    },
+    "worstFile": {
+      "path": "packages/system/src/styles/init.css",
+      "issueCount": 4
+    },
+    "componentCount": 144,
+    "tokenCount": 29,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
     "notedCount": 2,
     "detectedFrameworkNames": [
       "react",
@@ -62,13 +70,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 6 hardcoded values left to tokenize"
+    "13 hardcoded values to extract. Focus on packages/system/src/styles/init.css (4 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 8,
-      "action": "Replace the hardcoded values in all 6 findings with tokens or scale steps"
+      "points": 18,
+      "action": "Replace the hardcoded values in all 13 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -95,6 +103,7 @@
   },
   "driftSummary": {
     "total": 6,
+    "hardcodedValues": 13,
     "critical": 0,
     "warning": 2,
     "info": 4
@@ -173,7 +182,7 @@
       "entries": [
         "spacing: 15px (line 292)",
         "font size: 10px (line 328)",
-        "colour: #999 (line 335)"
+        "colour: #999 (line 336)"
       ]
     },
     {
@@ -202,5 +211,5 @@
       ]
     }
   ],
-  "scanSeconds": 5
+  "scanSeconds": 7
 }

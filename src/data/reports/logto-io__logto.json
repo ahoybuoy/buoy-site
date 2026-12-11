@@ -3,18 +3,18 @@
   "owner": "logto-io",
   "name": "logto",
   "description": "🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.",
-  "stars": 15045,
+  "stars": 15056,
   "homepage": "https://logto.io",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "6bb7857e79dd00d159026a33d1b60476fb616145",
-  "generatedAt": "2026-12-09T22:03:57.969Z",
-  "cliVersion": "0.8.26",
-  "score": 57,
-  "tier": "OK",
+  "commit": "2019bfde0730f82345b9d906ae0890a570cf394b",
+  "generatedAt": "2026-12-11T00:00:23.412Z",
+  "cliVersion": "0.8.27",
+  "score": 37,
+  "tier": "Bad",
   "pillars": {
     "valueDiscipline": {
-      "score": 20,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1014,
-    "tokenCount": 17,
-    "hardcodedValueCount": 197,
+    "hardcodedValueCount": 377,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 209,
+    "totalDriftCount": 389,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 11,
@@ -51,32 +47,36 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 30,
     "vendoredDriftCount": 0,
-    "notedCount": 2,
     "topHardcodedColor": {
       "value": "#fff",
-      "count": 5
+      "count": 9
     },
     "worstFile": {
-      "path": "packages/console/src/components/Region/index.tsx",
-      "issueCount": 1
+      "path": "packages/device-demo-app/src/App.module.scss",
+      "issueCount": 45
     },
     "uniqueSpacingValues": 1,
+    "componentCount": 1014,
+    "tokenCount": 17,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 2,
     "detectedFrameworkNames": [
       "react",
       "lit"
     ]
   },
   "suggestions": [
-    "Nearly there — just 197 hardcoded values left to tokenize",
+    "377 hardcoded values to extract. Focus on packages/device-demo-app/src/App.module.scss (45 issues)",
     "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 40,
-      "action": "Replace the hardcoded values in 195 of the 197 findings with tokens or scale steps, and remove or reuse 11 unused components and repeated patterns"
+      "points": 60,
+      "action": "Replace the hardcoded values in 375 of the 377 findings with tokens or scale steps, and remove or reuse 11 unused components and repeated patterns"
     },
     {
       "pillar": "tokenHealth",
@@ -113,6 +113,7 @@
   },
   "driftSummary": {
     "total": 209,
+    "hardcodedValues": 377,
     "critical": 0,
     "warning": 24,
     "info": 185
@@ -159,7 +160,7 @@
   "topSpacing": [
     {
       "value": "8px",
-      "count": 3
+      "count": 4
     },
     {
       "value": "64px",
@@ -229,7 +230,8 @@
       "component": "InteractiveDiagram",
       "location": "packages/console/src/pages/Organizations/Introduction/components/InteractiveDiagram/index.tsx:14",
       "entries": [
-        "marginBottom: 8px (line 41)"
+        "marginBottom: 8px (line 41)",
+        "marginBottom: 8px (line 115)"
       ]
     },
     {
@@ -316,5 +318,5 @@
       ]
     }
   ],
-  "scanSeconds": 39
+  "scanSeconds": 53
 }

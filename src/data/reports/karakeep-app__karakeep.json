@@ -3,18 +3,18 @@
   "owner": "karakeep-app",
   "name": "karakeep",
   "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
-  "stars": 31145,
+  "stars": 31170,
   "homepage": "https://karakeep.com",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "7e5d87b0fb374492f11983385f5d2826f45cbf48",
-  "generatedAt": "2026-12-09T22:00:43.243Z",
-  "cliVersion": "0.8.26",
-  "score": 77,
-  "tier": "Good",
+  "generatedAt": "2026-12-10T23:56:06.637Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 37,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 845,
-    "tokenCount": 87,
-    "hardcodedValueCount": 101,
+    "hardcodedValueCount": 327,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 101,
+    "totalDriftCount": 327,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,17 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 8,
-    "vendoredDriftCount": 2,
-    "notedCount": 22,
+    "highDensityFileCount": 22,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#fff",
-      "count": 2
+      "value": "#fde047",
+      "count": 4
     },
     "worstFile": {
-      "path": "apps/landing/src/Pricing.tsx",
-      "issueCount": 5
+      "path": "docs/src/css/custom.css",
+      "issueCount": 73
     },
+    "componentCount": 845,
+    "tokenCount": 87,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 22,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -72,14 +72,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 99 hardcoded values left to tokenize. apps/landing/src/Pricing.tsx has the most (5)",
-    "2 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "327 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on docs/src/css/custom.css (73 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 23,
-      "action": "Replace the hardcoded values in 97 of the 99 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in 325 of the 327 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -135,6 +134,7 @@
   },
   "driftSummary": {
     "total": 101,
+    "hardcodedValues": 327,
     "critical": 0,
     "warning": 19,
     "info": 82
@@ -338,5 +338,5 @@
       ]
     }
   ],
-  "scanSeconds": 18
+  "scanSeconds": 21
 }

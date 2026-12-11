@@ -3,13 +3,13 @@
   "owner": "zitadel",
   "name": "zitadel",
   "description": "ZITADEL - Identity infrastructure, simplified for you.",
-  "stars": 15755,
+  "stars": 15771,
   "homepage": "https://zitadel.com",
   "language": "Go",
   "defaultBranch": "main",
   "commit": "c782a2588f844fffc59aa2e1212a9bcf728a4615",
-  "generatedAt": "2026-12-09T22:10:50.939Z",
-  "cliVersion": "0.8.26",
+  "generatedAt": "2026-12-11T00:08:57.515Z",
+  "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 162,
-    "tokenCount": 86,
-    "hardcodedValueCount": 225,
+    "hardcodedValueCount": 1562,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 225,
+    "totalDriftCount": 1562,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,17 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 1,
-    "vendoredDriftCount": 2,
-    "notedCount": 16,
+    "highDensityFileCount": 168,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#187aff",
-      "count": 3
+      "value": "rgba(#8795a1, 0.2)",
+      "count": 9
     },
     "worstFile": {
-      "path": "apps/docs/components/docs-chat.tsx",
-      "issueCount": 3
+      "path": "console/src/app/pages/projects/apps/app-detail/app-detail.component.scss",
+      "issueCount": 45
     },
+    "componentCount": 162,
+    "tokenCount": 74,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 16,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,14 +71,13 @@
     ]
   },
   "suggestions": [
-    "223 hardcoded values across your components — high density. Most common: #187aff (3×). Add values to your Tailwind theme config instead of using arbitrary values",
-    "2 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "1562 hardcoded values across your components — high density. Most common: rgba(#8795a1, 0.2) (9×). Add values to your Tailwind theme config instead of using arbitrary values"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 223 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 1562 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -133,6 +132,7 @@
   },
   "driftSummary": {
     "total": 225,
+    "hardcodedValues": 1562,
     "critical": 0,
     "warning": 148,
     "info": 77
@@ -333,5 +333,5 @@
       ]
     }
   ],
-  "scanSeconds": 16
+  "scanSeconds": 21
 }

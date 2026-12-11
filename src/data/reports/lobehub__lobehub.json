@@ -3,18 +3,18 @@
   "owner": "lobehub",
   "name": "lobehub",
   "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-  "stars": 86566,
+  "stars": 86583,
   "homepage": "https://lobehub.com",
   "language": "TypeScript",
   "defaultBranch": "canary",
-  "commit": "96910c67a6578f242a256d917d9ebc6b9237df26",
-  "generatedAt": "2026-12-09T22:03:09.263Z",
-  "cliVersion": "0.8.26",
-  "score": 87,
-  "tier": "Great",
+  "commit": "cc6a2a8e76ade1ffe8259c0f5bb6a386de23697d",
+  "generatedAt": "2026-12-10T23:59:19.347Z",
+  "cliVersion": "0.8.27",
+  "score": 78,
+  "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 51,
+      "score": 42,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 5450,
-    "tokenCount": 14,
-    "hardcodedValueCount": 236,
+    "hardcodedValueCount": 500,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 2,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 2,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 238,
+    "totalDriftCount": 502,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 3,
+    "highDensityFileCount": 46,
     "vendoredDriftCount": 0,
-    "notedCount": 2,
     "topHardcodedColor": {
-      "value": "#000",
-      "count": 5
+      "value": "#fff",
+      "count": 12
     },
     "worstFile": {
-      "path": "src/features/Conversation/Messages/EditedFilesCard/index.tsx",
-      "issueCount": 3
+      "path": "packages/canvas-runtime/src/base.css",
+      "issueCount": 49
     },
     "uniqueSpacingValues": 10,
+    "componentCount": 5458,
+    "tokenCount": 14,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 2,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -70,14 +70,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 236 hardcoded values left to tokenize. src/features/Conversation/Messages/EditedFilesCard/index.tsx has the most (3)",
+    "500 hardcoded values to extract. Focus on packages/canvas-runtime/src/base.css (49 issues)",
     "2 color contrast issues — fix immediately"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 9,
-      "action": "Replace the hardcoded values in 223 of the 236 findings with tokens or scale steps"
+      "points": 18,
+      "action": "Replace the hardcoded values in 487 of the 500 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -108,23 +108,24 @@
     ]
   },
   "driftSummary": {
-    "total": 141,
+    "total": 140,
+    "hardcodedValues": 313,
     "critical": 2,
     "warning": 14,
-    "info": 125
+    "info": 124
   },
   "driftByType": {
-    "hardcoded-value": 139,
+    "hardcoded-value": 138,
     "color-contrast": 2
   },
   "topColors": [
     {
-      "value": "#000",
-      "count": 5
+      "value": "#fff",
+      "count": 10
     },
     {
-      "value": "#fff",
-      "count": 4
+      "value": "#000",
+      "count": 5
     },
     {
       "value": "rgba(0,0,0,0.4)",
@@ -154,7 +155,7 @@
   "topSpacing": [
     {
       "value": "1em",
-      "count": 120
+      "count": 196
     },
     {
       "value": "12px",
@@ -174,15 +175,15 @@
     },
     {
       "value": "14px",
-      "count": 5
+      "count": 6
+    },
+    {
+      "value": "2em",
+      "count": 4
     },
     {
       "value": "4px",
       "count": 4
-    },
-    {
-      "value": "2em",
-      "count": 3
     }
   ],
   "worstFiles": [
@@ -199,24 +200,24 @@
       "count": 12
     },
     {
-      "file": "src/spa/router/authRouter.config.tsx",
-      "count": 4
+      "file": "src/features/Conversation/WorkingSidebar/Review/index.tsx",
+      "count": 9
     },
     {
-      "file": "src/components/404/index.tsx",
-      "count": 3
+      "file": "src/features/AgentDocumentsExplorer/DocumentExplorerTree.tsx",
+      "count": 8
     },
     {
-      "file": "src/components/Error/index.tsx",
-      "count": 3
+      "file": "src/layout/AuthProvider/MarketAuth/ProfileSetupModal.tsx",
+      "count": 6
     },
     {
       "file": "src/features/CommunityWorkspaceSettings/index.tsx",
-      "count": 3
+      "count": 5
     },
     {
-      "file": "src/features/MCPPluginDetail/Score/TotalScore.tsx",
-      "count": 3
+      "file": "src/features/Connectors/ConnectorDetail/index.tsx",
+      "count": 5
     }
   ],
   "samples": [
@@ -240,6 +241,7 @@
       "component": "CollapsibleContent",
       "location": "src/components/CollapsibleContent/index.tsx:79",
       "entries": [
+        "size: 1em (line 148)",
         "size: 1em (line 148)"
       ]
     },
@@ -249,14 +251,16 @@
       "entries": [
         "marginTop: 1em (line 43)",
         "marginBottom: 2em (line 46)",
-        "marginBottom: 1em (line 57)"
+        "marginBottom: 2em (line 47)"
       ]
     },
     {
       "component": "HtmlPreviewDrawer",
       "location": "src/components/HtmlPreview/PreviewDrawer.tsx:22",
       "entries": [
-        "size: 1em (line 49)"
+        "size: 1em (line 49)",
+        "size: 1em (line 58)",
+        "size: 1em (line 66)"
       ]
     },
     {
@@ -277,7 +281,9 @@
       "component": "DocumentExplorerTree",
       "location": "src/features/AgentDocumentsExplorer/DocumentExplorerTree.tsx:148",
       "entries": [
-        "size: 1em (line 442)"
+        "size: 1em (line 442)",
+        "size: 1em (line 449)",
+        "size: 1em (line 456)"
       ]
     },
     {
@@ -309,5 +315,5 @@
       ]
     }
   ],
-  "scanSeconds": 119
+  "scanSeconds": 161
 }

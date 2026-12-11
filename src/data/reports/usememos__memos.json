@@ -3,18 +3,18 @@
   "owner": "usememos",
   "name": "memos",
   "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-  "stars": 64990,
+  "stars": 65011,
   "homepage": "https://usememos.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "a8689b759acd4518bc74044b66a682223a49d539",
-  "generatedAt": "2026-12-09T22:09:37.429Z",
-  "cliVersion": "0.8.26",
-  "score": 84,
-  "tier": "Great",
+  "commit": "67159e87aec200f8d02e4d6c7897e4e387d81a64",
+  "generatedAt": "2026-12-11T00:07:26.380Z",
+  "cliVersion": "0.8.27",
+  "score": 72,
+  "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 44,
+      "score": 32,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 362,
-    "tokenCount": 3,
-    "hardcodedValueCount": 29,
+    "hardcodedValueCount": 51,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 29,
+    "totalDriftCount": 51,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,25 +47,29 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 8,
     "vendoredDriftCount": 0,
-    "notedCount": 5,
     "worstFile": {
-      "path": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx",
-      "issueCount": 2
+      "path": "web/src/components/MapView/MapCanvas.tsx",
+      "issueCount": 5
     },
+    "componentCount": 362,
+    "tokenCount": 3,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 5,
     "detectedFrameworkNames": [
       "tailwind"
     ]
   },
   "suggestions": [
-    "Nearly there — just 29 hardcoded values left to tokenize. web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx has the most (2)"
+    "51 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on web/src/components/MapView/MapCanvas.tsx (5 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 16,
-      "action": "Replace the hardcoded values in all 29 findings with tokens or scale steps"
+      "points": 28,
+      "action": "Replace the hardcoded values in all 51 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -117,6 +117,7 @@
   },
   "driftSummary": {
     "total": 29,
+    "hardcodedValues": 51,
     "critical": 0,
     "warning": 0,
     "info": 29
@@ -290,5 +291,5 @@
       ]
     }
   ],
-  "scanSeconds": 8
+  "scanSeconds": 9
 }

@@ -3,18 +3,18 @@
   "owner": "cline",
   "name": "cline",
   "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-  "stars": 72152,
+  "stars": 72169,
   "homepage": "https://cline.bot",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "271201e0432e841a32e04ed4b00ee95d75cf7624",
-  "generatedAt": "2026-12-09T21:54:25.812Z",
-  "cliVersion": "0.8.26",
-  "score": 75,
-  "tier": "Good",
+  "generatedAt": "2026-12-10T23:48:28.475Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 35,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1101,
-    "tokenCount": 826,
-    "hardcodedValueCount": 144,
+    "hardcodedValueCount": 470,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 144,
+    "totalDriftCount": 470,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 5,
-    "vendoredDriftCount": 7,
-    "notedCount": 12,
+    "highDensityFileCount": 56,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#fff",
-      "count": 2
+      "count": 3
     },
     "worstFile": {
-      "path": "apps/vscode/webview-ui/src/components/settings/providers/OcaModelPicker.tsx",
-      "issueCount": 4
+      "path": "sdk/packages/ui/components/agent-ux-verification.css",
+      "issueCount": 35
     },
     "uniqueSpacingValues": 16,
+    "componentCount": 1101,
+    "tokenCount": 665,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 12,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,15 +71,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 137 hardcoded values left to tokenize. apps/vscode/webview-ui/src/components/settings/providers/OcaModelPicker.tsx has the most (4)",
-    "7 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code",
+    "470 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on sdk/packages/ui/components/agent-ux-verification.css (35 issues)",
     "16 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 25,
-      "action": "Replace the hardcoded values in 135 of the 137 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in 468 of the 470 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -135,6 +134,7 @@
   },
   "driftSummary": {
     "total": 144,
+    "hardcodedValues": 470,
     "critical": 0,
     "warning": 9,
     "info": 135
@@ -179,15 +179,15 @@
   "topSpacing": [
     {
       "value": "12px",
-      "count": 35
+      "count": 46
     },
     {
       "value": "8px",
-      "count": 28
+      "count": 29
     },
     {
       "value": "5px",
-      "count": 21
+      "count": 24
     },
     {
       "value": "0.5rem",
@@ -195,11 +195,11 @@
     },
     {
       "value": "4px",
-      "count": 14
+      "count": 16
     },
     {
       "value": "6px",
-      "count": 13
+      "count": 15
     },
     {
       "value": "10px",
@@ -228,6 +228,10 @@
       "count": 19
     },
     {
+      "file": "apps/vscode/webview-ui/src/components/mcp/configuration/tabs/installed/server-row/McpToolRow.tsx",
+      "count": 14
+    },
+    {
       "file": "docs/styles.css",
       "count": 14
     },
@@ -238,10 +242,6 @@
     {
       "file": "apps/vscode/webview-ui/src/components/settings/providers/OcaModelPicker.tsx",
       "count": 11
-    },
-    {
-      "file": "apps/vscode/webview-ui/src/components/mcp/configuration/tabs/installed/server-row/McpToolRow.tsx",
-      "count": 10
     }
   ],
   "samples": [
@@ -321,7 +321,8 @@
       "component": "McpManagementPanel",
       "location": "apps/vscode/webview-ui/src/components/marketplace/MarketplaceView.tsx:755",
       "entries": [
-        "marginRight: 6px (line 798)"
+        "marginRight: 6px (line 798)",
+        "marginRight: 6px (line 818)"
       ]
     },
     {
@@ -341,5 +342,5 @@
       ]
     }
   ],
-  "scanSeconds": 22
+  "scanSeconds": 25
 }

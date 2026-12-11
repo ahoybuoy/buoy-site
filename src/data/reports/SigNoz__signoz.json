@@ -3,13 +3,13 @@
   "owner": "SigNoz",
   "name": "signoz",
   "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
-  "stars": 32823,
+  "stars": 32831,
   "homepage": "https://signoz.io",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "9a3653e19e7acd6c6ed9a2281560e078f86a2ea7",
-  "generatedAt": "2026-12-09T21:51:18.112Z",
-  "cliVersion": "0.8.26",
+  "commit": "9843b3bf436c605dceaceedc9c60a25c27799434",
+  "generatedAt": "2026-12-10T23:44:48.110Z",
+  "cliVersion": "0.8.27",
   "score": 20,
   "tier": "Bad",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1591,
-    "tokenCount": 0,
-    "hardcodedValueCount": 597,
+    "hardcodedValueCount": 4783,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 597,
+    "totalDriftCount": 4783,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,29 +47,33 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 382,
     "vendoredDriftCount": 0,
-    "notedCount": 37,
     "topHardcodedColor": {
-      "value": "#1890ff",
-      "count": 4
+      "value": "#f0f0f0",
+      "count": 10
     },
     "worstFile": {
-      "path": "frontend/src/components/QueryBuilderV2/QueryV2/QueryAggregation/QueryAggregationSelect.tsx",
-      "issueCount": 2
+      "path": "frontend/src/container/ApiMonitoring/Explorer/Domains/DomainDetails/DomainDetails.styles.scss",
+      "issueCount": 101
     },
     "uniqueSpacingValues": 12,
+    "componentCount": 1591,
+    "tokenCount": 0,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 37,
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "597 hardcoded values to extract. Focus on frontend/src/components/QueryBuilderV2/QueryV2/QueryAggregation/QueryAggregationSelect.tsx (2 issues)",
+    "4783 hardcoded values across your components — high density. Most common: #f0f0f0 (10×). Create a design token file (e.g., tokens.css with CSS custom properties)",
     "No design token system detected — add CSS custom properties or a utility framework like Tailwind"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 594 of the 597 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 4780 of the 4783 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -134,6 +134,7 @@
   },
   "driftSummary": {
     "total": 597,
+    "hardcodedValues": 4783,
     "critical": 0,
     "warning": 28,
     "info": 569
@@ -147,16 +148,16 @@
       "count": 10
     },
     {
+      "value": "#1890ff",
+      "count": 9
+    },
+    {
       "value": "rgba(0, 0, 0, 0.45)",
       "count": 7
     },
     {
       "value": "rgb(136, 136, 136)",
       "count": 7
-    },
-    {
-      "value": "#1890ff",
-      "count": 6
     },
     {
       "value": "rgba(0, 0, 0, 0.85)",
@@ -182,7 +183,7 @@
     },
     {
       "value": "16px",
-      "count": 325
+      "count": 326
     },
     {
       "value": "4px",
@@ -262,7 +263,8 @@
       "component": "QuerySection",
       "location": "frontend/src/container/FormAlertRules/QuerySection.tsx:33",
       "entries": [
-        "gap: 1rem (line 300)"
+        "gap: 1rem (line 300)",
+        "gap: 1rem (line 331)"
       ]
     },
     {
@@ -283,7 +285,8 @@
       "component": "ContextLogRenderer",
       "location": "frontend/src/container/LogDetailedView/ContextView/ContextLogRenderer.tsx:27",
       "entries": [
-        "padding: 16px (line 168)"
+        "padding: 16px (line 168)",
+        "padding: 16px (line 185)"
       ]
     },
     {
@@ -311,7 +314,9 @@
       "component": "MetricsAggregateSection",
       "location": "frontend/src/components/QueryBuilderV2/QueryV2/MerticsAggregateSection/MetricsAggregateSection.tsx:23",
       "entries": [
-        "color: #1890ff (line 113)"
+        "color: #1890ff (line 113)",
+        "color: #1890ff (line 145)",
+        "color: #1890ff (line 183)"
       ]
     },
     {
@@ -329,5 +334,5 @@
       ]
     }
   ],
-  "scanSeconds": 26
+  "scanSeconds": 33
 }

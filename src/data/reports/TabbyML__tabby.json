@@ -3,18 +3,18 @@
   "owner": "TabbyML",
   "name": "tabby",
   "description": "Self-hosted AI coding assistant",
-  "stars": 33944,
+  "stars": 33945,
   "homepage": "https://tabbyml.com",
   "language": "Rust",
   "defaultBranch": "main",
   "commit": "21b29048d7bcf6b94f9f482f2d0fd05efadfd19f",
-  "generatedAt": "2026-12-09T21:52:10.187Z",
-  "cliVersion": "0.8.26",
-  "score": 95,
-  "tier": "Great",
+  "generatedAt": "2026-12-10T23:45:44.653Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 55,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 293,
-    "tokenCount": 72,
-    "hardcodedValueCount": 7,
+    "hardcodedValueCount": 134,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 7,
+    "totalDriftCount": 134,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,8 +47,20 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 4,
     "vendoredDriftCount": 0,
+    "topHardcodedColor": {
+      "value": "rgba(255, 0, 0, 0.2)",
+      "count": 2
+    },
+    "worstFile": {
+      "path": "ee/tabby-webserver/ui/_next/static/css/1df4303b470c4ade.css",
+      "issueCount": 59
+    },
+    "componentCount": 293,
+    "tokenCount": 72,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": true,
     "notedCount": 4,
     "detectedFrameworkNames": [
       "react",
@@ -60,13 +68,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 7 hardcoded values left to tokenize"
+    "134 hardcoded values to extract. Focus on ee/tabby-webserver/ui/_next/static/css/1df4303b470c4ade.css (59 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 5,
-      "action": "Replace the hardcoded values in all 7 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in all 134 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -107,6 +115,7 @@
   },
   "driftSummary": {
     "total": 7,
+    "hardcodedValues": 134,
     "critical": 0,
     "warning": 5,
     "info": 2
@@ -268,5 +277,5 @@
       ]
     }
   ],
-  "scanSeconds": 13
+  "scanSeconds": 10
 }

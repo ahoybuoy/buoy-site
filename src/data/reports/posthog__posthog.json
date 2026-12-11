@@ -3,18 +3,18 @@
   "owner": "posthog",
   "name": "posthog",
   "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
-  "stars": 41464,
+  "stars": 41482,
   "homepage": "https://posthog.com",
   "language": "Python",
   "defaultBranch": "master",
   "commit": "91bf421c3992a75773e7b2a5194978f76b57fa22",
-  "generatedAt": "2026-12-09T21:45:10.693Z",
-  "cliVersion": "0.8.26",
-  "score": 81,
-  "tier": "Great",
+  "generatedAt": "2026-12-10T23:36:41.498Z",
+  "cliVersion": "0.8.27",
+  "score": 34,
+  "tier": "Bad",
   "pillars": {
     "valueDiscipline": {
-      "score": 47,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 6642,
-    "tokenCount": 686,
-    "hardcodedValueCount": 416,
+    "hardcodedValueCount": 3245,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 1,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 1,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 425,
+    "totalDriftCount": 3254,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 4,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 2,
+    "highDensityFileCount": 231,
     "vendoredDriftCount": 0,
-    "notedCount": 87,
     "topHardcodedColor": {
       "value": "#fff",
-      "count": 5
+      "count": 31
     },
     "worstFile": {
-      "path": "frontend/src/lib/KeaDevTools.tsx",
-      "issueCount": 6
+      "path": "frontend/src/lib/components/MarkdownNotebook/MarkdownNotebook.scss",
+      "issueCount": 141
     },
     "uniqueSpacingValues": 5,
+    "componentCount": 6642,
+    "tokenCount": 681,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 87,
     "detectedFrameworkNames": [
       "react",
       "tailwind",
@@ -71,15 +71,15 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 416 hardcoded values left to tokenize. frontend/src/lib/KeaDevTools.tsx has the most (6)",
+    "3245 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on frontend/src/lib/components/MarkdownNotebook/MarkdownNotebook.scss (141 issues)",
     "1 color contrast issue — fix immediately",
     "4 deprecated patterns — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 13,
-      "action": "Replace the hardcoded values in 400 of the 416 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
+      "points": 60,
+      "action": "Replace the hardcoded values in 3229 of the 3245 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
     },
     {
       "pillar": "criticalIssues",
@@ -140,9 +140,10 @@
   },
   "driftSummary": {
     "total": 418,
+    "hardcodedValues": 3237,
     "critical": 0,
-    "warning": 289,
-    "info": 129
+    "warning": 285,
+    "info": 133
   },
   "driftByType": {
     "hardcoded-value": 411,
@@ -152,7 +153,15 @@
   "topColors": [
     {
       "value": "#fff",
-      "count": 27
+      "count": 30
+    },
+    {
+      "value": "rgba(0,0,0,0.55)",
+      "count": 7
+    },
+    {
+      "value": "rgba(0,0,0,0.6)",
+      "count": 7
     },
     {
       "value": "#1d1f27",
@@ -160,15 +169,7 @@
     },
     {
       "value": "#fafafa",
-      "count": 3
-    },
-    {
-      "value": "rgba(0,0,0,0.55)",
-      "count": 3
-    },
-    {
-      "value": "rgba(0,0,0,0.6)",
-      "count": 3
+      "count": 5
     },
     {
       "value": "#e0e1d9",
@@ -256,7 +257,8 @@
       "component": "KeyAndProps",
       "location": "frontend/src/lib/KeaDevTools.tsx:470",
       "entries": [
-        "background: #fafafa (line 497)"
+        "background: #fafafa (line 497)",
+        "background: #fafafa (line 513)"
       ]
     },
     {
@@ -279,8 +281,8 @@
       "location": "frontend/src/lib/KeaDevTools.tsx:1597",
       "entries": [
         "background: #fff (line 1700)",
-        "color: rgba(0,0,0,0.7) (line 1707)",
-        "color: rgba(0,0,0,0.55) (line 1710)"
+        "background: #fff (line 1750)",
+        "color: rgba(0,0,0,0.7) (line 1707)"
       ]
     },
     {
@@ -288,8 +290,8 @@
       "location": "frontend/src/lib/KeaDevTools.tsx:1904",
       "entries": [
         "color: rgba(0,0,0,0.55) (line 2167)",
-        "background: #ffffff (line 2239)",
-        "color: rgba(0,0,0,0.6) (line 2288)"
+        "color: rgba(0,0,0,0.55) (line 2169)",
+        "color: rgba(0,0,0,0.55) (line 2171)"
       ]
     },
     {
@@ -297,8 +299,8 @@
       "location": "frontend/src/lib/KeaDevTools.tsx:2479",
       "entries": [
         "background: #fff (line 2620)",
-        "color: rgba(0,0,0,0.6) (line 2646)",
-        "background: #fafafa (line 2774)"
+        "background: #fff (line 2762)",
+        "color: rgba(0,0,0,0.6) (line 2646)"
       ]
     },
     {
@@ -345,5 +347,5 @@
       ]
     }
   ],
-  "scanSeconds": 183
+  "scanSeconds": 231
 }

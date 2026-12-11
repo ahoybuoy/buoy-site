@@ -3,18 +3,18 @@
   "owner": "hedgedoc",
   "name": "hedgedoc",
   "description": "HedgeDoc - Ideas grow better together",
-  "stars": 7605,
+  "stars": 7609,
   "homepage": "https://hedgedoc.org",
   "language": "TypeScript",
   "defaultBranch": "develop",
   "commit": "389206fce19abb92c8a2490e0ae95c66f1ea0903",
-  "generatedAt": "2026-12-09T21:58:42.439Z",
-  "cliVersion": "0.8.26",
-  "score": 77,
+  "generatedAt": "2026-12-10T23:53:47.210Z",
+  "cliVersion": "0.8.27",
+  "score": 61,
   "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 57,
+      "score": 41,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 2310,
-    "tokenCount": 0,
-    "hardcodedValueCount": 38,
+    "hardcodedValueCount": 222,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 38,
+    "totalDriftCount": 222,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,28 +47,32 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 12,
     "vendoredDriftCount": 0,
-    "notedCount": 7,
     "topHardcodedColor": {
-      "value": "#b51f08",
-      "count": 1
+      "value": "#005cc5",
+      "count": 5
     },
     "worstFile": {
-      "path": "frontend/src/app/(editor)/layout.tsx",
-      "issueCount": 1
+      "path": "frontend/global-styles/github-markdown.scss",
+      "issueCount": 135
     },
+    "componentCount": 2310,
+    "tokenCount": 0,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 7,
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "Nearly there — just 38 hardcoded values left to tokenize",
+    "222 hardcoded values to extract. Focus on frontend/global-styles/github-markdown.scss (135 issues)",
     "No design token system detected — add CSS custom properties or a utility framework like Tailwind"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 3,
-      "action": "Replace the hardcoded values in 33 of the 38 findings with tokens or scale steps"
+      "points": 19,
+      "action": "Replace the hardcoded values in 217 of the 222 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -133,6 +133,7 @@
   },
   "driftSummary": {
     "total": 38,
+    "hardcodedValues": 222,
     "critical": 0,
     "warning": 16,
     "info": 22
@@ -343,5 +344,5 @@
       ]
     }
   ],
-  "scanSeconds": 16
+  "scanSeconds": 19
 }

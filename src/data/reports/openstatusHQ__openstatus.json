@@ -7,14 +7,14 @@
   "homepage": "https://openstatus.dev",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "d847ea642cd8098850a304727668213c4791d3ee",
-  "generatedAt": "2026-12-09T22:06:21.307Z",
-  "cliVersion": "0.8.26",
-  "score": 95,
+  "commit": "7ee7ea9345a9f7505d86224d99adac42c8b20bf7",
+  "generatedAt": "2026-12-11T00:03:19.150Z",
+  "cliVersion": "0.8.27",
+  "score": 92,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 55,
+      "score": 52,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 2383,
-    "tokenCount": 145,
-    "hardcodedValueCount": 74,
+    "hardcodedValueCount": 93,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 74,
+    "totalDriftCount": 93,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,13 +47,17 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
-    "vendoredDriftCount": 17,
-    "notedCount": 3,
+    "highDensityFileCount": 6,
+    "vendoredDriftCount": 0,
     "worstFile": {
-      "path": "apps/dashboard/src/components/content/chart/range-plot.tsx",
-      "issueCount": 2
+      "path": "apps/dashboard/src/components/content/detail/event-list.tsx",
+      "issueCount": 6
     },
+    "componentCount": 2387,
+    "tokenCount": 140,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 3,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -66,14 +66,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 57 hardcoded values left to tokenize. apps/dashboard/src/components/content/chart/range-plot.tsx has the most (2)",
-    "17 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "Nearly there — just 93 hardcoded values left to tokenize. apps/dashboard/src/components/content/detail/event-list.tsx has the most (6)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 5,
-      "action": "Replace the hardcoded values in 52 of the 57 findings with tokens or scale steps"
+      "points": 8,
+      "action": "Replace the hardcoded values in 88 of the 93 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -107,6 +106,7 @@
   },
   "driftSummary": {
     "total": 74,
+    "hardcodedValues": 93,
     "critical": 0,
     "warning": 0,
     "info": 74
@@ -266,5 +266,5 @@
       ]
     }
   ],
-  "scanSeconds": 37
+  "scanSeconds": 46
 }

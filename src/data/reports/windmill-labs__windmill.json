@@ -3,18 +3,18 @@
   "owner": "windmill-labs",
   "name": "windmill",
   "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
-  "stars": 19046,
+  "stars": 19063,
   "homepage": "https://windmill.dev",
   "language": "Rust",
   "defaultBranch": "main",
-  "commit": "0ae0b61e17ab05b9c1ccfac5ed84ce62664f75cb",
-  "generatedAt": "2026-12-09T22:10:29.142Z",
-  "cliVersion": "0.8.26",
-  "score": 85,
-  "tier": "Great",
+  "commit": "4d3de91bc88ca12473bef91a411780a16c142b23",
+  "generatedAt": "2026-12-11T00:08:28.290Z",
+  "cliVersion": "0.8.27",
+  "score": 36,
+  "tier": "Bad",
   "pillars": {
     "valueDiscipline": {
-      "score": 49,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 2087,
-    "tokenCount": 421,
-    "hardcodedValueCount": 110,
+    "hardcodedValueCount": 641,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 114,
+    "totalDriftCount": 645,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,29 +47,33 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 2,
+    "highDensityFileCount": 32,
     "vendoredDriftCount": 0,
-    "notedCount": 22,
     "topHardcodedColor": {
-      "value": "#fef2f2",
-      "count": 1
+      "value": "#88c0d0",
+      "count": 20
     },
     "worstFile": {
-      "path": "frontend/src/lib/components/flows/propPicker/OutputPickerInner.svelte",
-      "issueCount": 3
+      "path": "frontend/static/tailwind_full.css",
+      "issueCount": 184
     },
     "uniqueSpacingValues": 4,
+    "componentCount": 2088,
+    "tokenCount": 421,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 22,
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "Nearly there — just 110 hardcoded values left to tokenize. frontend/src/lib/components/flows/propPicker/OutputPickerInner.svelte has the most (3)",
+    "641 hardcoded values to extract. Focus on frontend/static/tailwind_full.css (184 issues)",
     "4 deprecated patterns — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 11,
-      "action": "Replace the hardcoded values in 105 of the 110 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in 636 of the 641 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -133,6 +133,7 @@
   },
   "driftSummary": {
     "total": 114,
+    "hardcodedValues": 641,
     "critical": 0,
     "warning": 30,
     "info": 84
@@ -181,12 +182,16 @@
       "count": 14
     },
     {
+      "value": "8px",
+      "count": 7
+    },
+    {
       "value": "4px",
       "count": 7
     },
     {
-      "value": "8px",
-      "count": 4
+      "value": "12px",
+      "count": 5
     },
     {
       "value": "26px",
@@ -203,10 +208,6 @@
     {
       "value": "0.5rem",
       "count": 3
-    },
-    {
-      "value": "0.45rem",
-      "count": 2
     }
   ],
   "worstFiles": [
@@ -235,11 +236,11 @@
       "count": 25
     },
     {
-      "file": "frontend/src/lib/components/ScriptEditor.svelte",
+      "file": "frontend/src/lib/components/tutorials/OperatorTour.svelte",
       "count": 9
     },
     {
-      "file": "frontend/src/lib/components/apps/editor/settingsPanel/inputEditor/ColorInput.svelte",
+      "file": "frontend/src/lib/components/ScriptEditor.svelte",
       "count": 9
     }
   ],
@@ -248,24 +249,24 @@
       "component": "DbtProjectPanel",
       "location": "frontend/src/lib/components/dbt/DbtProjectPanel.svelte:1",
       "entries": [
-        "padding-left: 15px (template)"
+        "padding-left: 15px (line 145)"
       ]
     },
     {
       "component": "RawAppPreview",
       "location": "frontend/src/lib/components/raw_apps/RawAppPreview.svelte:1",
       "entries": [
-        "background: #fef2f2 (template)",
-        "color: #991b1b (template)"
+        "background: #fef2f2 (line 361)",
+        "color: #991b1b (line 361)"
       ]
     },
     {
       "component": "OperatorTour",
       "location": "frontend/src/lib/components/tutorials/OperatorTour.svelte:1",
       "entries": [
-        "margin-bottom: 12px (template)",
-        "margin-top: 8px (template)",
-        "margin-top: 12px (template)"
+        "margin-bottom: 12px (line 40)",
+        "margin-bottom: 12px (line 48)",
+        "margin-bottom: 12px (line 56)"
       ]
     },
     {
@@ -307,9 +308,9 @@
     },
     {
       "component": "frontend/src/lib/components/Login.svelte",
-      "location": "frontend/src/lib/components/Login.svelte:851",
+      "location": "frontend/src/lib/components/Login.svelte:855",
       "entries": [
-        "text-[10px] (line 851)"
+        "text-[10px] (line 855)"
       ]
     },
     {
@@ -335,5 +336,5 @@
       ]
     }
   ],
-  "scanSeconds": 44
+  "scanSeconds": 53
 }

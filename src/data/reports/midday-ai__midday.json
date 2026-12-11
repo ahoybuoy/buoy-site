@@ -8,8 +8,8 @@
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "51587319f26a0ffaa9dfccab1920373cb65689b7",
-  "generatedAt": "2026-12-09T21:35:59.276Z",
-  "cliVersion": "0.8.26",
+  "generatedAt": "2026-12-10T23:24:35.013Z",
+  "cliVersion": "0.8.27",
   "score": 30,
   "tier": "Bad",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1412,
-    "tokenCount": 206,
-    "hardcodedValueCount": 454,
+    "hardcodedValueCount": 2287,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 9,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 9,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 466,
+    "totalDriftCount": 2299,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 3,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 9,
-    "vendoredDriftCount": 27,
-    "notedCount": 48,
+    "highDensityFileCount": 163,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#878787",
-      "count": 108
+      "count": 328
     },
     "worstFile": {
-      "path": "packages/ui/src/components/animations/chat-demo-animation.tsx",
-      "issueCount": 25
+      "path": "apps/dashboard/src/components/customer-details.tsx",
+      "issueCount": 154
     },
     "uniqueSpacingValues": 2,
+    "componentCount": 1412,
+    "tokenCount": 190,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 48,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,15 +71,14 @@
     ]
   },
   "suggestions": [
-    "427 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/ui/src/components/animations/chat-demo-animation.tsx (25 issues)",
-    "27 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code",
+    "2287 hardcoded values across your components — high density. Most common: #878787 (328×). Add values to your Tailwind theme config instead of using arbitrary values",
     "9 color contrast issues — fix immediately"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 424 of the 427 findings with tokens or scale steps, and remove or reuse 3 unused components and repeated patterns"
+      "action": "Replace the hardcoded values in 2284 of the 2287 findings with tokens or scale steps, and remove or reuse 3 unused components and repeated patterns"
     },
     {
       "pillar": "criticalIssues",
@@ -139,6 +138,7 @@
   },
   "driftSummary": {
     "total": 466,
+    "hardcodedValues": 2287,
     "critical": 9,
     "warning": 266,
     "info": 191
@@ -184,12 +184,12 @@
   ],
   "topSpacing": [
     {
-      "value": "15px",
-      "count": 4
+      "value": "8px",
+      "count": 5
     },
     {
-      "value": "8px",
-      "count": 3
+      "value": "15px",
+      "count": 4
     },
     {
       "value": "5px",
@@ -222,12 +222,12 @@
       "count": 154
     },
     {
-      "file": "packages/ui/src/components/animations/invoice-prompt-animation.tsx",
-      "count": 76
+      "file": "packages/ui/src/components/animations/chat-demo-animation.tsx",
+      "count": 87
     },
     {
-      "file": "packages/ui/src/components/animations/chat-demo-animation.tsx",
-      "count": 57
+      "file": "packages/ui/src/components/animations/invoice-prompt-animation.tsx",
+      "count": 76
     },
     {
       "file": "packages/ui/src/components/animations/receipt-attachment-animation.tsx",
@@ -303,7 +303,8 @@
       "location": "packages/ui/src/components/animations/chat-demo-animation.tsx:2142",
       "entries": [
         "background: rgba(255,255,255,0.02) (line 2166)",
-        "color: rgba(255,255,255,0.94) (line 2186)"
+        "color: rgba(255,255,255,0.94) (line 2186)",
+        "color: rgba(255,255,255,0.94) (line 2221)"
       ]
     },
     {
@@ -346,10 +347,10 @@
       "location": "packages/ui/src/components/animations/chat-demo-animation.tsx:2690",
       "entries": [
         "color: #111827 (line 2721)",
-        "background: rgba(34,197,94,0.12) (line 2734)",
-        "background: rgba(59,130,246,0.12) (line 2735)"
+        "color: #111827 (line 2795)",
+        "color: #111827 (line 2824)"
       ]
     }
   ],
-  "scanSeconds": 25
+  "scanSeconds": 31
 }

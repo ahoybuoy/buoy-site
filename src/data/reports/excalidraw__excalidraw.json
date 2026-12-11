@@ -3,18 +3,18 @@
   "owner": "excalidraw",
   "name": "excalidraw",
   "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-  "stars": 137170,
+  "stars": 137215,
   "homepage": "https://excalidraw.com",
   "language": "TypeScript",
   "defaultBranch": "master",
   "commit": "02fbf77ded170d9405ca7c4b94f30c4652d8278a",
-  "generatedAt": "2026-12-09T21:40:03.259Z",
-  "cliVersion": "0.8.26",
-  "score": 62,
-  "tier": "Good",
+  "generatedAt": "2026-12-10T23:30:03.548Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 22,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 443,
-    "tokenCount": 123,
-    "hardcodedValueCount": 84,
+    "hardcodedValueCount": 612,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 84,
+    "totalDriftCount": 612,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,31 +47,35 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 1,
+    "highDensityFileCount": 60,
     "vendoredDriftCount": 0,
-    "notedCount": 13,
     "topHardcodedColor": {
       "value": "#fff",
-      "count": 5
+      "count": 22
     },
     "worstFile": {
-      "path": "packages/excalidraw/components/PublishLibrary.tsx",
-      "issueCount": 3
+      "path": "packages/excalidraw/components/TTDDialog/TTDDialog.scss",
+      "issueCount": 59
     },
     "uniqueSpacingValues": 13,
+    "componentCount": 443,
+    "tokenCount": 123,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 13,
     "detectedFrameworkNames": [
       "react",
       "next"
     ]
   },
   "suggestions": [
-    "Nearly there — just 84 hardcoded values left to tokenize. packages/excalidraw/components/PublishLibrary.tsx has the most (3)"
+    "612 hardcoded values across your components — high density. Most common: #fff (22×). You already define 123 tokens: use them where the value matches and add tokens for the rest"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 38,
-      "action": "Replace the hardcoded values in 83 of the 84 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in 611 of the 612 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -131,9 +131,10 @@
   },
   "driftSummary": {
     "total": 84,
+    "hardcodedValues": 612,
     "critical": 0,
-    "warning": 51,
-    "info": 33
+    "warning": 47,
+    "info": 37
   },
   "driftByType": {
     "hardcoded-value": 84
@@ -331,5 +332,5 @@
       ]
     }
   ],
-  "scanSeconds": 9
+  "scanSeconds": 10
 }

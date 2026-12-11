@@ -3,13 +3,13 @@
   "owner": "toeverything",
   "name": "AFFiNE",
   "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
-  "stars": 82683,
+  "stars": 82723,
   "homepage": "https://affine.pro",
   "language": "TypeScript",
   "defaultBranch": "canary",
-  "commit": "753aae75b3f9125fe0b36efdae5eea426a551153",
-  "generatedAt": "2026-12-09T22:09:16.043Z",
-  "cliVersion": "0.8.26",
+  "commit": "49dbee6125d6e8f6891db14b461002999503bfa9",
+  "generatedAt": "2026-12-11T00:06:58.476Z",
+  "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 72,
-    "tokenCount": 91,
-    "hardcodedValueCount": 2,
+    "hardcodedValueCount": 10,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 67,
+    "totalDriftCount": 75,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 64,
@@ -51,8 +47,16 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 2,
     "vendoredDriftCount": 0,
+    "worstFile": {
+      "path": "packages/frontend/component/src/theme/fonts.css",
+      "issueCount": 5
+    },
+    "componentCount": 72,
+    "tokenCount": 91,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
     "notedCount": 0,
     "detectedFrameworkNames": [
       "react",
@@ -65,13 +69,13 @@
     ]
   },
   "suggestions": [
-    "2 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values"
+    "10 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/frontend/component/src/theme/fonts.css (5 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 2 findings with tokens or scale steps, and remove or reuse 65 unused components and repeated patterns"
+      "action": "Replace the hardcoded values in all 10 findings with tokens or scale steps, and remove or reuse 65 unused components and repeated patterns"
     }
   ],
   "noted": {
@@ -81,6 +85,7 @@
   },
   "driftSummary": {
     "total": 67,
+    "hardcodedValues": 10,
     "critical": 0,
     "warning": 0,
     "info": 67
@@ -135,5 +140,5 @@
       ]
     }
   ],
-  "scanSeconds": 34
+  "scanSeconds": 43
 }

@@ -3,18 +3,18 @@
   "owner": "linkwarden",
   "name": "linkwarden",
   "description": "⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve what matters, all in one place.",
-  "stars": 20649,
+  "stars": 20661,
   "homepage": "https://linkwarden.app",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "a244b74bc31e9fdba3ec5c9c760d7fb05d732292",
-  "generatedAt": "2026-12-09T22:01:09.708Z",
-  "cliVersion": "0.8.26",
-  "score": 88,
+  "generatedAt": "2026-12-10T23:56:38.466Z",
+  "cliVersion": "0.8.27",
+  "score": 83,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 48,
+      "score": 43,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 275,
-    "tokenCount": 45,
-    "hardcodedValueCount": 16,
+    "hardcodedValueCount": 24,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 16,
+    "totalDriftCount": 24,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 1,
     "vendoredDriftCount": 0,
-    "notedCount": 0,
     "topHardcodedColor": {
-      "value": "#FFFFFF",
-      "count": 3
+      "value": "#6B7280",
+      "count": 4
     },
     "worstFile": {
-      "path": "apps/mobile/components/ActionSheets/LinkDetailsSheet.tsx",
-      "issueCount": 2
+      "path": "apps/mobile/components/DashboardSection.tsx",
+      "issueCount": 5
     },
     "uniqueSpacingValues": 1,
+    "componentCount": 275,
+    "tokenCount": 45,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 0,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -73,13 +73,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 16 hardcoded values left to tokenize. apps/mobile/components/ActionSheets/LinkDetailsSheet.tsx has the most (2)"
+    "24 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on apps/mobile/components/DashboardSection.tsx (5 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 12,
-      "action": "Replace the hardcoded values in all 16 findings with tokens or scale steps"
+      "points": 17,
+      "action": "Replace the hardcoded values in all 24 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -89,6 +89,7 @@
   },
   "driftSummary": {
     "total": 16,
+    "hardcodedValues": 24,
     "critical": 0,
     "warning": 9,
     "info": 7
@@ -98,11 +99,11 @@
   },
   "topColors": [
     {
-      "value": "#FFFFFF",
-      "count": 3
+      "value": "#6B7280",
+      "count": 4
     },
     {
-      "value": "#6B7280",
+      "value": "#FFFFFF",
       "count": 3
     },
     {
@@ -162,6 +163,10 @@
       "count": 2
     },
     {
+      "file": "apps/mobile/components/ActionSheets/ReaderSettingsSheet.tsx",
+      "count": 2
+    },
+    {
       "file": "apps/web/components/IconGrid.tsx",
       "count": 2
     },
@@ -179,10 +184,6 @@
     },
     {
       "file": "apps/mobile/components/LinkListing.tsx",
-      "count": 1
-    },
-    {
-      "file": "apps/mobile/components/ActionSheets/DeleteAccountSheet.tsx",
       "count": 1
     }
   ],
@@ -235,7 +236,8 @@
       "component": "StepperRow",
       "location": "apps/mobile/components/ActionSheets/ReaderSettingsSheet.tsx:72",
       "entries": [
-        "color: #6B7280 (line 92)"
+        "color: #6B7280 (line 92)",
+        "color: #6B7280 (line 102)"
       ]
     },
     {
@@ -276,5 +278,5 @@
       ]
     }
   ],
-  "scanSeconds": 8
+  "scanSeconds": 10
 }

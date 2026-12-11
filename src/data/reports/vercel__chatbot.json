@@ -3,18 +3,18 @@
   "owner": "vercel",
   "name": "chatbot",
   "description": "A full-featured, hackable Next.js AI chatbot built by Vercel",
-  "stars": 21110,
+  "stars": 21113,
   "homepage": "https://chatbot.ai-sdk.dev",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "a8989b522fa3672a2ae52f053105e40993b36ca1",
-  "generatedAt": "2026-12-09T22:09:42.394Z",
-  "cliVersion": "0.8.26",
-  "score": 90,
-  "tier": "Great",
+  "generatedAt": "2026-12-11T00:07:31.995Z",
+  "cliVersion": "0.8.27",
+  "score": 63,
+  "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 50,
+      "score": 23,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 366,
-    "tokenCount": 79,
-    "hardcodedValueCount": 19,
+    "hardcodedValueCount": 68,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 19,
+    "totalDriftCount": 68,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,13 +47,17 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 8,
     "vendoredDriftCount": 0,
-    "notedCount": 10,
     "worstFile": {
-      "path": "app/(auth)/layout.tsx",
-      "issueCount": 1
+      "path": "components/chat/sidebar-history.tsx",
+      "issueCount": 19
     },
+    "componentCount": 366,
+    "tokenCount": 79,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 10,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -67,13 +67,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 19 hardcoded values left to tokenize"
+    "68 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on components/chat/sidebar-history.tsx (19 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 10,
-      "action": "Replace the hardcoded values in all 19 findings with tokens or scale steps"
+      "points": 37,
+      "action": "Replace the hardcoded values in all 68 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -128,6 +128,7 @@
   },
   "driftSummary": {
     "total": 19,
+    "hardcodedValues": 68,
     "critical": 0,
     "warning": 1,
     "info": 18

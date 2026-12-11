@@ -3,18 +3,18 @@
   "owner": "dubinc",
   "name": "dub",
   "description": "The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.",
-  "stars": 25268,
+  "stars": 25272,
   "homepage": "https://dub.link",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "d491d094ff6d0285916338ce9df27a21690df4e8",
-  "generatedAt": "2026-12-09T21:34:30.126Z",
-  "cliVersion": "0.8.26",
-  "score": 92,
+  "generatedAt": "2026-12-10T23:22:40.293Z",
+  "cliVersion": "0.8.27",
+  "score": 86,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 54,
+      "score": 48,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1350,
-    "tokenCount": 39,
-    "hardcodedValueCount": 46,
+    "hardcodedValueCount": 80,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 51,
+    "totalDriftCount": 85,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 4,
     "orphanedComponentCount": 0,
@@ -51,17 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 3,
-    "vendoredDriftCount": 4,
-    "notedCount": 2,
+    "highDensityFileCount": 10,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#000000",
-      "count": 1
+      "value": "#536471",
+      "count": 2
     },
     "worstFile": {
-      "path": "apps/web/app/[domain]/[key]/inspect/page.tsx",
-      "issueCount": 3
+      "path": "apps/web/styles/globals.css",
+      "issueCount": 8
     },
+    "componentCount": 1350,
+    "tokenCount": 39,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 2,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -70,15 +70,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 42 hardcoded values left to tokenize. apps/web/app/[domain]/[key]/inspect/page.tsx has the most (3)",
-    "4 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code",
+    "80 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/web/styles/globals.css (8 issues)",
     "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 6,
-      "action": "Replace the hardcoded values in 39 of the 42 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
+      "points": 12,
+      "action": "Replace the hardcoded values in 77 of the 80 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
     },
     {
       "pillar": "criticalIssues",
@@ -110,6 +109,7 @@
   },
   "driftSummary": {
     "total": 51,
+    "hardcodedValues": 80,
     "critical": 0,
     "warning": 8,
     "info": 43
@@ -291,5 +291,5 @@
       ]
     }
   ],
-  "scanSeconds": 22
+  "scanSeconds": 29
 }

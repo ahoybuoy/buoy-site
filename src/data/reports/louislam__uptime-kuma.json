@@ -3,13 +3,13 @@
   "owner": "louislam",
   "name": "uptime-kuma",
   "description": "A fancy self-hosted monitoring tool",
-  "stars": 95380,
+  "stars": 95403,
   "homepage": "https://uptime.kuma.pet",
   "language": "JavaScript",
   "defaultBranch": "master",
   "commit": "d8e08ffb17a8ce7bfffaf362e303fb4f60be2048",
-  "generatedAt": "2026-12-09T22:04:02.724Z",
-  "cliVersion": "0.8.26",
+  "generatedAt": "2026-12-11T00:00:29.120Z",
+  "cliVersion": "0.8.27",
   "score": 35,
   "tier": "Bad",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 187,
-    "tokenCount": 0,
-    "hardcodedValueCount": 80,
+    "hardcodedValueCount": 434,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 80,
+    "totalDriftCount": 434,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,27 +47,35 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 36,
     "vendoredDriftCount": 0,
-    "notedCount": 6,
+    "topHardcodedColor": {
+      "value": "#ededed",
+      "count": 5
+    },
     "worstFile": {
-      "path": "src/components/settings/APIKeys.vue",
-      "issueCount": 2
+      "path": "src/assets/app.scss",
+      "issueCount": 60
     },
     "uniqueSpacingValues": 8,
+    "componentCount": 187,
+    "tokenCount": 0,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 6,
     "detectedFrameworkNames": [
       "vue",
       "bootstrap"
     ]
   },
   "suggestions": [
-    "80 hardcoded values to extract. Focus on src/components/settings/APIKeys.vue (2 issues)"
+    "434 hardcoded values across your components — high density. Most common: #ededed (5×). Create a design token file (e.g., tokens.css with CSS custom properties)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 80 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 434 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -132,6 +136,7 @@
   },
   "driftSummary": {
     "total": 80,
+    "hardcodedValues": 434,
     "critical": 0,
     "warning": 22,
     "info": 58
@@ -175,36 +180,36 @@
   ],
   "topSpacing": [
     {
+      "value": "8px",
+      "count": 57
+    },
+    {
       "value": "10px",
-      "count": 31
+      "count": 32
     },
     {
       "value": "5px",
-      "count": 21
+      "count": 23
     },
     {
       "value": "20px",
-      "count": 18
+      "count": 19
     },
     {
       "value": "4px",
       "count": 12
     },
     {
-      "value": "8px",
-      "count": 11
-    },
-    {
       "value": "1.3rem",
       "count": 10
     },
     {
-      "value": "40px",
-      "count": 6
+      "value": "12px",
+      "count": 7
     },
     {
-      "value": "6px",
-      "count": 4
+      "value": "40px",
+      "count": 6
     }
   ],
   "worstFiles": [
@@ -246,91 +251,92 @@
       "component": "Details",
       "location": "src/pages/Details.vue:1",
       "entries": [
-        "font-size: 30px (template)",
-        "padding: 10px (template)"
+        "font-size: 30px (line 162)",
+        "padding: 10px (line 360)"
       ]
     },
     {
       "component": "ManageMaintenance",
       "location": "src/pages/ManageMaintenance.vue:1",
       "entries": [
-        "font-size: 13px (template)"
+        "font-size: 13px (line 89)"
       ]
     },
     {
       "component": "Setup",
       "location": "src/pages/Setup.vue:1",
       "entries": [
-        "font-size: 28px (template)",
-        "margin-top: 5px (template)"
+        "font-size: 28px (line 7)",
+        "margin-top: 5px (line 7)"
       ]
     },
     {
       "component": "SetupDatabase",
       "location": "src/pages/SetupDatabase.vue:1",
       "entries": [
-        "font-size: 28px (template)",
-        "margin-top: 5px (template)"
+        "font-size: 28px (line 6)",
+        "margin-top: 5px (line 6)"
       ]
     },
     {
       "component": "46elks",
       "location": "src/components/notifications/46elks.vue:1",
       "entries": [
-        "margin-top: 8px (template)"
+        "margin-top: 8px (line 62)"
       ]
     },
     {
       "component": "AlertNow",
       "location": "src/components/notifications/AlertNow.vue:1",
       "entries": [
-        "margin-top: 8px (template)"
+        "margin-top: 8px (line 18)"
       ]
     },
     {
       "component": "Bale",
       "location": "src/components/notifications/Bale.vue:1",
       "entries": [
-        "margin-top: 8px (template)"
+        "margin-top: 8px (line 39)",
+        "margin-top: 8px (line 43)"
       ]
     },
     {
       "component": "Brevo",
       "location": "src/components/notifications/Brevo.vue:1",
       "entries": [
-        "margin-top: 8px (template)"
+        "margin-top: 8px (line 56)"
       ]
     },
     {
       "component": "Cellsynt",
       "location": "src/components/notifications/Cellsynt.vue:1",
       "entries": [
-        "margin-top: 8px (template)"
+        "margin-top: 8px (line 103)"
       ]
     },
     {
       "component": "GoogleChat",
       "location": "src/components/notifications/GoogleChat.vue:1",
       "entries": [
-        "margin-top: 8px (template)"
+        "margin-top: 8px (line 18)"
       ]
     },
     {
       "component": "GoogleSheets",
       "location": "src/components/notifications/GoogleSheets.vue:1",
       "entries": [
-        "margin-bottom: 12px (template)",
-        "padding-left: 20px (template)",
-        "font-size: 12px (template)"
+        "margin-bottom: 12px (line 17)",
+        "padding-left: 20px (line 18)",
+        "font-size: 12px (line 34)"
       ]
     },
     {
       "component": "JiraServiceManagement",
       "location": "src/components/notifications/JiraServiceManagement.vue:1",
       "entries": [
-        "margin-top: 8px (template)"
+        "margin-top: 8px (line 8)"
       ]
     }
   ],
-  "scanSeconds": 4
+  "scanSeconds": 5
 }

@@ -3,18 +3,18 @@
   "owner": "erxes",
   "name": "erxes",
   "description": "erxes is an AI-native, source-available enterprise experience OS (XOS) where people work alongside AI assistants, AI agents, and AI employees.",
-  "stars": 4117,
+  "stars": 4118,
   "homepage": "https://erxes.io",
   "language": "TypeScript",
   "defaultBranch": "postgre",
-  "commit": "53b9afe0dd8a96b5ab57f07900f35d312632dafa",
-  "generatedAt": "2026-12-09T21:55:29.422Z",
-  "cliVersion": "0.8.26",
-  "score": 100,
+  "commit": "fe311326893067c41925f49e4e17ef0a25955427",
+  "generatedAt": "2026-12-10T23:49:44.139Z",
+  "cliVersion": "0.8.27",
+  "score": 98,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 60,
+      "score": 58,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 2669,
-    "tokenCount": 185,
-    "hardcodedValueCount": 4,
+    "hardcodedValueCount": 23,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 4,
+    "totalDriftCount": 23,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,8 +47,20 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
-    "vendoredDriftCount": 1,
+    "highDensityFileCount": 3,
+    "vendoredDriftCount": 0,
+    "topHardcodedColor": {
+      "value": "rgb(255 255 255 / 0.75)",
+      "count": 1
+    },
+    "worstFile": {
+      "path": "apps/web/src/styles.css",
+      "issueCount": 10
+    },
+    "componentCount": 2686,
+    "tokenCount": 196,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
     "notedCount": 1,
     "detectedFrameworkNames": [
       "react",
@@ -60,10 +68,15 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 3 hardcoded values left to tokenize",
-    "1 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "Nearly there — just 23 hardcoded values left to tokenize. apps/web/src/styles.css has the most (10)"
   ],
-  "pathTo100": [],
+  "pathTo100": [
+    {
+      "pillar": "valueDiscipline",
+      "points": 2,
+      "action": "Replace the hardcoded values in 17 of the 23 findings with tokens or scale steps"
+    }
+  ],
   "noted": {
     "count": 1,
     "byKind": {
@@ -81,6 +94,7 @@
   },
   "driftSummary": {
     "total": 4,
+    "hardcodedValues": 23,
     "critical": 0,
     "warning": 2,
     "info": 2
@@ -151,7 +165,7 @@
   "worstFiles": [
     {
       "file": "apps/web/src/styles.css",
-      "count": 9
+      "count": 10
     },
     {
       "file": "packages/ui/src/modules/blocks/editor.css",
@@ -176,11 +190,11 @@
     },
     {
       "component": "apps/web/src/styles.css",
-      "location": "apps/web/src/styles.css:114",
+      "location": "apps/web/src/styles.css:140",
       "entries": [
-        "shadow: 0 0 0 0 transparent (line 114)",
-        "colour: oklch(0.55 0.25 295) (line 287)",
-        "colour: oklch(0.6 0.15 220) (line 293)"
+        "shadow: 0 0 0 0 transparent (line 140)",
+        "shadow: 0 0 0 14px transparent (line 199)",
+        "colour: oklch(0.55 0.25 295) (line 354)"
       ]
     },
     {
@@ -202,5 +216,5 @@
       ]
     }
   ],
-  "scanSeconds": 23
+  "scanSeconds": 28
 }

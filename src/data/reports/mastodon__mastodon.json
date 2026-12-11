@@ -3,18 +3,18 @@
   "owner": "mastodon",
   "name": "mastodon",
   "description": "Your self-hosted, globally interconnected microblogging community",
-  "stars": 50645,
+  "stars": 50653,
   "homepage": "https://joinmastodon.org",
   "language": "Ruby",
   "defaultBranch": "main",
-  "commit": "0de93163c80dbf94627cd8fcca8c02b5e618207c",
-  "generatedAt": "2026-12-09T22:04:16.152Z",
-  "cliVersion": "0.8.26",
-  "score": 75,
-  "tier": "Good",
+  "commit": "d87c4aa7fc9893c889f546574366e89b3ca83272",
+  "generatedAt": "2026-12-11T00:00:46.009Z",
+  "cliVersion": "0.8.27",
+  "score": 34,
+  "tier": "Bad",
   "pillars": {
     "valueDiscipline": {
-      "score": 41,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 633,
-    "tokenCount": 7,
-    "hardcodedValueCount": 59,
+    "hardcodedValueCount": 1477,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 59,
+    "totalDriftCount": 1477,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,8 +47,20 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 36,
     "vendoredDriftCount": 0,
+    "topHardcodedColor": {
+      "value": "#fff",
+      "count": 17
+    },
+    "worstFile": {
+      "path": "app/javascript/styles/mastodon/components.scss",
+      "issueCount": 583
+    },
+    "componentCount": 633,
+    "tokenCount": 7,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
     "notedCount": 18,
     "detectedFrameworkNames": [
       "react",
@@ -60,13 +68,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 59 hardcoded values left to tokenize"
+    "1477 hardcoded values across your components — high density. Most common: #fff (17×). You already define 7 tokens: use them where the value matches and add tokens for the rest"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 19,
-      "action": "Replace the hardcoded values in 58 of the 59 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in 1476 of the 1477 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -126,13 +134,14 @@
     ]
   },
   "driftSummary": {
-    "total": 59,
+    "total": 58,
+    "hardcodedValues": 1477,
     "critical": 0,
     "warning": 4,
-    "info": 55
+    "info": 54
   },
   "driftByType": {
-    "hardcoded-value": 59
+    "hardcoded-value": 58
   },
   "topColors": [
     {
@@ -171,7 +180,7 @@
   "topSpacing": [
     {
       "value": "8px",
-      "count": 113
+      "count": 112
     },
     {
       "value": "16px",
@@ -336,5 +345,5 @@
       ]
     }
   ],
-  "scanSeconds": 13
+  "scanSeconds": 16
 }

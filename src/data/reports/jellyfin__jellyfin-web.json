@@ -3,18 +3,18 @@
   "owner": "jellyfin",
   "name": "jellyfin-web",
   "description": "The Free Software Media System - Official Web Client",
-  "stars": 4036,
+  "stars": 4040,
   "homepage": "https://jellyfin.org",
   "language": "JavaScript",
   "defaultBranch": "master",
-  "commit": "a96b4015dc8414b220c3a4b9db4063fc16a4833e",
-  "generatedAt": "2026-12-09T22:00:20.606Z",
-  "cliVersion": "0.8.26",
-  "score": 51,
+  "commit": "8a0135549f1e8244c6f8790b0bd9c2883d203421",
+  "generatedAt": "2026-12-10T23:55:39.839Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
   "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 11,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 344,
-    "tokenCount": 251,
-    "hardcodedValueCount": 84,
+    "hardcodedValueCount": 723,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 84,
+    "totalDriftCount": 723,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,14 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 61,
     "vendoredDriftCount": 0,
-    "notedCount": 6,
+    "topHardcodedColor": {
+      "value": "#fff",
+      "count": 38
+    },
     "worstFile": {
-      "path": "src/apps/dashboard/features/devices/components/DeviceNameCell.tsx",
-      "issueCount": 1
+      "path": "src/styles/librarybrowser.scss",
+      "issueCount": 101
     },
     "uniqueSpacingValues": 4,
+    "componentCount": 344,
+    "tokenCount": 251,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 6,
     "detectedFrameworkNames": [
       "react",
       "mui",
@@ -66,13 +70,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 84 hardcoded values left to tokenize"
+    "723 hardcoded values across your components — high density. Most common: #fff (38×). Use the `sx` prop or `theme.palette` instead of inline colors"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 49,
-      "action": "Replace the hardcoded values in all 84 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in all 723 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -129,6 +133,7 @@
   },
   "driftSummary": {
     "total": 84,
+    "hardcodedValues": 723,
     "critical": 0,
     "warning": 46,
     "info": 38
@@ -189,7 +194,7 @@
     },
     {
       "value": "2em",
-      "count": 10
+      "count": 12
     },
     {
       "value": "0.1em",
@@ -257,7 +262,9 @@
       "component": "ParentalControl",
       "location": "src/apps/dashboard/features/users/components/ParentalControl.tsx:70",
       "entries": [
-        "marginBottom: 2em (line 439)"
+        "marginBottom: 2em (line 439)",
+        "marginBottom: 2em (line 463)",
+        "marginBottom: 2em (line 487)"
       ]
     },
     {
@@ -335,5 +342,5 @@
       ]
     }
   ],
-  "scanSeconds": 9
+  "scanSeconds": 10
 }

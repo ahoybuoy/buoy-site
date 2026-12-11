@@ -3,18 +3,18 @@
   "owner": "supabase",
   "name": "supabase",
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-  "stars": 115940,
+  "stars": 115963,
   "homepage": "https://supabase.com",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "efe05ab012adce3b54fc772b7fa957afbaa9cfae",
-  "generatedAt": "2026-12-09T21:34:07.208Z",
-  "cliVersion": "0.8.26",
-  "score": 87,
-  "tier": "Great",
+  "commit": "d417257154f57d6d78e86ee82af69e7cdc805803",
+  "generatedAt": "2026-12-10T23:22:09.498Z",
+  "cliVersion": "0.8.27",
+  "score": 66,
+  "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 49,
+      "score": 28,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 5134,
-    "tokenCount": 1134,
-    "hardcodedValueCount": 279,
+    "hardcodedValueCount": 814,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 287,
+    "totalDriftCount": 822,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 7,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 4,
-    "vendoredDriftCount": 2,
-    "notedCount": 23,
+    "highDensityFileCount": 77,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#111718",
-      "count": 9
+      "count": 25
     },
     "worstFile": {
-      "path": "apps/studio/components/interfaces/Database/Policies/PolicyEditorPanel/LockedQuerySection.tsx",
-      "issueCount": 3
+      "path": "packages/config/code-hike.css",
+      "issueCount": 66
     },
     "uniqueSpacingValues": 6,
+    "componentCount": 5128,
+    "tokenCount": 865,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 23,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -73,16 +73,15 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 277 hardcoded values left to tokenize. apps/studio/components/interfaces/Database/Policies/PolicyEditorPanel/LockedQuerySection.tsx has the most (3)",
-    "2 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code",
+    "814 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/config/code-hike.css (66 issues)",
     "7 repeated patterns — extract to shared components",
     "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 11,
-      "action": "Replace the hardcoded values in 265 of the 277 findings with tokens or scale steps, and remove or reuse 7 unused components and repeated patterns"
+      "points": 32,
+      "action": "Replace the hardcoded values in 802 of the 814 findings with tokens or scale steps, and remove or reuse 7 unused components and repeated patterns"
     },
     {
       "pillar": "criticalIssues",
@@ -143,9 +142,10 @@
   },
   "driftSummary": {
     "total": 284,
+    "hardcodedValues": 803,
     "critical": 0,
-    "warning": 65,
-    "info": 219
+    "warning": 63,
+    "info": 221
   },
   "driftByType": {
     "deprecated-pattern": 1,
@@ -174,19 +174,23 @@
       "count": 8
     },
     {
+      "value": "#888",
+      "count": 7
+    },
+    {
       "value": "#F4FFFA",
       "count": 7
     },
     {
       "value": "#232323",
       "count": 7
-    },
-    {
-      "value": "#9296AA",
-      "count": 6
     }
   ],
   "topSpacing": [
+    {
+      "value": "0.8125rem",
+      "count": 23
+    },
     {
       "value": "2px",
       "count": 9
@@ -194,10 +198,6 @@
     {
       "value": "0.5rem",
       "count": 9
-    },
-    {
-      "value": "0.8125rem",
-      "count": 8
     },
     {
       "value": "1rem",
@@ -250,7 +250,7 @@
       "count": 17
     },
     {
-      "file": "apps/www/styles/globals.css",
+      "file": "apps/www/app/(home)/_components/CustomerStoriesSection.tsx",
       "count": 16
     }
   ],
@@ -260,6 +260,7 @@
       "location": "apps/www/components/Charts/PGCharts.tsx:52",
       "entries": [
         "fontSize: 14px (line 76)",
+        "fontSize: 14px (line 97)",
         "marginBottom: 32px (line 77)"
       ]
     },
@@ -268,15 +269,16 @@
       "location": "apps/www/app/(home)/_components/CustomerStoriesSection.tsx:126",
       "entries": [
         "color: #111 (line 179)",
-        "color: #888 (line 185)",
-        "color: rgba(255,255,255,0.6) (line 185)"
+        "color: #111 (line 295)",
+        "color: #888 (line 185)"
       ]
     },
     {
       "component": "FrameworksSectionClient",
       "location": "apps/www/app/(home)/_components/FrameworksSectionClient.tsx:21",
       "entries": [
-        "fontSize: 0.8125rem (line 137)"
+        "fontSize: 0.8125rem (line 137)",
+        "fontSize: 0.8125rem (line 142)"
       ]
     },
     {
@@ -306,44 +308,56 @@
       "component": "ApiSectionClient",
       "location": "apps/www/app/(products)/auth/_components/ApiSectionClient.tsx:24",
       "entries": [
-        "fontSize: 0.8125rem (line 158)"
+        "fontSize: 0.8125rem (line 158)",
+        "fontSize: 0.8125rem (line 191)",
+        "fontSize: 0.8125rem (line 198)"
       ]
     },
     {
       "component": "RLSSectionClient",
       "location": "apps/www/app/(products)/auth/_components/RLSSectionClient.tsx:17",
       "entries": [
-        "fontSize: 0.8125rem (line 156)"
+        "fontSize: 0.8125rem (line 156)",
+        "fontSize: 0.8125rem (line 171)",
+        "fontSize: 0.8125rem (line 176)"
       ]
     },
     {
       "component": "ApiSectionClient",
       "location": "apps/www/app/(products)/database/_components/ApiSectionClient.tsx:24",
       "entries": [
-        "fontSize: 0.8125rem (line 146)"
+        "fontSize: 0.8125rem (line 146)",
+        "fontSize: 0.8125rem (line 179)",
+        "fontSize: 0.8125rem (line 186)"
       ]
     },
     {
       "component": "IntegratesSectionClient",
       "location": "apps/www/app/(products)/edge-functions/_components/IntegratesSectionClient.tsx:23",
       "entries": [
-        "fontSize: 0.8125rem (line 159)"
+        "fontSize: 0.8125rem (line 159)",
+        "fontSize: 0.8125rem (line 174)",
+        "fontSize: 0.8125rem (line 179)"
       ]
     },
     {
       "component": "ApiSectionClient",
       "location": "apps/www/app/(products)/realtime/_components/ApiSectionClient.tsx:23",
       "entries": [
-        "fontSize: 0.8125rem (line 152)"
+        "fontSize: 0.8125rem (line 152)",
+        "fontSize: 0.8125rem (line 167)",
+        "fontSize: 0.8125rem (line 172)"
       ]
     },
     {
       "component": "ApiSectionClient",
       "location": "apps/www/app/(products)/storage/_components/ApiSectionClient.tsx:24",
       "entries": [
-        "fontSize: 0.8125rem (line 147)"
+        "fontSize: 0.8125rem (line 147)",
+        "fontSize: 0.8125rem (line 180)",
+        "fontSize: 0.8125rem (line 187)"
       ]
     }
   ],
-  "scanSeconds": 124
+  "scanSeconds": 154
 }

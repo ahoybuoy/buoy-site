@@ -3,18 +3,18 @@
   "owner": "formbricks",
   "name": "formbricks",
   "description": "The Open Source Qualtrics Alternative",
-  "stars": 13351,
+  "stars": 13356,
   "homepage": "https://formbricks.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "0e0c31161f1166c5cc57db495007f80c4c904253",
-  "generatedAt": "2026-12-09T21:38:54.954Z",
-  "cliVersion": "0.8.26",
-  "score": 93,
-  "tier": "Great",
+  "commit": "c2891c88c125be1817c906748e5a80e33c915036",
+  "generatedAt": "2026-12-10T23:28:40.598Z",
+  "cliVersion": "0.8.27",
+  "score": 54,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 53,
+      "score": 14,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 389,
-    "tokenCount": 296,
-    "hardcodedValueCount": 21,
+    "hardcodedValueCount": 90,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 22,
+    "totalDriftCount": 91,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -51,17 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
-    "vendoredDriftCount": 7,
-    "notedCount": 9,
+    "highDensityFileCount": 6,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#e2e8f0",
-      "count": 2
+      "value": "#cbd5e1",
+      "count": 5
     },
     "worstFile": {
-      "path": "apps/web/app/(app)/workspaces/[workspaceId]/components/MainNavigation.tsx",
-      "issueCount": 1
+      "path": "apps/web/modules/ui/components/editor/styles-editor.css",
+      "issueCount": 50
     },
+    "componentCount": 390,
+    "tokenCount": 287,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 9,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,14 +71,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 14 hardcoded values left to tokenize",
-    "7 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "90 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/web/modules/ui/components/editor/styles-editor.css (50 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 7,
-      "action": "Replace the hardcoded values in all 14 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "points": 46,
+      "action": "Replace the hardcoded values in all 90 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -134,6 +133,7 @@
   },
   "driftSummary": {
     "total": 22,
+    "hardcodedValues": 90,
     "critical": 0,
     "warning": 7,
     "info": 15
@@ -213,7 +213,7 @@
   "worstFiles": [
     {
       "file": "apps/web/modules/ui/components/editor/styles-editor.css",
-      "count": 48
+      "count": 50
     },
     {
       "file": "apps/web/modules/ui/globals.css",
@@ -332,5 +332,5 @@
       ]
     }
   ],
-  "scanSeconds": 26
+  "scanSeconds": 33
 }

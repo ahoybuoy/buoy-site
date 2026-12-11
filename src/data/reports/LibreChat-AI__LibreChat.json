@@ -3,18 +3,18 @@
   "owner": "LibreChat-AI",
   "name": "LibreChat",
   "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-  "stars": 48031,
+  "stars": 48073,
   "homepage": "https://librechat.ai/",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "5ced58ed657d322aa3809b69e16ab506de921392",
-  "generatedAt": "2026-12-09T21:50:03.798Z",
-  "cliVersion": "0.8.26",
-  "score": 96,
+  "commit": "5e0348c700730c3efef0aef317fa0588ffc5f8ca",
+  "generatedAt": "2026-12-10T23:43:19.124Z",
+  "cliVersion": "0.8.27",
+  "score": 81,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 56,
+      "score": 41,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1759,
-    "tokenCount": 607,
-    "hardcodedValueCount": 34,
+    "hardcodedValueCount": 165,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 35,
+    "totalDriftCount": 166,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -51,14 +47,18 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 1,
+    "highDensityFileCount": 10,
     "vendoredDriftCount": 0,
-    "notedCount": 2,
     "worstFile": {
-      "path": "packages/chat/src/components/messages/Feedback.tsx",
-      "issueCount": 3
+      "path": "packages/client/src/theme/prose.css",
+      "issueCount": 91
     },
     "uniqueSpacingValues": 3,
+    "componentCount": 1786,
+    "tokenCount": 607,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 2,
     "detectedFrameworkNames": [
       "react",
       "tailwind",
@@ -67,13 +67,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 34 hardcoded values left to tokenize. packages/chat/src/components/messages/Feedback.tsx has the most (3)"
+    "165 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/client/src/theme/prose.css (91 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 4,
-      "action": "Replace the hardcoded values in 30 of the 34 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "points": 19,
+      "action": "Replace the hardcoded values in 161 of the 165 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -101,6 +101,7 @@
   },
   "driftSummary": {
     "total": 35,
+    "hardcodedValues": 165,
     "critical": 0,
     "warning": 7,
     "info": 28
@@ -116,16 +117,16 @@
       "count": 8
     },
     {
+      "value": "1.1875rem",
+      "count": 7
+    },
+    {
       "value": "0.5rem",
       "count": 7
     },
     {
       "value": "0.75em",
       "count": 6
-    },
-    {
-      "value": "1.1875rem",
-      "count": 5
     },
     {
       "value": "0.5em",
@@ -158,6 +159,10 @@
       "count": 7
     },
     {
+      "file": "packages/chat/src/components/messages/Feedback.tsx",
+      "count": 4
+    },
+    {
       "file": "client/src/components/Nav/KeyboardShortcutsDialog.tsx",
       "count": 4
     },
@@ -168,10 +173,6 @@
     {
       "file": "packages/client/src/theme/syntax.css",
       "count": 4
-    },
-    {
-      "file": "packages/chat/src/components/messages/Feedback.tsx",
-      "count": 3
     },
     {
       "file": "client/src/components/Nav/ShortcutRecorder.tsx",
@@ -197,7 +198,8 @@
       "component": "FeedbackButtons",
       "location": "packages/chat/src/components/messages/Feedback.tsx:82",
       "entries": [
-        "size: 1.1875rem (line 112)"
+        "size: 1.1875rem (line 112)",
+        "size: 1.1875rem (line 122)"
       ]
     },
     {
@@ -219,7 +221,8 @@
       "component": "Options",
       "location": "packages/chat/src/components/messages/Options.tsx:15",
       "entries": [
-        "size: 1.1875rem (line 51)"
+        "size: 1.1875rem (line 51)",
+        "size: 1.1875rem (line 77)"
       ]
     },
     {
@@ -268,5 +271,5 @@
       ]
     }
   ],
-  "scanSeconds": 34
+  "scanSeconds": 43
 }

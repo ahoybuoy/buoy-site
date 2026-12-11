@@ -3,13 +3,13 @@
   "owner": "open-webui",
   "name": "open-webui",
   "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-  "stars": 160661,
+  "stars": 160755,
   "homepage": "https://openwebui.com",
   "language": "Svelte",
   "defaultBranch": "main",
   "commit": "f8e9e6cef585b4bb83029d717ac4bef47ddb2a28",
-  "generatedAt": "2026-12-09T22:05:18.769Z",
-  "cliVersion": "0.8.26",
+  "generatedAt": "2026-12-11T00:01:59.420Z",
+  "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 831,
-    "tokenCount": 84,
-    "hardcodedValueCount": 378,
+    "hardcodedValueCount": 1631,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 378,
+    "totalDriftCount": 1631,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,31 +47,35 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 11,
+    "highDensityFileCount": 159,
     "vendoredDriftCount": 0,
-    "notedCount": 5,
     "topHardcodedColor": {
-      "value": "#5e6ad2",
-      "count": 4
+      "value": "#7a7a7a",
+      "count": 12
     },
     "worstFile": {
-      "path": "src/lib/components/chat/Settings/UsageExportCard.svelte",
-      "issueCount": 4
+      "path": "src/lib/components/admin/Users/Groups/Permissions.svelte",
+      "issueCount": 75
     },
     "uniqueSpacingValues": 2,
+    "componentCount": 831,
+    "tokenCount": 84,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 5,
     "detectedFrameworkNames": [
       "svelte",
       "tailwind"
     ]
   },
   "suggestions": [
-    "378 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/lib/components/chat/Settings/UsageExportCard.svelte (4 issues)"
+    "1631 hardcoded values across your components — high density. Most common: #7a7a7a (12×). Add values to your Tailwind theme config instead of using arbitrary values"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 376 of the 378 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 1629 of the 1631 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -123,6 +123,7 @@
   },
   "driftSummary": {
     "total": 378,
+    "hardcodedValues": 1631,
     "critical": 0,
     "warning": 27,
     "info": 351
@@ -178,11 +179,11 @@
       "count": 15
     },
     {
-      "value": "8px",
-      "count": 7
+      "value": "0.5rem",
+      "count": 11
     },
     {
-      "value": "0.5rem",
+      "value": "8px",
       "count": 7
     },
     {
@@ -237,14 +238,16 @@
       "component": "TaskList",
       "location": "src/lib/components/tasks/TaskList.svelte:1",
       "entries": [
-        "padding-bottom: 1.5rem (template)"
+        "padding-bottom: 1.5rem (line 96)"
       ]
     },
     {
       "component": "ManageOllama",
       "location": "src/lib/components/admin/Settings/Models/Manage/ManageOllama.svelte:1",
       "entries": [
-        "font-size: 0.5rem (template)"
+        "font-size: 0.5rem (line 711)",
+        "font-size: 0.5rem (line 837)",
+        "font-size: 0.5rem (line 1011)"
       ]
     },
     {
@@ -331,5 +334,5 @@
       ]
     }
   ],
-  "scanSeconds": 25
+  "scanSeconds": 28
 }

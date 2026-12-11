@@ -3,18 +3,18 @@
   "owner": "ChatGPTNextWeb",
   "name": "NextChat",
   "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
-  "stars": 88987,
+  "stars": 88986,
   "homepage": "https://nextchat.club",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "1d3dc331512929a4b1d3e82354e72acce33b5c7a",
-  "generatedAt": "2026-12-09T21:49:14.346Z",
-  "cliVersion": "0.8.26",
-  "score": 28,
+  "generatedAt": "2026-12-10T23:42:15.869Z",
+  "cliVersion": "0.8.27",
+  "score": 20,
   "tier": "Bad",
   "pillars": {
     "valueDiscipline": {
-      "score": 8,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 88,
-    "tokenCount": 0,
-    "hardcodedValueCount": 23,
+    "hardcodedValueCount": 380,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 23,
+    "totalDriftCount": 380,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,28 +47,36 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 19,
     "vendoredDriftCount": 0,
-    "notedCount": 4,
+    "topHardcodedColor": {
+      "value": "rgba(0, 0, 0, 0.05)",
+      "count": 3
+    },
     "worstFile": {
-      "path": "app/components/auth.tsx",
-      "issueCount": 1
+      "path": "app/components/mcp-market.module.scss",
+      "issueCount": 99
     },
     "uniqueSpacingValues": 2,
+    "componentCount": 88,
+    "tokenCount": 0,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 4,
     "detectedFrameworkNames": [
       "react",
       "next"
     ]
   },
   "suggestions": [
-    "Nearly there — just 23 hardcoded values left to tokenize",
+    "380 hardcoded values across your components — high density. Most common: rgba(0, 0, 0, 0.05) (3×). Create a design token file (e.g., tokens.css with CSS custom properties)",
     "No design token system detected — add CSS custom properties or a utility framework like Tailwind"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 52,
-      "action": "Replace the hardcoded values in all 23 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in all 380 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -118,6 +122,7 @@
   },
   "driftSummary": {
     "total": 23,
+    "hardcodedValues": 380,
     "critical": 0,
     "warning": 7,
     "info": 16

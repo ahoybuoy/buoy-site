@@ -3,18 +3,18 @@
   "owner": "Openpanel-dev",
   "name": "openpanel",
   "description": "OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting.",
-  "stars": 7369,
+  "stars": 7372,
   "homepage": "https://openpanel.dev",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "a38958421c33b17e1b992af5ea18156b0152b4ec",
-  "generatedAt": "2026-12-09T21:50:51.556Z",
-  "cliVersion": "0.8.26",
-  "score": 88,
-  "tier": "Great",
+  "generatedAt": "2026-12-10T23:44:14.640Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 48,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1629,
-    "tokenCount": 243,
-    "hardcodedValueCount": 98,
+    "hardcodedValueCount": 651,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 99,
+    "totalDriftCount": 652,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -51,17 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 4,
+    "highDensityFileCount": 39,
     "vendoredDriftCount": 0,
-    "notedCount": 6,
     "topHardcodedColor": {
       "value": "#3ba974",
       "count": 4
     },
     "worstFile": {
-      "path": "apps/public/src/components/dashboard-mock/profiles.tsx",
-      "issueCount": 4
+      "path": "apps/testbed/src/styles.css",
+      "issueCount": 43
     },
+    "componentCount": 1629,
+    "tokenCount": 211,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 6,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,13 +71,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 98 hardcoded values left to tokenize. apps/public/src/components/dashboard-mock/profiles.tsx has the most (4)"
+    "651 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/testbed/src/styles.css (43 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 12,
-      "action": "Replace the hardcoded values in 94 of the 98 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "points": 60,
+      "action": "Replace the hardcoded values in 647 of the 651 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -133,6 +133,7 @@
   },
   "driftSummary": {
     "total": 99,
+    "hardcodedValues": 651,
     "critical": 0,
     "warning": 14,
     "info": 85
@@ -147,16 +148,16 @@
       "count": 4
     },
     {
+      "value": "#000",
+      "count": 4
+    },
+    {
       "value": "#fff",
       "count": 3
     },
     {
       "value": "#c00",
       "count": 3
-    },
-    {
-      "value": "#000",
-      "count": 2
     },
     {
       "value": "#ff5f57",
@@ -298,14 +299,16 @@
       "component": "PreviousDiffIndicator",
       "location": "apps/start/src/components/report-chart/common/previous-diff-indicator.tsx:33",
       "entries": [
-        "color: #000 (line 59)"
+        "color: #000 (line 59)",
+        "color: #000 (line 62)"
       ]
     },
     {
       "component": "PreviousDiffIndicatorPure",
       "location": "apps/start/src/components/report-chart/common/previous-diff-indicator.tsx:102",
       "entries": [
-        "color: #000 (line 124)"
+        "color: #000 (line 124)",
+        "color: #000 (line 127)"
       ]
     },
     {
@@ -332,5 +335,5 @@
       ]
     }
   ],
-  "scanSeconds": 26
+  "scanSeconds": 32
 }

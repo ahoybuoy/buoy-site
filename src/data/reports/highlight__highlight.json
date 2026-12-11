@@ -7,14 +7,14 @@
   "homepage": "https://app.highlight.io",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "3bf002113e555d1ba3d4df648ed44e3503a27e96",
-  "generatedAt": "2026-12-09T21:59:22.096Z",
-  "cliVersion": "0.8.26",
-  "score": 82,
-  "tier": "Great",
+  "commit": "61b2287752997a54d2a48469f64b649883aa9f35",
+  "generatedAt": "2026-12-10T23:54:30.523Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 42,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1394,
-    "tokenCount": 501,
-    "hardcodedValueCount": 125,
+    "hardcodedValueCount": 929,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 127,
+    "totalDriftCount": 931,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 2,
     "orphanedComponentCount": 0,
@@ -51,32 +47,37 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 73,
     "vendoredDriftCount": 0,
-    "notedCount": 6,
     "topHardcodedColor": {
-      "value": "#6F6E77",
-      "count": 7
+      "value": "#30294e",
+      "count": 13
     },
     "worstFile": {
-      "path": "frontend/src/components/RelatedResources/ResourceTable.tsx",
-      "issueCount": 2
+      "path": "highlight.io/components/Docs/Docs.module.scss",
+      "issueCount": 79
     },
     "uniqueSpacingValues": 10,
+    "componentCount": 1395,
+    "tokenCount": 370,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 6,
     "detectedFrameworkNames": [
       "react",
       "storybook",
-      "ariakit"
+      "ariakit",
+      "razor"
     ]
   },
   "suggestions": [
-    "Nearly there — just 125 hardcoded values left to tokenize. frontend/src/components/RelatedResources/ResourceTable.tsx has the most (2)"
+    "929 hardcoded values to extract. Focus on highlight.io/components/Docs/Docs.module.scss (79 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 18,
-      "action": "Replace the hardcoded values in 122 of the 125 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
+      "points": 60,
+      "action": "Replace the hardcoded values in 926 of the 929 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
     }
   ],
   "noted": {
@@ -132,6 +133,7 @@
   },
   "driftSummary": {
     "total": 127,
+    "hardcodedValues": 929,
     "critical": 0,
     "warning": 61,
     "info": 66
@@ -197,7 +199,7 @@
     },
     {
       "value": "0.5rem",
-      "count": 19
+      "count": 20
     },
     {
       "value": "12px",
@@ -282,7 +284,8 @@
       "component": "ErrorTags",
       "location": "frontend/src/pages/ErrorTags/ErrorTags.tsx:26",
       "entries": [
-        "gap: 0.5rem (line 49)"
+        "gap: 0.5rem (line 49)",
+        "gap: 0.5rem (line 71)"
       ]
     },
     {
@@ -333,5 +336,5 @@
       ]
     }
   ],
-  "scanSeconds": 28
+  "scanSeconds": 34
 }

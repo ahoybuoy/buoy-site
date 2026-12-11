@@ -3,13 +3,13 @@
   "owner": "Stirling-Tools",
   "name": "Stirling-PDF",
   "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
-  "stars": 98496,
+  "stars": 98580,
   "homepage": "https://stirling.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "396ae1af2b44f28a10a6aece91248fa30130510f",
-  "generatedAt": "2026-12-09T21:51:56.551Z",
-  "cliVersion": "0.8.26",
+  "commit": "22944fe6a38c9af9f97f838f471b7824e14196b7",
+  "generatedAt": "2026-12-10T23:45:33.379Z",
+  "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1900,
-    "tokenCount": 693,
-    "hardcodedValueCount": 579,
+    "hardcodedValueCount": 4724,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 579,
+    "totalDriftCount": 4724,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,29 +47,33 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 10,
+    "highDensityFileCount": 307,
     "vendoredDriftCount": 0,
-    "notedCount": 61,
     "topHardcodedColor": {
-      "value": "#ffffff",
-      "count": 7
+      "value": "#fff",
+      "count": 18
     },
     "worstFile": {
-      "path": "frontend/src/editor/core/components/filesPage/FileGrid.tsx",
-      "issueCount": 8
+      "path": "frontend/src/processor/proprietary/components/billing/billing.css",
+      "issueCount": 227
     },
     "uniqueSpacingValues": 57,
+    "componentCount": 1902,
+    "tokenCount": 650,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 61,
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "579 hardcoded values to extract. Focus on frontend/src/editor/core/components/filesPage/FileGrid.tsx (8 issues)",
+    "4724 hardcoded values across your components — high density. Most common: #fff (18×). You already define 650 tokens: use them where the value matches and add tokens for the rest",
     "57 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 575 of the 579 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 4720 of the 4724 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -130,6 +130,7 @@
   },
   "driftSummary": {
     "total": 579,
+    "hardcodedValues": 4724,
     "critical": 0,
     "warning": 264,
     "info": 315
@@ -144,7 +145,7 @@
     },
     {
       "value": "#ffffff",
-      "count": 12
+      "count": 15
     },
     {
       "value": "rgba(255, 255, 255, 0.9)",
@@ -173,24 +174,24 @@
   ],
   "topSpacing": [
     {
-      "value": "0.5rem",
-      "count": 321
+      "value": "1rem",
+      "count": 342
     },
     {
-      "value": "1rem",
-      "count": 285
+      "value": "0.5rem",
+      "count": 328
     },
     {
       "value": "0.75rem",
-      "count": 222
+      "count": 227
     },
     {
       "value": "0.25rem",
-      "count": 126
+      "count": 129
     },
     {
       "value": "8px",
-      "count": 97
+      "count": 98
     },
     {
       "value": "0.375rem",
@@ -198,11 +199,11 @@
     },
     {
       "value": "0.625rem",
-      "count": 79
+      "count": 80
     },
     {
       "value": "12px",
-      "count": 73
+      "count": 74
     }
   ],
   "worstFiles": [
@@ -244,7 +245,9 @@
       "component": "HomePage",
       "location": "frontend/src/editor/core/pages/HomePage.tsx:113",
       "entries": [
-        "size: 1.5rem (line 600)"
+        "size: 1.5rem (line 600)",
+        "size: 1.5rem (line 624)",
+        "size: 1.5rem (line 642)"
       ]
     },
     {
@@ -252,6 +255,7 @@
       "location": "frontend/src/editor/core/pages/MobileScannerPage.tsx:139",
       "entries": [
         "background: #000 (line 1003)",
+        "background: #000 (line 1182)",
         "backgroundColor: rgba(0, 0, 0, 0.6) (line 1019)"
       ]
     },
@@ -269,7 +273,8 @@
       "location": "frontend/src/editor/core/pages/MobileSignPage.tsx:84",
       "entries": [
         "size: 1rem (line 256)",
-        "fontSize: 2.5rem (line 456)"
+        "size: 1rem (line 280)",
+        "size: 1rem (line 294)"
       ]
     },
     {
@@ -336,5 +341,5 @@
       ]
     }
   ],
-  "scanSeconds": 38
+  "scanSeconds": 45
 }

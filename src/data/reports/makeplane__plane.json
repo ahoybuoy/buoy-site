@@ -3,18 +3,18 @@
   "owner": "makeplane",
   "name": "plane",
   "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
-  "stars": 64032,
+  "stars": 64092,
   "homepage": "http://plane.so",
   "language": "TypeScript",
   "defaultBranch": "preview",
-  "commit": "b5f558f24e95e0df2c654ebf3677c6fb6352f470",
-  "generatedAt": "2026-12-09T21:39:43.220Z",
-  "cliVersion": "0.8.26",
-  "score": 94,
+  "commit": "d1af232b10c2190dda80d7f3fd22574cabd9a59a",
+  "generatedAt": "2026-12-10T23:29:40.820Z",
+  "cliVersion": "0.8.27",
+  "score": 83,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 54,
+      "score": 43,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 928,
-    "tokenCount": 82,
-    "hardcodedValueCount": 33,
+    "hardcodedValueCount": 77,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 33,
+    "totalDriftCount": 77,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,31 +47,34 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
-    "vendoredDriftCount": 4,
-    "notedCount": 2,
+    "highDensityFileCount": 8,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#000000",
-      "count": 2
+      "value": "#3f76ff",
+      "count": 4
     },
     "worstFile": {
-      "path": "apps/web/components/editor/pdf/document.tsx",
-      "issueCount": 1
+      "path": "packages/editor/src/styles/editor.css",
+      "issueCount": 19
     },
+    "componentCount": 928,
+    "tokenCount": 70,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 2,
     "detectedFrameworkNames": [
       "react",
       "tailwind"
     ]
   },
   "suggestions": [
-    "Nearly there — just 29 hardcoded values left to tokenize",
-    "4 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "77 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/editor/src/styles/editor.css (19 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 6,
-      "action": "Replace the hardcoded values in 27 of the 29 findings with tokens or scale steps"
+      "points": 17,
+      "action": "Replace the hardcoded values in 75 of the 77 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -102,9 +101,10 @@
   },
   "driftSummary": {
     "total": 33,
+    "hardcodedValues": 77,
     "critical": 0,
-    "warning": 12,
-    "info": 21
+    "warning": 10,
+    "info": 23
   },
   "driftByType": {
     "hardcoded-value": 33
@@ -300,5 +300,5 @@
       ]
     }
   ],
-  "scanSeconds": 26
+  "scanSeconds": 33
 }

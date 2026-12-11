@@ -3,18 +3,18 @@
   "owner": "redwoodjs",
   "name": "graphql",
   "description": "RedwoodGraphQL",
-  "stars": 17575,
+  "stars": 17574,
   "homepage": "https://redwoodjs.com",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "a7852fb92d0e4ac2bcce1d9a755717ba6cf53ffd",
-  "generatedAt": "2026-12-09T22:07:54.707Z",
-  "cliVersion": "0.8.26",
-  "score": 78,
-  "tier": "Good",
+  "generatedAt": "2026-12-11T00:05:15.053Z",
+  "cliVersion": "0.8.27",
+  "score": 38,
+  "tier": "Bad",
   "pillars": {
     "valueDiscipline": {
-      "score": 40,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 168,
-    "tokenCount": 40,
-    "hardcodedValueCount": 17,
+    "hardcodedValueCount": 148,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 18,
+    "totalDriftCount": 149,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,27 +47,35 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 6,
     "vendoredDriftCount": 0,
-    "notedCount": 3,
-    "worstFile": {
-      "path": "packages/router/src/Set.tsx",
-      "issueCount": 1
+    "topHardcodedColor": {
+      "value": "#fff",
+      "count": 9
     },
+    "worstFile": {
+      "path": "__fixtures__/test-project-rsc-kitchen-sink/web/src/scaffold.css",
+      "issueCount": 104
+    },
+    "componentCount": 168,
+    "tokenCount": 40,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 3,
     "detectedFrameworkNames": [
       "react",
       "storybook"
     ]
   },
   "suggestions": [
-    "Nearly there — just 17 hardcoded values left to tokenize",
+    "148 hardcoded values to extract. Focus on __fixtures__/test-project-rsc-kitchen-sink/web/src/scaffold.css (104 issues)",
     "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 20,
-      "action": "Replace the hardcoded values in all 17 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in all 148 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -110,6 +114,7 @@
   },
   "driftSummary": {
     "total": 18,
+    "hardcodedValues": 148,
     "critical": 0,
     "warning": 8,
     "info": 10
@@ -317,5 +322,5 @@
       ]
     }
   ],
-  "scanSeconds": 10
+  "scanSeconds": 12
 }

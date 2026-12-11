@@ -3,18 +3,18 @@
   "owner": "n8n-io",
   "name": "n8n",
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-  "stars": 213584,
+  "stars": 213751,
   "homepage": "https://n8n.io",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "68c19ba333c6b561173831e0bea53d7a811e0676",
-  "generatedAt": "2026-12-09T21:41:29.616Z",
-  "cliVersion": "0.8.26",
-  "score": 68,
-  "tier": "Good",
+  "commit": "80410074f1b9279c8376260b4b8b9c97f6f2f7a2",
+  "generatedAt": "2026-12-10T23:32:02.153Z",
+  "cliVersion": "0.8.27",
+  "score": 38,
+  "tier": "Bad",
   "pillars": {
     "valueDiscipline": {
-      "score": 30,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1522,
-    "tokenCount": 672,
-    "hardcodedValueCount": 228,
+    "hardcodedValueCount": 804,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 234,
+    "totalDriftCount": 810,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 4,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 80,
     "vendoredDriftCount": 0,
-    "notedCount": 33,
     "topHardcodedColor": {
       "value": "#fff",
-      "count": 2
+      "count": 5
     },
     "worstFile": {
-      "path": "packages/frontend/editor-ui/src/features/settings/communityNodes/components/ContactAdministratorToInstall.vue",
-      "issueCount": 2
+      "path": "packages/@n8n/backend-docs-site/src/styles/custom.css",
+      "issueCount": 64
     },
     "uniqueSpacingValues": 2,
+    "componentCount": 1538,
+    "tokenCount": 672,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 33,
     "detectedFrameworkNames": [
       "react",
       "vue",
@@ -72,14 +72,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 228 hardcoded values left to tokenize. packages/frontend/editor-ui/src/features/settings/communityNodes/components/ContactAdministratorToInstall.vue has the most (2)",
+    "804 hardcoded values to extract. Focus on packages/@n8n/backend-docs-site/src/styles/custom.css (64 issues)",
     "2 deprecated patterns — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 30,
-      "action": "Replace the hardcoded values in 225 of the 228 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
+      "points": 60,
+      "action": "Replace the hardcoded values in 801 of the 804 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
     },
     {
       "pillar": "criticalIssues",
@@ -139,14 +139,15 @@
     ]
   },
   "driftSummary": {
-    "total": 234,
+    "total": 233,
+    "hardcodedValues": 804,
     "critical": 0,
     "warning": 108,
-    "info": 126
+    "info": 125
   },
   "driftByType": {
     "deprecated-pattern": 2,
-    "hardcoded-value": 228,
+    "hardcoded-value": 227,
     "orphaned-component": 4
   },
   "topColors": [
@@ -185,16 +186,16 @@
   ],
   "topSpacing": [
     {
+      "value": "5px",
+      "count": 36
+    },
+    {
       "value": "10px",
       "count": 35
     },
     {
-      "value": "5px",
-      "count": 35
-    },
-    {
       "value": "8px",
-      "count": 25
+      "count": 26
     },
     {
       "value": "16px",
@@ -256,14 +257,14 @@
       "component": "ContactAdministratorToInstall",
       "location": "packages/frontend/editor-ui/src/features/settings/communityNodes/components/ContactAdministratorToInstall.vue:1",
       "entries": [
-        "padding-bottom: 8px (template)"
+        "padding-bottom: 8px (line 36)"
       ]
     },
     {
       "component": "CommunityNodeDocsLink",
       "location": "packages/frontend/editor-ui/src/features/settings/communityNodes/components/nodeCreator/CommunityNodeDocsLink.vue:1",
       "entries": [
-        "margin-right: 5px (template)"
+        "margin-right: 5px (line 24)"
       ]
     },
     {
@@ -351,5 +352,5 @@
       ]
     }
   ],
-  "scanSeconds": 56
+  "scanSeconds": 80
 }

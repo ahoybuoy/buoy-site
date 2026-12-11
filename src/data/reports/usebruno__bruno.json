@@ -3,13 +3,13 @@
   "owner": "usebruno",
   "name": "bruno",
   "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
-  "stars": 48810,
+  "stars": 48832,
   "homepage": "https://www.usebruno.com/",
   "language": "JavaScript",
   "defaultBranch": "main",
-  "commit": "5a34504828d96742f925c4a610a8b13caecd1832",
-  "generatedAt": "2026-12-09T22:09:28.943Z",
-  "cliVersion": "0.8.26",
+  "commit": "6e4c52f86f98032845032ca2feacf2ea7fd5841c",
+  "generatedAt": "2026-12-11T00:07:16.791Z",
+  "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 39,
-    "tokenCount": 61,
-    "hardcodedValueCount": 20,
+    "hardcodedValueCount": 266,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 20,
+    "totalDriftCount": 266,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 2,
+    "highDensityFileCount": 5,
     "vendoredDriftCount": 0,
-    "notedCount": 1,
     "topHardcodedColor": {
-      "value": "rgb(160 160 160)",
-      "count": 2
+      "value": "#ffffff",
+      "count": 4
     },
     "worstFile": {
       "path": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx",
-      "issueCount": 10
+      "issueCount": 198
     },
     "uniqueSpacingValues": 19,
+    "componentCount": 39,
+    "tokenCount": 61,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 1,
     "detectedFrameworkNames": [
       "react",
       "tailwind",
@@ -71,14 +71,14 @@
     ]
   },
   "suggestions": [
-    "20 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/bruno-app/src/themes/DesignSystem/Overview.jsx (10 issues)",
+    "266 hardcoded values across your components — high density. Most common: #ffffff (4×). Add values to your Tailwind theme config instead of using arbitrary values",
     "19 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 20 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 266 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -98,6 +98,7 @@
   },
   "driftSummary": {
     "total": 20,
+    "hardcodedValues": 266,
     "critical": 0,
     "warning": 6,
     "info": 14
@@ -108,6 +109,10 @@
   "topColors": [
     {
       "value": "#ffffff",
+      "count": 4
+    },
+    {
+      "value": "rgb(160 160 160)",
       "count": 3
     },
     {
@@ -115,16 +120,12 @@
       "count": 3
     },
     {
-      "value": "rgb(160 160 160)",
+      "value": "#1a1a1a",
       "count": 2
     },
     {
       "value": "#555",
       "count": 2
-    },
-    {
-      "value": "#1a1a1a",
-      "count": 1
     },
     {
       "value": "#ff5f57",
@@ -142,41 +143,41 @@
   "topSpacing": [
     {
       "value": "12px",
-      "count": 19
-    },
-    {
-      "value": "16px",
-      "count": 13
+      "count": 45
     },
     {
       "value": "24px",
-      "count": 12
+      "count": 24
     },
     {
-      "value": "32px",
-      "count": 9
-    },
-    {
-      "value": "8px",
-      "count": 8
-    },
-    {
-      "value": "4px",
-      "count": 8
+      "value": "11px",
+      "count": 19
     },
     {
       "value": "13px",
-      "count": 7
+      "count": 18
+    },
+    {
+      "value": "16px",
+      "count": 15
+    },
+    {
+      "value": "4px",
+      "count": 12
     },
     {
       "value": "20px",
-      "count": 6
+      "count": 10
+    },
+    {
+      "value": "8px",
+      "count": 10
     }
   ],
   "worstFiles": [
     {
       "file": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx",
-      "count": 109
+      "count": 198
     },
     {
       "file": "packages/bruno-graphql-docs/src/index.css",
@@ -195,11 +196,11 @@
       "count": 5
     },
     {
-      "file": "packages/bruno-app/src/components/Sidebar/Collections/Collection/CollectionRow/index.jsx",
-      "count": 1
+      "file": "packages/bruno-app/src/components/Sidebar/Collections/Collection/CollectionItem/CollectionItemRow/index.jsx",
+      "count": 2
     },
     {
-      "file": "packages/bruno-app/src/components/Sidebar/Collections/Collection/CollectionItem/CollectionItemRow/index.jsx",
+      "file": "packages/bruno-app/src/components/Sidebar/Collections/Collection/CollectionRow/index.jsx",
       "count": 1
     },
     {
@@ -249,6 +250,7 @@
       "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:324",
       "entries": [
         "color: #1a1a1a (line 472)",
+        "color: #1a1a1a (line 491)",
         "color: #ffffff (line 472)"
       ]
     },
@@ -316,5 +318,5 @@
       ]
     }
   ],
-  "scanSeconds": 12
+  "scanSeconds": 17
 }

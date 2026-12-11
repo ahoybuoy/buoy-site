@@ -3,18 +3,18 @@
   "owner": "twentyhq",
   "name": "twenty",
   "description": "The open alternative to Salesforce, designed for AI.",
-  "stars": 62074,
+  "stars": 62114,
   "homepage": "https://twenty.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "cb9ff9029581e9444d178e3e0aa4716e7479fb51",
-  "generatedAt": "2026-12-09T21:38:28.084Z",
-  "cliVersion": "0.8.26",
-  "score": 99,
+  "commit": "d1f6b301bb015044c7518b142e27f39f70b4d73b",
+  "generatedAt": "2026-12-10T23:28:03.743Z",
+  "cliVersion": "0.8.27",
+  "score": 92,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 59,
+      "score": 52,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 4841,
-    "tokenCount": 76,
-    "hardcodedValueCount": 18,
+    "hardcodedValueCount": 188,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 18,
+    "totalDriftCount": 188,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 7,
     "vendoredDriftCount": 0,
-    "notedCount": 1,
     "topHardcodedColor": {
-      "value": "#f0f9ff",
-      "count": 1
+      "value": "#ffffff",
+      "count": 13
     },
     "worstFile": {
-      "path": "packages/twenty-front/src/modules/navigation-menu-item/display/components/NavigationMenuItemIconWithOverlay.tsx",
-      "issueCount": 1
+      "path": "packages/twenty-front/src/modules/salesfarce/styles/salesfarce-retro.css",
+      "issueCount": 110
     },
     "uniqueSpacingValues": 2,
+    "componentCount": 4851,
+    "tokenCount": 76,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 1,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -73,13 +73,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 18 hardcoded values left to tokenize"
+    "Nearly there — just 188 hardcoded values left to tokenize. packages/twenty-front/src/modules/salesfarce/styles/salesfarce-retro.css has the most (110)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 1,
-      "action": "Replace the hardcoded values in 6 of the 18 findings with tokens or scale steps"
+      "points": 8,
+      "action": "Replace the hardcoded values in 176 of the 188 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -99,6 +99,7 @@
   },
   "driftSummary": {
     "total": 13,
+    "hardcodedValues": 162,
     "critical": 0,
     "warning": 4,
     "info": 9
@@ -298,5 +299,5 @@
       ]
     }
   ],
-  "scanSeconds": 148
+  "scanSeconds": 208
 }

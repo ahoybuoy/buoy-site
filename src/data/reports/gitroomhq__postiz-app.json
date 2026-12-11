@@ -3,13 +3,13 @@
   "owner": "gitroomhq",
   "name": "postiz-app",
   "description": "📨 The ultimate agentic social media scheduling tool 🤖",
-  "stars": 43426,
+  "stars": 43504,
   "homepage": "https://postiz.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "820a02f08cf2633af6e402e76fdffe54e549cc2a",
-  "generatedAt": "2026-12-09T21:58:00.994Z",
-  "cliVersion": "0.8.26",
+  "commit": "bb972ea59a00db1e1790fd765632b594a322f637",
+  "generatedAt": "2026-12-10T23:52:59.713Z",
+  "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 558,
-    "tokenCount": 119,
-    "hardcodedValueCount": 538,
+    "hardcodedValueCount": 6303,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 539,
+    "totalDriftCount": 6304,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 123,
-    "vendoredDriftCount": 4,
-    "notedCount": 68,
+    "highDensityFileCount": 162,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#612BD3",
-      "count": 37
+      "value": "#ffffff",
+      "count": 79
     },
     "worstFile": {
-      "path": "apps/frontend/src/components/launches/ai.image.tsx",
-      "issueCount": 5
+      "path": "apps/frontend/src/app/polonto.css",
+      "issueCount": 1943
     },
     "uniqueSpacingValues": 1,
+    "componentCount": 558,
+    "tokenCount": 119,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 68,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,14 +71,13 @@
     ]
   },
   "suggestions": [
-    "534 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/frontend/src/components/launches/ai.image.tsx (5 issues)",
-    "4 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "6303 hardcoded values across your components — high density. Most common: #ffffff (79×). Add values to your Tailwind theme config instead of using arbitrary values"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 533 of the 534 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "action": "Replace the hardcoded values in 6302 of the 6303 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -133,6 +132,7 @@
   },
   "driftSummary": {
     "total": 539,
+    "hardcodedValues": 6303,
     "critical": 0,
     "warning": 69,
     "info": 470
@@ -337,5 +337,5 @@
       ]
     }
   ],
-  "scanSeconds": 12
+  "scanSeconds": 15
 }

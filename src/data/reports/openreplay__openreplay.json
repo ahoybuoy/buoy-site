@@ -3,18 +3,18 @@
   "owner": "openreplay",
   "name": "openreplay",
   "description": "Session replay, cobrowsing and product analytics you can self-host. Best for reproducing issues and iterating on your product.",
-  "stars": 13259,
+  "stars": 13269,
   "homepage": "https://openreplay.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "e44bc96a75e53729053c0d812ec8aabfe35e7d72",
-  "generatedAt": "2026-12-09T22:05:44.386Z",
-  "cliVersion": "0.8.26",
-  "score": 67,
-  "tier": "Good",
+  "commit": "177aca910999931b582a19bfba5827670a1baf98",
+  "generatedAt": "2026-12-11T00:02:32.504Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 27,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1650,
-    "tokenCount": 39,
-    "hardcodedValueCount": 273,
+    "hardcodedValueCount": 1546,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 273,
+    "totalDriftCount": 1546,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,30 +47,34 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 4,
+    "highDensityFileCount": 139,
     "vendoredDriftCount": 0,
-    "notedCount": 26,
     "topHardcodedColor": {
-      "value": "#394EFF",
-      "count": 5
+      "value": "rgba(0, 0, 0, 0.1)",
+      "count": 15
     },
     "worstFile": {
-      "path": "frontend/app/components/Funnels/FunnelWidget/FunnelBar.tsx",
-      "issueCount": 3
+      "path": "frontend/app/assets/marvel-device.module.css",
+      "issueCount": 112
     },
     "uniqueSpacingValues": 15,
+    "componentCount": 1650,
+    "tokenCount": 39,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 26,
     "detectedFrameworkNames": [
       "tailwind"
     ]
   },
   "suggestions": [
-    "Nearly there — just 273 hardcoded values left to tokenize. frontend/app/components/Funnels/FunnelWidget/FunnelBar.tsx has the most (3)"
+    "1546 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on frontend/app/assets/marvel-device.module.css (112 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 33,
-      "action": "Replace the hardcoded values in 269 of the 273 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in 1542 of the 1546 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -130,6 +130,7 @@
   },
   "driftSummary": {
     "total": 273,
+    "hardcodedValues": 1546,
     "critical": 0,
     "warning": 146,
     "info": 127
@@ -144,7 +145,7 @@
     },
     {
       "value": "#394EFF",
-      "count": 10
+      "count": 11
     },
     {
       "value": "#CC0000",
@@ -163,18 +164,18 @@
       "count": 7
     },
     {
-      "value": "rgba(204, 0, 0, 0.1)",
-      "count": 6
+      "value": "#FCC100",
+      "count": 7
     },
     {
-      "value": "#FCC100",
+      "value": "rgba(204, 0, 0, 0.1)",
       "count": 6
     }
   ],
   "topSpacing": [
     {
       "value": "10px",
-      "count": 98
+      "count": 99
     },
     {
       "value": "5px",
@@ -288,7 +289,8 @@
       "component": "Row",
       "location": "frontend/app/components/AssistStats/components/Table.tsx:159",
       "entries": [
-        "color: #8C8C8C (line 197)"
+        "color: #8C8C8C (line 197)",
+        "color: #8C8C8C (line 211)"
       ]
     },
     {
@@ -302,14 +304,16 @@
       "component": "AddCardSelectionModal",
       "location": "frontend/app/components/Dashboard/components/AddCardSelectionModal.tsx:15",
       "entries": [
-        "color: #394EFF (line 50)"
+        "color: #394EFF (line 50)",
+        "color: #394EFF (line 60)"
       ]
     },
     {
       "component": "AddCardSelectionModal",
       "location": "frontend/app/components/Dashboard/components/AddCardSelectionModal.tsx:15",
       "entries": [
-        "fontSize: 24px (line 50)"
+        "fontSize: 24px (line 50)",
+        "fontSize: 24px (line 60)"
       ]
     },
     {
@@ -327,5 +331,5 @@
       ]
     }
   ],
-  "scanSeconds": 25
+  "scanSeconds": 33
 }

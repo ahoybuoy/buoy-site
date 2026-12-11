@@ -3,18 +3,18 @@
   "owner": "calcom",
   "name": "cal.com",
   "description": "Scheduling infrastructure for absolutely everyone.",
-  "stars": 50710,
+  "stars": 50738,
   "homepage": "https://cal.diy",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "ae027bb70e694e2d2c44569f398d6cbcee0389b1",
-  "generatedAt": "2026-12-09T21:32:03.178Z",
-  "cliVersion": "0.8.26",
-  "score": 90,
-  "tier": "Great",
+  "generatedAt": "2026-12-10T23:19:35.035Z",
+  "cliVersion": "0.8.27",
+  "score": 38,
+  "tier": "Bad",
   "pillars": {
     "valueDiscipline": {
-      "score": 52,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1013,
-    "tokenCount": 739,
-    "hardcodedValueCount": 49,
+    "hardcodedValueCount": 435,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 52,
+    "totalDriftCount": 438,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -51,17 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 1,
-    "vendoredDriftCount": 7,
-    "notedCount": 22,
+    "highDensityFileCount": 8,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#2F333D",
-      "count": 1
+      "value": "#fff",
+      "count": 12
     },
     "worstFile": {
-      "path": "packages/ui/components/form/toggleGroup/BooleanToggleGroup.tsx",
-      "issueCount": 3
+      "path": "packages/platform/atoms/globals.css",
+      "issueCount": 275
     },
+    "componentCount": 1013,
+    "tokenCount": 722,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 22,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -70,15 +70,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 42 hardcoded values left to tokenize. packages/ui/components/form/toggleGroup/BooleanToggleGroup.tsx has the most (3)",
-    "7 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code",
+    "435 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/platform/atoms/globals.css (275 issues)",
     "2 deprecated patterns — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 8,
-      "action": "Replace the hardcoded values in 40 of the 42 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "points": 60,
+      "action": "Replace the hardcoded values in 433 of the 435 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     },
     {
       "pillar": "criticalIssues",
@@ -139,6 +138,7 @@
   },
   "driftSummary": {
     "total": 52,
+    "hardcodedValues": 435,
     "critical": 0,
     "warning": 11,
     "info": 41
@@ -339,5 +339,5 @@
       ]
     }
   ],
-  "scanSeconds": 24
+  "scanSeconds": 33
 }

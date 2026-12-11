@@ -3,18 +3,18 @@
   "owner": "baptisteArno",
   "name": "typebot.io",
   "description": "💬 Typebot is a powerful chatbot builder that you can self-host.",
-  "stars": 10706,
+  "stars": 10708,
   "homepage": "https://typebot.io",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "0a09550dd68d0d6dafcf9a30459fa66d53dfa991",
-  "generatedAt": "2026-12-09T21:53:00.591Z",
-  "cliVersion": "0.8.26",
-  "score": 93,
+  "commit": "545b2dfbd43087a4cf98228150a84a9ef21d2766",
+  "generatedAt": "2026-12-10T23:46:41.511Z",
+  "cliVersion": "0.8.27",
+  "score": 80,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 53,
+      "score": 40,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1000,
-    "tokenCount": 377,
-    "hardcodedValueCount": 33,
+    "hardcodedValueCount": 99,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 33,
+    "totalDriftCount": 99,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 9,
     "vendoredDriftCount": 0,
-    "notedCount": 2,
     "topHardcodedColor": {
-      "value": "#fff",
-      "count": 2
+      "value": "#c13eaa",
+      "count": 4
     },
     "worstFile": {
-      "path": "apps/builder/src/features/templates/components/TemplatesDialog.tsx",
-      "issueCount": 1
+      "path": "packages/embeds/js/src/assets/index.css",
+      "issueCount": 27
     },
     "uniqueSpacingValues": 3,
+    "componentCount": 1000,
+    "tokenCount": 375,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 2,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -70,13 +70,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 33 hardcoded values left to tokenize"
+    "99 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/embeds/js/src/assets/index.css (27 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 7,
-      "action": "Replace the hardcoded values in 31 of the 33 findings with tokens or scale steps"
+      "points": 20,
+      "action": "Replace the hardcoded values in 97 of the 99 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -103,6 +103,7 @@
   },
   "driftSummary": {
     "total": 33,
+    "hardcodedValues": 99,
     "critical": 0,
     "warning": 10,
     "info": 23
@@ -302,5 +303,5 @@
       ]
     }
   ],
-  "scanSeconds": 28
+  "scanSeconds": 30
 }

@@ -3,18 +3,18 @@
   "owner": "TryGhost",
   "name": "Ghost",
   "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
-  "stars": 56012,
+  "stars": 56019,
   "homepage": "https://ghost.org",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "d26c7fd31e017e5a035a7c41561db30414e7846a",
-  "generatedAt": "2026-12-09T21:42:07.240Z",
-  "cliVersion": "0.8.26",
-  "score": 73,
-  "tier": "Good",
+  "commit": "4454ee48d24967aa7b18c3264289dcba3b827208",
+  "generatedAt": "2026-12-10T23:32:49.252Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 33,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 2087,
-    "tokenCount": 867,
-    "hardcodedValueCount": 282,
+    "hardcodedValueCount": 1282,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 282,
+    "totalDriftCount": 1282,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 12,
-    "vendoredDriftCount": 2,
-    "notedCount": 32,
+    "highDensityFileCount": 99,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#101114",
-      "count": 4
+      "value": "#fff",
+      "count": 39
     },
     "worstFile": {
-      "path": "clients/activitypub/src/views/inbox/components/customizer.tsx",
-      "issueCount": 4
+      "path": "koenig/kg-simplemde/debug/simplemde.css",
+      "issueCount": 87
     },
     "uniqueSpacingValues": 3,
+    "componentCount": 2093,
+    "tokenCount": 867,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 32,
     "detectedFrameworkNames": [
       "react",
       "tailwind",
@@ -72,14 +72,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 280 hardcoded values left to tokenize. clients/activitypub/src/views/inbox/components/customizer.tsx has the most (4)",
-    "2 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "1282 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on koenig/kg-simplemde/debug/simplemde.css (87 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 27,
-      "action": "Replace the hardcoded values in 275 of the 280 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in 1277 of the 1282 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -134,18 +133,19 @@
     ]
   },
   "driftSummary": {
-    "total": 282,
+    "total": 281,
+    "hardcodedValues": 1282,
     "critical": 0,
-    "warning": 54,
-    "info": 228
+    "warning": 52,
+    "info": 229
   },
   "driftByType": {
-    "hardcoded-value": 282
+    "hardcoded-value": 281
   },
   "topColors": [
     {
       "value": "#fff",
-      "count": 38
+      "count": 39
     },
     {
       "value": "#c8ccd3",
@@ -287,7 +287,8 @@
       "location": "clients/activitypub/src/views/preferences/components/profile.tsx:53",
       "entries": [
         "color: rgba(255, 255, 255, 0.2) (line 163)",
-        "color: #fff (line 207)"
+        "color: #fff (line 207)",
+        "color: #fff (line 224)"
       ]
     },
     {
@@ -339,5 +340,5 @@
       ]
     }
   ],
-  "scanSeconds": 37
+  "scanSeconds": 44
 }

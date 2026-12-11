@@ -3,13 +3,13 @@
   "owner": "frappe",
   "name": "helpdesk",
   "description": "Modern, Streamlined, Free and Open Source Customer Service Software",
-  "stars": 3538,
+  "stars": 3539,
   "homepage": "https://frappe.io/helpdesk",
   "language": "Vue",
   "defaultBranch": "develop",
-  "commit": "f721d2395b85c995975b47798708ca6dc4571701",
-  "generatedAt": "2026-12-09T21:57:30.019Z",
-  "cliVersion": "0.8.26",
+  "commit": "cb78ca10975ccff1e0ce5d3537e766099a76092b",
+  "generatedAt": "2026-12-10T23:52:23.022Z",
+  "cliVersion": "0.8.27",
   "score": null,
   "tier": "N/A",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 0,
-    "tokenCount": 0,
-    "hardcodedValueCount": 14,
+    "hardcodedValueCount": 34,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 14,
+    "totalDriftCount": 34,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,13 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 6,
     "vendoredDriftCount": 0,
-    "notedCount": 1,
-    "worstFile": {
-      "path": "desk/src/components/Settings/Holiday/HolidayView.vue",
-      "issueCount": 1
+    "topHardcodedColor": {
+      "value": "#c5c2c2",
+      "count": 3
     },
+    "worstFile": {
+      "path": "desk/src/index.css",
+      "issueCount": 6
+    },
+    "componentCount": 0,
+    "tokenCount": 0,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 0,
     "detectedFrameworkNames": []
   },
   "suggestions": [
@@ -65,22 +69,13 @@
   ],
   "pathTo100": null,
   "noted": {
-    "count": 1,
-    "byKind": {
-      "explained": 1
-    },
-    "samples": [
-      {
-        "file": "desk/src/components/tag/Tags.vue",
-        "line": 249,
-        "value": "string)",
-        "kind": "explained",
-        "reason": "closing the popover ends the session, so the tag must be added synchronously here: the watcher that syncs only runs on …"
-      }
-    ]
+    "count": 0,
+    "byKind": {},
+    "samples": []
   },
   "driftSummary": {
     "total": 14,
+    "hardcodedValues": 34,
     "critical": 0,
     "warning": 6,
     "info": 8

@@ -3,18 +3,18 @@
   "owner": "payloadcms",
   "name": "payload",
   "description": "Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful applications.",
-  "stars": 46192,
+  "stars": 46213,
   "homepage": "https://payloadcms.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "cec96c49bd9432243cb75f337ad9c90c0a35c603",
-  "generatedAt": "2026-12-09T22:07:21.859Z",
-  "cliVersion": "0.8.26",
-  "score": 94,
-  "tier": "Great",
+  "commit": "e13a3290b6ab3a7524603ef67a3e9d984b776039",
+  "generatedAt": "2026-12-11T00:04:38.859Z",
+  "cliVersion": "0.8.27",
+  "score": 52,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 54,
+      "score": 12,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1361,
-    "tokenCount": 556,
-    "hardcodedValueCount": 43,
+    "hardcodedValueCount": 329,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 43,
+    "totalDriftCount": 329,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 21,
     "vendoredDriftCount": 0,
-    "notedCount": 9,
     "topHardcodedColor": {
-      "value": "#9A9A9A",
-      "count": 1
+      "value": "rgb(0, 0, 0)",
+      "count": 28
     },
     "worstFile": {
-      "path": "packages/plugin-form-builder/src/collections/Forms/DynamicPriceSelector.tsx",
-      "issueCount": 1
+      "path": "templates/blank-tanstack/src/app/_frontend/styles.css",
+      "issueCount": 30
     },
     "uniqueSpacingValues": 5,
+    "componentCount": 1367,
+    "tokenCount": 350,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 10,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -70,24 +70,31 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 43 hardcoded values left to tokenize"
+    "329 hardcoded values to extract. Focus on templates/blank-tanstack/src/app/_frontend/styles.css (30 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 6,
-      "action": "Replace the hardcoded values in 40 of the 43 findings with tokens or scale steps"
+      "points": 48,
+      "action": "Replace the hardcoded values in 326 of the 329 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 9,
+    "count": 10,
     "byKind": {
-      "optical-nudge": 9
+      "optical-nudge": 10
     },
     "samples": [
       {
         "file": "test/evals/components/EvalDashboard/CompareTable.tsx",
         "line": 1053,
+        "value": "3px",
+        "kind": "optical-nudge",
+        "reason": "marginLeft: 3px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "test/evals/components/EvalDashboard/CompareTable.tsx",
+        "line": 1056,
         "value": "3px",
         "kind": "optical-nudge",
         "reason": "marginLeft: 3px is a 2-3px optical adjustment"
@@ -119,40 +126,34 @@
         "value": "-3px",
         "kind": "optical-nudge",
         "reason": "margin-right: -3px is a 2-3px optical adjustment"
-      },
-      {
-        "file": "packages/ui/src/elements/EditUpload/library.css",
-        "line": 356,
-        "value": "-3px",
-        "kind": "optical-nudge",
-        "reason": "margin-bottom: -3px is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 43,
+    "total": 44,
+    "hardcodedValues": 329,
     "critical": 0,
-    "warning": 13,
+    "warning": 14,
     "info": 30
   },
   "driftByType": {
-    "hardcoded-value": 43
+    "hardcoded-value": 44
   },
   "topColors": [
     {
       "value": "rgb(0, 0, 0)",
-      "count": 24
+      "count": 28
     },
     {
       "value": "rgb(1000, 1000, 1000)",
-      "count": 24
-    },
-    {
-      "value": "#fff",
-      "count": 6
+      "count": 28
     },
     {
       "value": "rgb(60, 60, 60)",
+      "count": 7
+    },
+    {
+      "value": "#fff",
       "count": 6
     },
     {
@@ -178,31 +179,31 @@
       "count": 16
     },
     {
+      "value": "6px",
+      "count": 8
+    },
+    {
+      "value": "8px",
+      "count": 8
+    },
+    {
       "value": "10px",
       "count": 7
     },
     {
-      "value": "6px",
+      "value": "45px",
       "count": 7
     },
     {
-      "value": "8px",
+      "value": "24px",
+      "count": 7
+    },
+    {
+      "value": "12px",
       "count": 7
     },
     {
       "value": "20px",
-      "count": 6
-    },
-    {
-      "value": "45px",
-      "count": 6
-    },
-    {
-      "value": "24px",
-      "count": 6
-    },
-    {
-      "value": "12px",
       "count": 6
     }
   ],
@@ -213,6 +214,10 @@
     },
     {
       "file": "templates/blank/src/app/(frontend)/styles.css",
+      "count": 30
+    },
+    {
+      "file": "templates/with-cloudflare-d1-tanstack/src/app/_frontend/styles.css",
       "count": 30
     },
     {
@@ -234,10 +239,6 @@
     {
       "file": "packages/ui/src/elements/EditUpload/library.css",
       "count": 18
-    },
-    {
-      "file": "packages/richtext-lexical/src/field/Diff/index.css",
-      "count": 14
     }
   ],
   "samples": [
@@ -245,7 +246,7 @@
       "component": "LengthIndicator",
       "location": "packages/plugin-seo/src/ui/LengthIndicator.tsx:11",
       "entries": [
-        "marginRight: 10px (line 98)"
+        "marginRight: 10px (line 99)"
       ]
     },
     {
@@ -301,7 +302,7 @@
       "component": "OverviewComponent",
       "location": "packages/plugin-seo/src/fields/Overview/OverviewComponent.tsx:31",
       "entries": [
-        "marginBottom: 20px (line 76)"
+        "marginBottom: 20px (line 74)"
       ]
     },
     {
@@ -336,5 +337,5 @@
       ]
     }
   ],
-  "scanSeconds": 38
+  "scanSeconds": 51
 }

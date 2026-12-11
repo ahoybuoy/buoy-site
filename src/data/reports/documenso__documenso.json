@@ -3,18 +3,18 @@
   "owner": "documenso",
   "name": "documenso",
   "description": "The Open Source DocuSign Alternative.",
-  "stars": 16047,
+  "stars": 16061,
   "homepage": "https://documenso.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "bcd84070e430c16680dab4473dd00358700579fd",
-  "generatedAt": "2026-12-09T21:39:17.199Z",
-  "cliVersion": "0.8.26",
-  "score": 94,
-  "tier": "Great",
+  "commit": "9ec9011b6ff9fef7dfa924d3cb906928b3be81c5",
+  "generatedAt": "2026-12-10T23:29:07.801Z",
+  "cliVersion": "0.8.27",
+  "score": 71,
+  "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 54,
+      "score": 31,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 959,
-    "tokenCount": 200,
-    "hardcodedValueCount": 30,
+    "hardcodedValueCount": 139,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 32,
+    "totalDriftCount": 141,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 2,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 10,
     "vendoredDriftCount": 0,
-    "notedCount": 4,
     "topHardcodedColor": {
       "value": "#F1FBEA",
-      "count": 2
+      "count": 4
     },
     "worstFile": {
       "path": "apps/remix/app/routes/embed+/playground.tsx",
-      "issueCount": 2
+      "issueCount": 69
     },
     "uniqueSpacingValues": 8,
+    "componentCount": 963,
+    "tokenCount": 199,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 5,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,24 +71,31 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 30 hardcoded values left to tokenize. apps/remix/app/routes/embed+/playground.tsx has the most (2)"
+    "139 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/remix/app/routes/embed+/playground.tsx (69 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 6,
-      "action": "Replace the hardcoded values in 28 of the 30 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
+      "points": 29,
+      "action": "Replace the hardcoded values in 137 of the 139 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
     }
   ],
   "noted": {
-    "count": 4,
+    "count": 5,
     "byKind": {
-      "optical-nudge": 4
+      "optical-nudge": 5
     },
     "samples": [
       {
         "file": "apps/remix/app/routes/embed+/playground.tsx",
         "line": 380,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "marginBottom: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/remix/app/routes/embed+/playground.tsx",
+        "line": 552,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "marginBottom: 2px is a 2-3px optical adjustment"
@@ -118,6 +125,7 @@
   },
   "driftSummary": {
     "total": 32,
+    "hardcodedValues": 139,
     "critical": 0,
     "warning": 5,
     "info": 27
@@ -132,15 +140,15 @@
       "count": 4
     },
     {
+      "value": "#999",
+      "count": 2
+    },
+    {
       "value": "#1C2515",
       "count": 2
     },
     {
       "value": "#f9f9f9",
-      "count": 1
-    },
-    {
-      "value": "#999",
       "count": 1
     },
     {
@@ -162,42 +170,42 @@
   ],
   "topSpacing": [
     {
+      "value": "8px",
+      "count": 19
+    },
+    {
+      "value": "12px",
+      "count": 17
+    },
+    {
+      "value": "4px",
+      "count": 13
+    },
+    {
       "value": "18px",
       "count": 8
     },
     {
-      "value": "8px",
-      "count": 6
+      "value": "13px",
+      "count": 5
     },
     {
-      "value": "4px",
+      "value": "11px",
+      "count": 5
+    },
+    {
+      "value": "14px",
       "count": 4
-    },
-    {
-      "value": "12px",
-      "count": 2
     },
     {
       "value": "16px",
       "count": 2
-    },
-    {
-      "value": "13px",
-      "count": 1
-    },
-    {
-      "value": "11px",
-      "count": 1
-    },
-    {
-      "value": "14px",
-      "count": 1
     }
   ],
   "worstFiles": [
     {
       "file": "apps/remix/app/routes/embed+/playground.tsx",
-      "count": 19
+      "count": 69
     },
     {
       "file": "apps/remix/app/components/general/admin-rules/admin-rule-tester.tsx",
@@ -234,7 +242,8 @@
       "location": "apps/remix/app/routes/embed+/playground.tsx:27",
       "entries": [
         "backgroundColor: #f9f9f9 (line 665)",
-        "color: #999 (line 670)"
+        "color: #999 (line 670)",
+        "color: #999 (line 697)"
       ]
     },
     {
@@ -242,8 +251,8 @@
       "location": "apps/remix/app/routes/embed+/playground.tsx:27",
       "entries": [
         "padding: 8px (line 377)",
-        "marginBottom: 8px (line 377)",
-        "fontSize: 13px (line 378)"
+        "padding: 8px (line 533)",
+        "padding: 8px (line 593)"
       ]
     },
     {
@@ -325,5 +334,5 @@
       ]
     }
   ],
-  "scanSeconds": 22
+  "scanSeconds": 27
 }

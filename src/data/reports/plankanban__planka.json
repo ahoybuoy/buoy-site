@@ -3,13 +3,13 @@
   "owner": "plankanban",
   "name": "planka",
   "description": "Elegant open source project tracking. Self-hosted Kanban for teams — free Community edition, with PLANKA Pro for organisations.",
-  "stars": 12742,
+  "stars": 12746,
   "homepage": "https://planka.app",
   "language": "JavaScript",
   "defaultBranch": "master",
   "commit": "2cf423824a09f84df7dc3acf0ded9a700292d882",
-  "generatedAt": "2026-12-09T22:07:44.795Z",
-  "cliVersion": "0.8.26",
+  "generatedAt": "2026-12-11T00:05:02.426Z",
+  "cliVersion": "0.8.27",
   "score": 20,
   "tier": "Bad",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 238,
-    "tokenCount": 0,
-    "hardcodedValueCount": 189,
+    "hardcodedValueCount": 1468,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 189,
+    "totalDriftCount": 1468,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,20 +47,32 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 139,
     "vendoredDriftCount": 0,
+    "topHardcodedColor": {
+      "value": "#fff",
+      "count": 63
+    },
+    "worstFile": {
+      "path": "client/src/styles.module.scss",
+      "issueCount": 110
+    },
+    "componentCount": 238,
+    "tokenCount": 0,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
     "notedCount": 11,
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "189 hardcoded values to extract",
+    "1468 hardcoded values across your components — high density. Most common: #fff (63×). Create a design token file (e.g., tokens.css with CSS custom properties)",
     "No design token system detected — add CSS custom properties or a utility framework like Tailwind"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 189 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 1468 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -126,6 +134,7 @@
   },
   "driftSummary": {
     "total": 189,
+    "hardcodedValues": 1468,
     "critical": 0,
     "warning": 145,
     "info": 44
@@ -339,5 +348,5 @@
       ]
     }
   ],
-  "scanSeconds": 6
+  "scanSeconds": 7
 }

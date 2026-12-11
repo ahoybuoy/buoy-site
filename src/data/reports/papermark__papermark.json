@@ -3,18 +3,18 @@
   "owner": "papermark",
   "name": "papermark",
   "description": "Papermark is the open-source DocSend alternative  and secure data rooms with built-in analytics and custom domains.",
-  "stars": 9522,
+  "stars": 9529,
   "homepage": "https://www.papermark.com",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "ed19717ec02a1ac79aecf5569159aa9d2d869312",
-  "generatedAt": "2026-12-09T22:06:43.693Z",
-  "cliVersion": "0.8.26",
-  "score": 85,
-  "tier": "Great",
+  "generatedAt": "2026-12-11T00:03:47.036Z",
+  "cliVersion": "0.8.27",
+  "score": 57,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 45,
+      "score": 17,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 857,
-    "tokenCount": 125,
-    "hardcodedValueCount": 64,
+    "hardcodedValueCount": 183,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 64,
+    "totalDriftCount": 183,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,17 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 1,
+    "highDensityFileCount": 17,
     "vendoredDriftCount": 0,
-    "notedCount": 10,
     "topHardcodedColor": {
       "value": "#fb7a00",
-      "count": 33
+      "count": 68
     },
     "worstFile": {
-      "path": "components/settings/og-preview.tsx",
-      "issueCount": 4
+      "path": "components/billing/upgrade-plan-modal-with-discount.tsx",
+      "issueCount": 16
     },
+    "componentCount": 857,
+    "tokenCount": 125,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 10,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,13 +71,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 64 hardcoded values left to tokenize. components/settings/og-preview.tsx has the most (4)"
+    "183 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on components/billing/upgrade-plan-modal-with-discount.tsx (16 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 15,
-      "action": "Replace the hardcoded values in 62 of the 64 findings with tokens or scale steps"
+      "points": 43,
+      "action": "Replace the hardcoded values in 181 of the 183 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -134,6 +134,7 @@
   },
   "driftSummary": {
     "total": 64,
+    "hardcodedValues": 183,
     "critical": 0,
     "warning": 30,
     "info": 34
@@ -145,6 +146,10 @@
     {
       "value": "#fb7a00",
       "count": 57
+    },
+    {
+      "value": "#f9fafb",
+      "count": 7
     },
     {
       "value": "text-[#fb7a00]/90",
@@ -159,7 +164,7 @@
       "count": 3
     },
     {
-      "value": "#f9fafb",
+      "value": "#6b7280",
       "count": 2
     },
     {
@@ -168,10 +173,6 @@
     },
     {
       "value": "#3B82F6",
-      "count": 2
-    },
-    {
-      "value": "#000000E6",
       "count": 2
     }
   ],
@@ -219,12 +220,12 @@
       "count": 13
     },
     {
-      "file": "components/folders/folder-color-picker.tsx",
-      "count": 7
+      "file": "components/shared/logo-cloud.tsx",
+      "count": 12
     },
     {
-      "file": "components/shared/logo-cloud.tsx",
-      "count": 7
+      "file": "components/folders/folder-color-picker.tsx",
+      "count": 8
     },
     {
       "file": "components/billing/yearly-upgrade-banner.tsx",
@@ -241,15 +242,17 @@
       "location": "components/folders/folder-color-picker.tsx:15",
       "entries": [
         "backgroundColor: #6b7280 (line 66)",
-        "backgroundColor: #ef4444 (line 68)",
-        "backgroundColor: #f97316 (line 70)"
+        "backgroundColor: #6b7280 (line 79)",
+        "backgroundColor: #ef4444 (line 68)"
       ]
     },
     {
       "component": "LogoCloud",
       "location": "components/shared/logo-cloud.tsx:41",
       "entries": [
-        "backgroundColor: #f9fafb (line 64)"
+        "backgroundColor: #f9fafb (line 64)",
+        "backgroundColor: #f9fafb (line 81)",
+        "backgroundColor: #f9fafb (line 130)"
       ]
     },
     {
@@ -328,5 +331,5 @@
       ]
     }
   ],
-  "scanSeconds": 17
+  "scanSeconds": 21
 }

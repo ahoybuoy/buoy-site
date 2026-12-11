@@ -3,18 +3,18 @@
   "owner": "drawdb-io",
   "name": "drawdb",
   "description": "Free, simple, and intuitive online database diagram editor and SQL generator.",
-  "stars": 40503,
+  "stars": 40507,
   "homepage": "https://drawdb.app",
   "language": "JavaScript",
   "defaultBranch": "main",
   "commit": "499532beb0c0ff13aa03172ac3c16f0b157fc9ab",
-  "generatedAt": "2026-12-09T21:54:49.571Z",
-  "cliVersion": "0.8.26",
-  "score": 61,
-  "tier": "Good",
+  "generatedAt": "2026-12-10T23:48:57.605Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 21,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 122,
-    "tokenCount": 0,
-    "hardcodedValueCount": 24,
+    "hardcodedValueCount": 101,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 24,
+    "totalDriftCount": 101,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,31 +47,35 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 1,
+    "highDensityFileCount": 8,
     "vendoredDriftCount": 0,
-    "notedCount": 4,
     "topHardcodedColor": {
       "value": "#2f68adcc",
       "count": 3
     },
     "worstFile": {
-      "path": "src/components/EditorCanvas/Table.jsx",
-      "issueCount": 3
+      "path": "src/components/LexicalEditor/styles/index.css",
+      "issueCount": 55
     },
     "uniqueSpacingValues": 3,
+    "componentCount": 122,
+    "tokenCount": 0,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 4,
     "detectedFrameworkNames": [
       "react",
       "tailwind"
     ]
   },
   "suggestions": [
-    "Nearly there — just 24 hardcoded values left to tokenize. src/components/EditorCanvas/Table.jsx has the most (3)"
+    "101 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/components/LexicalEditor/styles/index.css (55 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 39,
-      "action": "Replace the hardcoded values in all 24 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in all 101 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -116,6 +116,7 @@
   },
   "driftSummary": {
     "total": 24,
+    "hardcodedValues": 101,
     "critical": 0,
     "warning": 7,
     "info": 17
@@ -160,11 +161,11 @@
   "topSpacing": [
     {
       "value": "12px",
-      "count": 12
+      "count": 16
     },
     {
       "value": "8px",
-      "count": 10
+      "count": 16
     },
     {
       "value": "16px",
@@ -197,6 +198,14 @@
       "count": 55
     },
     {
+      "file": "src/components/EditorHeader/ControlPanel.jsx",
+      "count": 8
+    },
+    {
+      "file": "src/components/EditorSidePanel/TablesTab/TableInfo.jsx",
+      "count": 6
+    },
+    {
       "file": "src/pages/LandingPage.jsx",
       "count": 5
     },
@@ -215,14 +224,6 @@
     {
       "file": "src/index.css",
       "count": 3
-    },
-    {
-      "file": "src/components/EditorHeader/ControlPanel.jsx",
-      "count": 2
-    },
-    {
-      "file": "src/components/EditorSidePanel/RelationshipsTab/RelationshipInfo.jsx",
-      "count": 2
     }
   ],
   "samples": [
@@ -258,7 +259,9 @@
       "component": "ControlPanel",
       "location": "src/components/EditorHeader/ControlPanel.jsx:142",
       "entries": [
-        "margin: 8px (line 2219)"
+        "margin: 8px (line 2219)",
+        "margin: 8px (line 2293)",
+        "margin: 8px (line 2312)"
       ]
     },
     {
@@ -288,7 +291,8 @@
       "location": "src/components/EditorSidePanel/TablesTab/TableInfo.jsx:27",
       "entries": [
         "marginTop: 12px (line 246)",
-        "marginBottom: 12px (line 246)"
+        "marginTop: 12px (line 277)",
+        "marginTop: 12px (line 308)"
       ]
     },
     {
@@ -315,5 +319,5 @@
       ]
     }
   ],
-  "scanSeconds": 4
+  "scanSeconds": 5
 }

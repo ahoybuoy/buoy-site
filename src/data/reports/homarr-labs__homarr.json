@@ -3,18 +3,18 @@
   "owner": "homarr-labs",
   "name": "homarr",
   "description": "A modern and easy to use dashboard. 80+ integrations. 20K+ icons built in. Authentication out of the box. No YAML, drag and drop configuration.",
-  "stars": 5525,
+  "stars": 5530,
   "homepage": "https://homarr.dev",
   "language": "TypeScript",
   "defaultBranch": "dev",
-  "commit": "f2919cafcc3c9272c298b58a01ae5c7f8c9073a9",
-  "generatedAt": "2026-12-09T21:59:56.084Z",
-  "cliVersion": "0.8.26",
-  "score": 85,
-  "tier": "Great",
+  "commit": "23c8161310f4a80f181372abc7f19216b0ed136b",
+  "generatedAt": "2026-12-10T23:55:11.294Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 45,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 1662,
-    "tokenCount": 98,
-    "hardcodedValueCount": 128,
+    "hardcodedValueCount": 976,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 128,
+    "totalDriftCount": 976,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 2,
+    "highDensityFileCount": 57,
     "vendoredDriftCount": 0,
-    "notedCount": 17,
     "topHardcodedColor": {
-      "value": "#f8f9fa",
-      "count": 1
+      "value": "#fff",
+      "count": 12
     },
     "worstFile": {
-      "path": "packages/widgets/src/notebook/notebook.tsx",
-      "issueCount": 5
+      "path": "packages/widgets/src/smart-home/controls/control-center/styles.module.css",
+      "issueCount": 163
     },
     "uniqueSpacingValues": 17,
+    "componentCount": 1662,
+    "tokenCount": 98,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 17,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,14 +71,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 128 hardcoded values left to tokenize. packages/widgets/src/notebook/notebook.tsx has the most (5)",
+    "976 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/widgets/src/smart-home/controls/control-center/styles.module.css (163 issues)",
     "17 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 15,
-      "action": "Replace the hardcoded values in 124 of the 128 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in 972 of the 976 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -134,6 +134,7 @@
   },
   "driftSummary": {
     "total": 128,
+    "hardcodedValues": 976,
     "critical": 0,
     "warning": 17,
     "info": 111
@@ -178,7 +179,7 @@
   "topSpacing": [
     {
       "value": "1rem",
-      "count": 51
+      "count": 69
     },
     {
       "value": "8px",
@@ -197,16 +198,16 @@
       "count": 25
     },
     {
+      "value": "10px",
+      "count": 24
+    },
+    {
       "value": "0.75rem",
       "count": 22
     },
     {
       "value": "0.5rem",
       "count": 21
-    },
-    {
-      "value": "10px",
-      "count": 20
     }
   ],
   "worstFiles": [
@@ -305,7 +306,8 @@
       "component": "CalendarEventRows",
       "location": "packages/widgets/src/calendar/calendar-event-list.tsx:118",
       "entries": [
-        "size: 1rem (line 180)"
+        "size: 1rem (line 180)",
+        "size: 1rem (line 206)"
       ]
     },
     {
@@ -313,7 +315,8 @@
       "location": "packages/widgets/src/health-monitoring/system-health.tsx:66",
       "entries": [
         "gap: 10px (line 187)",
-        "size: 1rem (line 252)"
+        "size: 1rem (line 252)",
+        "size: 1rem (line 265)"
       ]
     },
     {
@@ -327,9 +330,11 @@
       "component": "ColorControl",
       "location": "packages/widgets/src/notebook/notebook.tsx:687",
       "entries": [
-        "size: 1rem (line 769)"
+        "size: 1rem (line 769)",
+        "size: 1rem (line 778)",
+        "size: 1rem (line 787)"
       ]
     }
   ],
-  "scanSeconds": 34
+  "scanSeconds": 40
 }

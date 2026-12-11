@@ -3,18 +3,18 @@
   "owner": "OpenHands",
   "name": "OpenHands",
   "description": "🙌 OpenHands: AI-Driven Development",
-  "stars": 95237,
+  "stars": 95315,
   "homepage": "https://openhands.dev",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "e4fa18414cf494c5660c412dfd3aa8f76d80ab11",
-  "generatedAt": "2026-12-09T21:50:25.483Z",
-  "cliVersion": "0.8.26",
-  "score": 97,
+  "commit": "3019e6d50b22f41ea6738fdd401766c61c52fc06",
+  "generatedAt": "2026-12-10T23:43:42.217Z",
+  "cliVersion": "0.8.27",
+  "score": 90,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 57,
+      "score": 50,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 913,
-    "tokenCount": 344,
-    "hardcodedValueCount": 12,
+    "hardcodedValueCount": 47,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 13,
+    "totalDriftCount": 48,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -51,30 +47,34 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 3,
     "vendoredDriftCount": 0,
-    "notedCount": 0,
     "topHardcodedColor": {
       "value": "#FFFFFF",
       "count": 1
     },
     "worstFile": {
-      "path": "src/components/features/mcp-logo-badge.tsx",
-      "issueCount": 1
+      "path": "src/tailwind.css",
+      "issueCount": 21
     },
+    "componentCount": 930,
+    "tokenCount": 344,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 0,
     "detectedFrameworkNames": [
       "react",
       "tailwind"
     ]
   },
   "suggestions": [
-    "Nearly there — just 12 hardcoded values left to tokenize"
+    "47 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/tailwind.css (21 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 3,
-      "action": "Replace the hardcoded values in 10 of the 12 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "points": 10,
+      "action": "Replace the hardcoded values in 45 of the 47 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -84,6 +84,7 @@
   },
   "driftSummary": {
     "total": 13,
+    "hardcodedValues": 47,
     "critical": 0,
     "warning": 6,
     "info": 7
@@ -276,5 +277,5 @@
       ]
     }
   ],
-  "scanSeconds": 19
+  "scanSeconds": 20
 }

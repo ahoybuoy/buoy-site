@@ -3,18 +3,18 @@
   "owner": "mckaywrigley",
   "name": "chatbot-ui",
   "description": "AI chat for any model.",
-  "stars": 33296,
+  "stars": 33298,
   "homepage": "https://JoinTakeoff.com",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "81328b61d2a4ab597a7a057be70e785cf756d9f8",
-  "generatedAt": "2026-12-09T22:04:22.118Z",
-  "cliVersion": "0.8.26",
-  "score": 94,
+  "generatedAt": "2026-12-11T00:00:52.707Z",
+  "cliVersion": "0.8.27",
+  "score": 91,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 54,
+      "score": 51,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 291,
-    "tokenCount": 22,
-    "hardcodedValueCount": 9,
+    "hardcodedValueCount": 13,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 10,
+    "totalDriftCount": 14,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -51,13 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 1,
     "vendoredDriftCount": 0,
-    "notedCount": 1,
-    "worstFile": {
-      "path": "components/chat/chat-files-display.tsx",
-      "issueCount": 1
+    "topHardcodedColor": {
+      "value": "#ccc",
+      "count": 1
     },
+    "worstFile": {
+      "path": "app/[locale]/globals.css",
+      "issueCount": 4
+    },
+    "componentCount": 291,
+    "tokenCount": 22,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 1,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -67,13 +71,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 9 hardcoded values left to tokenize"
+    "Nearly there — just 13 hardcoded values left to tokenize. app/[locale]/globals.css has the most (4)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 6,
-      "action": "Replace the hardcoded values in all 9 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "points": 9,
+      "action": "Replace the hardcoded values in all 13 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -93,6 +97,7 @@
   },
   "driftSummary": {
     "total": 10,
+    "hardcodedValues": 13,
     "critical": 0,
     "warning": 1,
     "info": 9

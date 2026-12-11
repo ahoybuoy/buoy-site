@@ -3,18 +3,18 @@
   "owner": "langfuse",
   "name": "langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-  "stars": 38416,
+  "stars": 38475,
   "homepage": "https://langfuse.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "58c78f6cdd9d2f8c5e1db08ec4af1d389f9b49c3",
-  "generatedAt": "2026-12-09T21:46:23.886Z",
-  "cliVersion": "0.8.26",
-  "score": 95,
+  "commit": "7960405b5ccea0da2dd41272f317ee71d3143502",
+  "generatedAt": "2026-12-10T23:38:19.047Z",
+  "cliVersion": "0.8.27",
+  "score": 91,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 55,
+      "score": 51,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 2972,
-    "tokenCount": 374,
-    "hardcodedValueCount": 78,
+    "hardcodedValueCount": 134,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 78,
+    "totalDriftCount": 134,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 12,
     "vendoredDriftCount": 0,
-    "notedCount": 5,
     "topHardcodedColor": {
       "value": "#e5e7eb",
       "count": 2
     },
     "worstFile": {
-      "path": "web/src/features/traces/components/AdvancedJsonViewer/SimpleMultiSectionViewer.tsx",
-      "issueCount": 2
+      "path": "web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx",
+      "issueCount": 7
     },
     "uniqueSpacingValues": 9,
+    "componentCount": 3030,
+    "tokenCount": 374,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 5,
     "detectedFrameworkNames": [
       "react",
       "tailwind",
@@ -70,13 +70,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 78 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/SimpleMultiSectionViewer.tsx has the most (2)"
+    "Nearly there — just 134 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx has the most (7)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 5,
-      "action": "Replace the hardcoded values in 71 of the 78 findings with tokens or scale steps"
+      "points": 9,
+      "action": "Replace the hardcoded values in 127 of the 134 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -123,13 +123,14 @@
     ]
   },
   "driftSummary": {
-    "total": 78,
+    "total": 76,
+    "hardcodedValues": 134,
     "critical": 0,
     "warning": 4,
-    "info": 74
+    "info": 72
   },
   "driftByType": {
-    "hardcoded-value": 78
+    "hardcoded-value": 76
   },
   "topColors": [
     {
@@ -147,12 +148,12 @@
       "count": 6
     },
     {
-      "value": "4px",
-      "count": 5
+      "value": "8px",
+      "count": 6
     },
     {
-      "value": "8px",
-      "count": 5
+      "value": "4px",
+      "count": 4
     },
     {
       "value": "5px",
@@ -163,19 +164,23 @@
       "count": 3
     },
     {
+      "value": "0.65rem",
+      "count": 2
+    },
+    {
       "value": "0.3rem",
       "count": 2
     },
     {
       "value": "0.2rem",
       "count": 2
-    },
-    {
-      "value": "0.75rem",
-      "count": 1
     }
   ],
   "worstFiles": [
+    {
+      "file": "web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx",
+      "count": 7
+    },
     {
       "file": "web/src/features/sessions/ModernSessionSidebar.tsx",
       "count": 7
@@ -183,10 +188,6 @@
     {
       "file": "web/src/features/app-shell/components/sidebarMotion.module.css",
       "count": 7
-    },
-    {
-      "file": "web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx",
-      "count": 5
     },
     {
       "file": "web/src/features/in-app-agent/components/InAppAgentMessage.tsx",
@@ -246,13 +247,6 @@
       ]
     },
     {
-      "component": "CopyButton",
-      "location": "web/src/features/traces/components/AdvancedJsonViewer/components/CopyButton.tsx:21",
-      "entries": [
-        "marginLeft: 4px (line 56)"
-      ]
-    },
-    {
       "component": "JsonRowFixed",
       "location": "web/src/features/traces/components/AdvancedJsonViewer/components/JsonRowFixed.tsx:26",
       "entries": [
@@ -289,7 +283,7 @@
       "entries": [
         "marginRight: 8px (line 44)",
         "marginLeft: 8px (line 61)",
-        "fontSize: 0.65rem (line 64)"
+        "marginLeft: 8px (line 73)"
       ]
     },
     {
@@ -299,7 +293,16 @@
         "fontSize: 11px (line 1921)",
         "fontSize: 10px (line 2264)"
       ]
+    },
+    {
+      "component": "web/src/components/ChatMessages/ChatMessageComponent.tsx",
+      "location": "web/src/components/ChatMessages/ChatMessageComponent.tsx:303",
+      "entries": [
+        "text-[9px] (line 303)",
+        "text-[10px] (line 311)",
+        "text-[9px] (line 333)"
+      ]
     }
   ],
-  "scanSeconds": 72
+  "scanSeconds": 91
 }

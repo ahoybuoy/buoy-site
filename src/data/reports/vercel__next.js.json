@@ -3,18 +3,18 @@
   "owner": "vercel",
   "name": "next.js",
   "description": "The React Framework",
-  "stars": 144060,
+  "stars": 144058,
   "homepage": "https://nextjs.org",
   "language": "JavaScript",
   "defaultBranch": "canary",
-  "commit": "46c033cb2c37951619da504119372750b0b1e67d",
-  "generatedAt": "2026-12-09T21:48:20.720Z",
-  "cliVersion": "0.8.26",
-  "score": 88,
-  "tier": "Great",
+  "commit": "7e83c581e47af1acfdcd7eb932012bc0a648bd99",
+  "generatedAt": "2026-12-10T23:41:07.333Z",
+  "cliVersion": "0.8.27",
+  "score": 38,
+  "tier": "Bad",
   "pillars": {
     "valueDiscipline": {
-      "score": 50,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 374,
-    "tokenCount": 315,
-    "hardcodedValueCount": 18,
+    "hardcodedValueCount": 173,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 19,
+    "totalDriftCount": 174,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,14 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 9,
     "vendoredDriftCount": 0,
-    "notedCount": 6,
+    "topHardcodedColor": {
+      "value": "#fff",
+      "count": 4
+    },
     "worstFile": {
-      "path": "packages/next/src/client/legacy/image.tsx",
-      "issueCount": 1
+      "path": "packages/next/src/next-devtools/dev-overlay/components/request-insights/request-insights-panel.css",
+      "issueCount": 51
     },
     "uniqueSpacingValues": 3,
+    "componentCount": 374,
+    "tokenCount": 181,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 6,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -71,14 +75,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 18 hardcoded values left to tokenize",
+    "173 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on packages/next/src/next-devtools/dev-overlay/components/request-insights/request-insights-panel.css (51 issues)",
     "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 10,
-      "action": "Replace the hardcoded values in all 18 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in all 173 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -141,9 +145,10 @@
   },
   "driftSummary": {
     "total": 19,
+    "hardcodedValues": 173,
     "critical": 0,
-    "warning": 8,
-    "info": 11
+    "warning": 7,
+    "info": 12
   },
   "driftByType": {
     "deprecated-pattern": 1,
@@ -353,5 +358,5 @@
       ]
     }
   ],
-  "scanSeconds": 67
+  "scanSeconds": 106
 }

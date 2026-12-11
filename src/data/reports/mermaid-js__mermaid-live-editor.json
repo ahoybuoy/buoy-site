@@ -7,14 +7,14 @@
   "homepage": "https://mermaid.live",
   "language": "TypeScript",
   "defaultBranch": "develop",
-  "commit": "169d489451db94623072417e14e02724df8e9c77",
-  "generatedAt": "2026-12-09T22:04:29.985Z",
-  "cliVersion": "0.8.26",
-  "score": 61,
-  "tier": "Good",
+  "commit": "d65e919b59f2e96d54a4511d03059152122cdc83",
+  "generatedAt": "2026-12-11T00:01:01.841Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 21,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 72,
-    "tokenCount": 45,
-    "hardcodedValueCount": 14,
+    "hardcodedValueCount": 62,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 14,
+    "totalDriftCount": 62,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,30 +47,34 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 1,
+    "highDensityFileCount": 4,
     "vendoredDriftCount": 0,
-    "notedCount": 1,
     "topHardcodedColor": {
       "value": "#E0095F",
       "count": 8
     },
     "worstFile": {
       "path": "src/lib/components/migration/EditorChooserModal.svelte",
-      "issueCount": 4
+      "issueCount": 38
     },
+    "componentCount": 72,
+    "tokenCount": 45,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 1,
     "detectedFrameworkNames": [
       "svelte",
       "tailwind"
     ]
   },
   "suggestions": [
-    "Nearly there — just 14 hardcoded values left to tokenize. src/lib/components/migration/EditorChooserModal.svelte has the most (4)"
+    "62 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/lib/components/migration/EditorChooserModal.svelte (38 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 39,
-      "action": "Replace the hardcoded values in all 14 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in all 62 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -94,6 +94,7 @@
   },
   "driftSummary": {
     "total": 14,
+    "hardcodedValues": 62,
     "critical": 0,
     "warning": 11,
     "info": 3
@@ -127,12 +128,12 @@
       "count": 2
     },
     {
-      "value": "#1E1A2E",
+      "value": "#ff6154",
       "count": 2
     },
     {
-      "value": "#6a4be6",
-      "count": 1
+      "value": "#1E1A2E",
+      "count": 2
     }
   ],
   "topSpacing": [
@@ -156,7 +157,7 @@
     },
     {
       "file": "src/lib/util/promos/PromoBanner.svelte",
-      "count": 5
+      "count": 7
     },
     {
       "file": "src/lib/components/DesktopEditor.svelte",
@@ -186,9 +187,9 @@
   "samples": [
     {
       "component": "src/lib/components/Navbar.svelte",
-      "location": "src/lib/components/Navbar.svelte:100",
+      "location": "src/lib/components/Navbar.svelte:103",
       "entries": [
-        "hover:text-[#261A56] (line 100)"
+        "hover:text-[#261A56] (line 103)"
       ]
     },
     {
@@ -259,11 +260,11 @@
     },
     {
       "component": "src/lib/util/promos/PromoBanner.svelte",
-      "location": "src/lib/util/promos/PromoBanner.svelte:33",
+      "location": "src/lib/util/promos/PromoBanner.svelte:36",
       "entries": [
-        "bg-[#E0095F] (line 33)",
-        "bg-[#1E1A2E] (line 49)",
-        "hover:bg-[#261A56] (line 49)"
+        "bg-[#ff6154] (line 36)",
+        "bg-[#E0095F] (line 37)",
+        "bg-[#1E1A2E] (line 53)"
       ]
     },
     {

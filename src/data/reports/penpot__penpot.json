@@ -3,13 +3,13 @@
   "owner": "penpot",
   "name": "penpot",
   "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
-  "stars": 63344,
+  "stars": 63380,
   "homepage": "https://penpot.app",
   "language": "Clojure",
   "defaultBranch": "develop",
-  "commit": "10f3fae719b241f4cec1a1685fabad682db34851",
-  "generatedAt": "2026-12-09T22:07:38.604Z",
-  "cliVersion": "0.8.26",
+  "commit": "318f1e0fecb37aa1a1962985e60ce5d75bffab4e",
+  "generatedAt": "2026-12-11T00:04:55.314Z",
+  "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
   "pillars": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 7,
-    "tokenCount": 359,
-    "hardcodedValueCount": 45,
+    "hardcodedValueCount": 378,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 45,
+    "totalDriftCount": 378,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,23 +47,31 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 17,
     "vendoredDriftCount": 0,
-    "notedCount": 26,
     "topHardcodedColor": {
-      "value": "#8f9da3",
-      "count": 1
+      "value": "#adbac7",
+      "count": 4
     },
+    "worstFile": {
+      "path": "docs/css/index.css",
+      "issueCount": 142
+    },
+    "componentCount": 7,
+    "tokenCount": 359,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 26,
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "45 hardcoded values across your components — high density. Most common: #8f9da3 (1×). Create a design token file (e.g., tokens.css with CSS custom properties)"
+    "378 hardcoded values across your components — high density. Most common: #adbac7 (4×). You already define 359 tokens: use them where the value matches and add tokens for the rest"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 45 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 378 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -124,6 +128,7 @@
   },
   "driftSummary": {
     "total": 45,
+    "hardcodedValues": 378,
     "critical": 0,
     "warning": 18,
     "info": 27
@@ -336,5 +341,5 @@
       ]
     }
   ],
-  "scanSeconds": 16
+  "scanSeconds": 15
 }

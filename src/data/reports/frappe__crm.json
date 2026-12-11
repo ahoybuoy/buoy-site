@@ -3,18 +3,18 @@
   "owner": "frappe",
   "name": "crm",
   "description": "Fully featured, open source CRM",
-  "stars": 4107,
+  "stars": 4112,
   "homepage": "https://frappe.io/crm",
   "language": "Vue",
   "defaultBranch": "develop",
-  "commit": "966ffb0b52acd099b2e71f1b6a4789aafc1e509f",
-  "generatedAt": "2026-12-09T21:57:25.790Z",
-  "cliVersion": "0.8.26",
-  "score": 85,
-  "tier": "Great",
+  "commit": "ed605c070a69f88803020a2f70df80e989e72795",
+  "generatedAt": "2026-12-10T23:52:18.883Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 45,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 558,
-    "tokenCount": 19,
-    "hardcodedValueCount": 42,
+    "hardcodedValueCount": 177,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": false,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 42,
+    "totalDriftCount": 177,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,33 +47,37 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 1,
+    "highDensityFileCount": 10,
     "vendoredDriftCount": 0,
-    "notedCount": 9,
     "topHardcodedColor": {
       "value": "#FF5F57",
-      "count": 1
+      "count": 4
     },
     "worstFile": {
-      "path": "frontend/src/components/Settings/ThemeSwitcher.vue",
-      "issueCount": 3
+      "path": "crm/templates/includes/crm_book.css",
+      "issueCount": 65
     },
+    "componentCount": 579,
+    "tokenCount": 19,
+    "hasUtilityFramework": false,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 10,
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "Nearly there — just 42 hardcoded values left to tokenize. frontend/src/components/Settings/ThemeSwitcher.vue has the most (3)"
+    "177 hardcoded values to extract. Focus on crm/templates/includes/crm_book.css (65 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 15,
-      "action": "Replace the hardcoded values in 41 of the 42 findings with tokens or scale steps"
+      "points": 60,
+      "action": "Replace the hardcoded values in 176 of the 177 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 9,
+    "count": 10,
     "byKind": {
-      "optical-nudge": 9
+      "optical-nudge": 10
     },
     "samples": [
       {
@@ -86,6 +86,13 @@
         "value": "px-[2px]",
         "kind": "optical-nudge",
         "reason": "px-[2px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/src/components/GenericRecord/customize/CustomizeQuickActions.vue",
+        "line": 5,
+        "value": "p-[3px]",
+        "kind": "optical-nudge",
+        "reason": "p-[3px] is a 2-3px optical adjustment"
       },
       {
         "file": "frontend/src/components/SLASection.vue",
@@ -114,24 +121,18 @@
         "value": "py-[3px]",
         "kind": "optical-nudge",
         "reason": "py-[3px] is a 2-3px optical adjustment"
-      },
-      {
-        "file": "frontend/src/components/Settings/ThemeSwitcher.vue",
-        "line": 115,
-        "value": "py-[3px]",
-        "kind": "optical-nudge",
-        "reason": "py-[3px] is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 42,
+    "total": 44,
+    "hardcodedValues": 177,
     "critical": 0,
     "warning": 4,
-    "info": 38
+    "info": 40
   },
   "driftByType": {
-    "hardcoded-value": 42
+    "hardcoded-value": 44
   },
   "topColors": [
     {
@@ -170,7 +171,7 @@
   "topSpacing": [
     {
       "value": "7px",
-      "count": 11
+      "count": 12
     },
     {
       "value": "3px",
@@ -306,6 +307,13 @@
       ]
     },
     {
+      "component": "frontend/src/components/GenericRecord/customize/CustomizePanelList.vue",
+      "location": "frontend/src/components/GenericRecord/customize/CustomizePanelList.vue:23",
+      "entries": [
+        "pl-[7px] (line 23)"
+      ]
+    },
+    {
       "component": "frontend/src/components/GenericRecord/timeline/TimelineLine.vue",
       "location": "frontend/src/components/GenericRecord/timeline/TimelineLine.vue:4",
       "entries": [
@@ -318,14 +326,7 @@
       "entries": [
         "rounded-[10px] (line 10)"
       ]
-    },
-    {
-      "component": "frontend/src/components/Kanban/KanbanActivityCounts.vue",
-      "location": "frontend/src/components/Kanban/KanbanActivityCounts.vue:4",
-      "entries": [
-        "leading-[0] (line 4)"
-      ]
     }
   ],
-  "scanSeconds": 10
+  "scanSeconds": 12
 }

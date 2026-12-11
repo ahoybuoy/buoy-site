@@ -3,18 +3,18 @@
   "owner": "shadcn-ui",
   "name": "taxonomy",
   "description": "An open source application built using the new router, server components and everything new in Next.js 13.",
-  "stars": 19283,
+  "stars": 19282,
   "homepage": "",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "298a8857c7128a0d121e7f699dfd729f23b3966d",
-  "generatedAt": "2026-12-09T22:07:59.004Z",
-  "cliVersion": "0.8.26",
-  "score": 94,
+  "generatedAt": "2026-12-11T00:05:20.140Z",
+  "cliVersion": "0.8.27",
+  "score": 92,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 54,
+      "score": 52,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 222,
-    "tokenCount": 44,
-    "hardcodedValueCount": 7,
+    "hardcodedValueCount": 9,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 8,
+    "totalDriftCount": 10,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -52,12 +48,16 @@
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
-    "vendoredDriftCount": 1,
-    "notedCount": 0,
+    "vendoredDriftCount": 0,
     "worstFile": {
-      "path": "app/(marketing)/blog/[...slug]/page.tsx",
-      "issueCount": 1
+      "path": "app/(marketing)/page.tsx",
+      "issueCount": 2
     },
+    "componentCount": 222,
+    "tokenCount": 44,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 0,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -67,14 +67,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 6 hardcoded values left to tokenize",
-    "1 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "Nearly there — just 9 hardcoded values left to tokenize. app/(marketing)/page.tsx has the most (2)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 6,
-      "action": "Replace the hardcoded values in all 6 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "points": 8,
+      "action": "Replace the hardcoded values in all 9 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -84,6 +83,7 @@
   },
   "driftSummary": {
     "total": 8,
+    "hardcodedValues": 9,
     "critical": 0,
     "warning": 0,
     "info": 8
@@ -190,5 +190,5 @@
       ]
     }
   ],
-  "scanSeconds": 4
+  "scanSeconds": 5
 }

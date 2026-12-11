@@ -8,13 +8,13 @@
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "c6df229ae73c207e87356d5e592779c511a9b56d",
-  "generatedAt": "2026-12-09T22:04:35.058Z",
-  "cliVersion": "0.8.26",
-  "score": 71,
-  "tier": "Good",
+  "generatedAt": "2026-12-11T00:01:07.828Z",
+  "cliVersion": "0.8.27",
+  "score": 50,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 31,
+      "score": 10,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 210,
-    "tokenCount": 85,
-    "hardcodedValueCount": 30,
+    "hardcodedValueCount": 52,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 31,
+    "totalDriftCount": 53,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -51,17 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 1,
+    "highDensityFileCount": 6,
     "vendoredDriftCount": 0,
-    "notedCount": 4,
     "topHardcodedColor": {
       "value": "#3178c6",
       "count": 1
     },
     "worstFile": {
-      "path": "components/dev/modules-panel.tsx",
-      "issueCount": 3
+      "path": "components/marketing/modules-showcase.tsx",
+      "issueCount": 8
     },
+    "componentCount": 210,
+    "tokenCount": 85,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 4,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -70,13 +70,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 30 hardcoded values left to tokenize. components/dev/modules-panel.tsx has the most (3)"
+    "52 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on components/marketing/modules-showcase.tsx (8 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 29,
-      "action": "Replace the hardcoded values in all 30 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "points": 50,
+      "action": "Replace the hardcoded values in all 52 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -117,6 +117,7 @@
   },
   "driftSummary": {
     "total": 31,
+    "hardcodedValues": 52,
     "critical": 0,
     "warning": 1,
     "info": 30
@@ -259,5 +260,5 @@
       ]
     }
   ],
-  "scanSeconds": 5
+  "scanSeconds": 6
 }

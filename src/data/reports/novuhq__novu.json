@@ -3,18 +3,18 @@
   "owner": "novuhq",
   "name": "novu",
   "description": "The open-source communication infrastructure for agents and products",
-  "stars": 40491,
+  "stars": 40493,
   "homepage": "https://go.novu.co/github",
   "language": "TypeScript",
   "defaultBranch": "next",
-  "commit": "86848db70075565712d76d886128086f0df13df4",
-  "generatedAt": "2026-12-09T21:35:33.482Z",
-  "cliVersion": "0.8.26",
-  "score": 59,
+  "commit": "bb60155dac3f41d50958d826a3d39f5b39140356",
+  "generatedAt": "2026-12-10T23:24:02.289Z",
+  "cliVersion": "0.8.27",
+  "score": 40,
   "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 19,
+      "score": 0,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 3433,
-    "tokenCount": 828,
-    "hardcodedValueCount": 719,
+    "hardcodedValueCount": 2528,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 721,
+    "totalDriftCount": 2530,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 2,
     "orphanedComponentCount": 0,
@@ -51,18 +47,22 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 77,
-    "vendoredDriftCount": 18,
-    "notedCount": 39,
+    "highDensityFileCount": 230,
+    "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#f4f4f5",
-      "count": 10
+      "value": "#e1e4ea",
+      "count": 22
     },
     "worstFile": {
-      "path": "apps/dashboard/src/pages/usecase-select-page.tsx",
-      "issueCount": 8
+      "path": "packages/novu/src/commands/init/templates/app-react-email/ts/app/page.module.css",
+      "issueCount": 122
     },
     "uniqueSpacingValues": 1,
+    "componentCount": 3507,
+    "tokenCount": 827,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 39,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -72,14 +72,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 701 hardcoded values left to tokenize. apps/dashboard/src/pages/usecase-select-page.tsx has the most (8)",
-    "18 additional hardcoded values in vendored components (shadcn/ui templates) — these are from the library, not your code"
+    "2528 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/novu/src/commands/init/templates/app-react-email/ts/app/page.module.css (122 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 41,
-      "action": "Replace the hardcoded values in 693 of the 701 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
+      "points": 60,
+      "action": "Replace the hardcoded values in 2520 of the 2528 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
     }
   ],
   "noted": {
@@ -134,13 +133,14 @@
     ]
   },
   "driftSummary": {
-    "total": 721,
+    "total": 742,
+    "hardcodedValues": 2528,
     "critical": 0,
     "warning": 137,
-    "info": 584
+    "info": 605
   },
   "driftByType": {
-    "hardcoded-value": 719,
+    "hardcoded-value": 740,
     "repeated-pattern": 2
   },
   "topColors": [
@@ -173,18 +173,18 @@
       "count": 14
     },
     {
-      "value": "#E1E4EA",
-      "count": 12
+      "value": "#f4f4f5",
+      "count": 13
     }
   ],
   "topSpacing": [
     {
-      "value": "1rem",
+      "value": "5px",
       "count": 20
     },
     {
-      "value": "5px",
-      "count": 19
+      "value": "1rem",
+      "count": 20
     },
     {
       "value": "18px",
@@ -278,9 +278,9 @@
     },
     {
       "component": "StepButton",
-      "location": "apps/dashboard/src/components/welcome/framework-guides.tsx:329",
+      "location": "apps/dashboard/src/components/welcome/framework-guides.tsx:195",
       "entries": [
-        "fontSize: 12px (line 381)"
+        "fontSize: 12px (line 252)"
       ]
     },
     {
@@ -335,5 +335,5 @@
       ]
     }
   ],
-  "scanSeconds": 62
+  "scanSeconds": 82
 }

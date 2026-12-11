@@ -3,18 +3,18 @@
   "owner": "gethomepage",
   "name": "homepage",
   "description": "A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.",
-  "stars": 34017,
+  "stars": 34030,
   "homepage": "https://gethomepage.dev",
   "language": "JavaScript",
   "defaultBranch": "dev",
-  "commit": "a5be18ced0515dd8cc1ae699751d16a4d1370c1a",
-  "generatedAt": "2026-12-09T21:57:39.197Z",
-  "cliVersion": "0.8.26",
-  "score": 82,
-  "tier": "Great",
+  "commit": "98df9c8db40319efbb1b9c344814cb8e2ea0b3eb",
+  "generatedAt": "2026-12-10T23:52:34.333Z",
+  "cliVersion": "0.8.27",
+  "score": 61,
+  "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 42,
+      "score": 21,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 296,
-    "tokenCount": 26,
-    "hardcodedValueCount": 27,
+    "hardcodedValueCount": 58,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": true,
-    "totalDriftCount": 27,
+    "totalDriftCount": 58,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,17 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 4,
     "vendoredDriftCount": 0,
-    "notedCount": 16,
     "topHardcodedColor": {
-      "value": "#1e9cd7",
-      "count": 1
+      "value": "hsla(0, 0%, 0%, 0.8)",
+      "count": 4
     },
     "worstFile": {
-      "path": "src/components/services/kubernetes-status.jsx",
-      "issueCount": 2
+      "path": "docs/stylesheets/extra.css",
+      "issueCount": 21
     },
+    "componentCount": 296,
+    "tokenCount": 26,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": true,
+    "notedCount": 16,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -70,13 +70,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 27 hardcoded values left to tokenize. src/components/services/kubernetes-status.jsx has the most (2)"
+    "58 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on docs/stylesheets/extra.css (21 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 18,
-      "action": "Replace the hardcoded values in all 27 findings with tokens or scale steps"
+      "points": 39,
+      "action": "Replace the hardcoded values in all 58 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -131,6 +131,7 @@
   },
   "driftSummary": {
     "total": 27,
+    "hardcodedValues": 58,
     "critical": 0,
     "warning": 3,
     "info": 24
@@ -311,5 +312,5 @@
       ]
     }
   ],
-  "scanSeconds": 9
+  "scanSeconds": 11
 }

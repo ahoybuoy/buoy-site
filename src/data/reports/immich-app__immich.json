@@ -3,18 +3,18 @@
   "owner": "immich-app",
   "name": "immich",
   "description": "High performance self-hosted photo and video management solution.",
-  "stars": 121188,
+  "stars": 121251,
   "homepage": "https://immich.app",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "e8333e47b484816f6a6d1ce717851ada99421587",
-  "generatedAt": "2026-12-09T22:00:08.052Z",
-  "cliVersion": "0.8.26",
-  "score": 81,
-  "tier": "Great",
+  "commit": "40c93c25ade0e4d1b5c92200ab66cad5d203e859",
+  "generatedAt": "2026-12-10T23:55:26.252Z",
+  "cliVersion": "0.8.27",
+  "score": 61,
+  "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 41,
+      "score": 21,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 343,
-    "tokenCount": 45,
-    "hardcodedValueCount": 33,
+    "hardcodedValueCount": 67,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 33,
+    "totalDriftCount": 67,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,29 +47,33 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 5,
     "vendoredDriftCount": 0,
-    "notedCount": 1,
     "topHardcodedColor": {
       "value": "#232932",
-      "count": 3
+      "count": 5
     },
     "worstFile": {
-      "path": "web/src/lib/components/asset-viewer/AssetViewer.svelte",
-      "issueCount": 2
+      "path": "docs/src/css/custom.css",
+      "issueCount": 19
     },
+    "componentCount": 343,
+    "tokenCount": 45,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 1,
     "detectedFrameworkNames": [
       "tailwind"
     ]
   },
   "suggestions": [
-    "Nearly there — just 33 hardcoded values left to tokenize. web/src/lib/components/asset-viewer/AssetViewer.svelte has the most (2)"
+    "67 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on docs/src/css/custom.css (19 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 19,
-      "action": "Replace the hardcoded values in all 33 findings with tokens or scale steps"
+      "points": 39,
+      "action": "Replace the hardcoded values in all 67 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -93,6 +93,7 @@
   },
   "driftSummary": {
     "total": 33,
+    "hardcodedValues": 67,
     "critical": 0,
     "warning": 10,
     "info": 23
@@ -274,5 +275,5 @@
       ]
     }
   ],
-  "scanSeconds": 12
+  "scanSeconds": 14
 }

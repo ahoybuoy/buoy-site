@@ -3,18 +3,18 @@
   "owner": "hoppscotch",
   "name": "hoppscotch",
   "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
-  "stars": 81080,
+  "stars": 81087,
   "homepage": "https://hoppscotch.io",
   "language": "TypeScript",
   "defaultBranch": "main",
   "commit": "f690151d3f262c97305f87ddf141c6c39699b21e",
-  "generatedAt": "2026-12-09T21:39:54.105Z",
-  "cliVersion": "0.8.26",
-  "score": 90,
-  "tier": "Great",
+  "generatedAt": "2026-12-10T23:29:53.288Z",
+  "cliVersion": "0.8.27",
+  "score": 78,
+  "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 50,
+      "score": 38,
       "max": 60
     },
     "tokenHealth": {
@@ -31,17 +31,13 @@
     }
   },
   "metrics": {
-    "componentCount": 407,
-    "tokenCount": 0,
-    "hardcodedValueCount": 20,
+    "hardcodedValueCount": 45,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "hasUtilityFramework": true,
-    "hasDesignSystemLibrary": false,
-    "totalDriftCount": 20,
+    "totalDriftCount": 45,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,13 +47,21 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 0,
+    "highDensityFileCount": 7,
     "vendoredDriftCount": 0,
-    "notedCount": 1,
-    "worstFile": {
-      "path": "packages/hoppscotch-common/src/components/aichat/Assistant.vue",
-      "issueCount": 2
+    "topHardcodedColor": {
+      "value": "rgba(255, 255, 255, 0.1)",
+      "count": 2
     },
+    "worstFile": {
+      "path": "packages/hoppscotch-common/src/components/aichat/Message.vue",
+      "issueCount": 11
+    },
+    "componentCount": 407,
+    "tokenCount": 0,
+    "hasUtilityFramework": true,
+    "hasDesignSystemLibrary": false,
+    "notedCount": 1,
     "detectedFrameworkNames": [
       "vue",
       "svelte",
@@ -65,13 +69,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 20 hardcoded values left to tokenize. packages/hoppscotch-common/src/components/aichat/Assistant.vue has the most (2)"
+    "45 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/hoppscotch-common/src/components/aichat/Message.vue (11 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 10,
-      "action": "Replace the hardcoded values in 19 of the 20 findings with tokens or scale steps"
+      "points": 22,
+      "action": "Replace the hardcoded values in 44 of the 45 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -91,6 +95,7 @@
   },
   "driftSummary": {
     "total": 20,
+    "hardcodedValues": 45,
     "critical": 0,
     "warning": 3,
     "info": 17
@@ -274,5 +279,5 @@
       ]
     }
   ],
-  "scanSeconds": 10
+  "scanSeconds": 12
 }
