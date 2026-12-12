@@ -3,12 +3,12 @@
   "owner": "OpenHands",
   "name": "OpenHands",
   "description": "🙌 OpenHands: AI-Driven Development",
-  "stars": 95375,
+  "stars": 95435,
   "homepage": "https://openhands.dev",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "7ff6819a0cb4d110abcb5e49996f298eda09e1c0",
-  "generatedAt": "2026-12-12T00:14:31.003Z",
+  "commit": "720355c9b4bab9f5b9ffad5f133d886819f193c8",
+  "generatedAt": "2026-12-12T23:06:36.341Z",
   "cliVersion": "0.8.27",
   "score": 90,
   "tier": "Great",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 47,
+    "hardcodedValueCount": 45,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 48,
+    "totalDriftCount": 46,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -50,15 +50,15 @@
     "highDensityFileCount": 3,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#FFFFFF",
+      "value": "#F87171",
       "count": 1
     },
     "worstFile": {
       "path": "src/tailwind.css",
       "issueCount": 21
     },
-    "componentCount": 930,
-    "tokenCount": 344,
+    "componentCount": 932,
+    "tokenCount": 345,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
     "notedCount": 0,
@@ -68,13 +68,13 @@
     ]
   },
   "suggestions": [
-    "47 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/tailwind.css (21 issues)"
+    "Nearly there — just 45 hardcoded values left to tokenize. src/tailwind.css has the most (21)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 10,
-      "action": "Replace the hardcoded values in 45 of the 47 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "action": "Replace the hardcoded values in 43 of the 45 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -83,21 +83,17 @@
     "samples": []
   },
   "driftSummary": {
-    "total": 13,
-    "hardcodedValues": 47,
+    "total": 11,
+    "hardcodedValues": 45,
     "critical": 0,
-    "warning": 6,
-    "info": 7
+    "warning": 5,
+    "info": 6
   },
   "driftByType": {
-    "hardcoded-value": 12,
+    "hardcoded-value": 10,
     "repeated-pattern": 1
   },
   "topColors": [
-    {
-      "value": "#FFFFFF",
-      "count": 1
-    },
     {
       "value": "#F87171",
       "count": 1
@@ -124,6 +120,10 @@
     },
     {
       "value": "rgba(208, 217, 250, 0.3)",
+      "count": 1
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.1)",
       "count": 1
     }
   ],
@@ -171,26 +171,19 @@
       "count": 2
     },
     {
-      "file": "src/components/features/mcp-logo-badge.tsx",
-      "count": 1
-    },
-    {
       "file": "src/components/conversation-events/chat/event-message-components/corrective-nudge-message.tsx",
       "count": 1
     },
     {
       "file": "src/components/features/automations/setup/automation-setup-panel.tsx",
       "count": 1
+    },
+    {
+      "file": "src/components/features/conversation-panel/cloud-new-conversation-menu.tsx",
+      "count": 1
     }
   ],
   "samples": [
-    {
-      "component": "McpLogoBadge",
-      "location": "src/components/features/mcp-logo-badge.tsx:42",
-      "entries": [
-        "color: #FFFFFF (line 75)"
-      ]
-    },
     {
       "component": "src/components/conversation-events/chat/event-message-components/corrective-nudge-message.tsx",
       "location": "src/components/conversation-events/chat/event-message-components/corrective-nudge-message.tsx:19",
@@ -212,13 +205,6 @@
         "text-[16px] (line 60)",
         "leading-[0] (line 60)",
         "text-[16px] (line 65)"
-      ]
-    },
-    {
-      "component": "src/components/features/chat/components/chat-input-llm-profile-picker.tsx",
-      "location": "src/components/features/chat/components/chat-input-llm-profile-picker.tsx:275",
-      "entries": [
-        "text-[0.65rem] (line 275)"
       ]
     },
     {
@@ -277,5 +263,5 @@
       ]
     }
   ],
-  "scanSeconds": 20
+  "scanSeconds": 25
 }
