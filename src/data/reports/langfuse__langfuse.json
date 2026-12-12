@@ -3,18 +3,18 @@
   "owner": "langfuse",
   "name": "langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-  "stars": 38475,
+  "stars": 38510,
   "homepage": "https://langfuse.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "7960405b5ccea0da2dd41272f317ee71d3143502",
-  "generatedAt": "2026-12-10T23:38:19.047Z",
+  "commit": "bd5923b37aa0e4a388de52d40d7d341673942650",
+  "generatedAt": "2026-12-12T00:08:53.536Z",
   "cliVersion": "0.8.27",
-  "score": 91,
+  "score": 92,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 51,
+      "score": 52,
       "max": 60
     },
     "tokenHealth": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 134,
+    "hardcodedValueCount": 128,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 134,
+    "totalDriftCount": 128,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,7 +47,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 12,
+    "highDensityFileCount": 11,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#e5e7eb",
@@ -58,7 +58,7 @@
       "issueCount": 7
     },
     "uniqueSpacingValues": 9,
-    "componentCount": 3030,
+    "componentCount": 3054,
     "tokenCount": 374,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -70,13 +70,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 134 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx has the most (7)"
+    "Nearly there — just 128 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx has the most (7)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 9,
-      "action": "Replace the hardcoded values in 127 of the 134 findings with tokens or scale steps"
+      "points": 8,
+      "action": "Replace the hardcoded values in 121 of the 128 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -123,14 +123,14 @@
     ]
   },
   "driftSummary": {
-    "total": 76,
-    "hardcodedValues": 134,
+    "total": 73,
+    "hardcodedValues": 128,
     "critical": 0,
     "warning": 4,
-    "info": 72
+    "info": 69
   },
   "driftByType": {
-    "hardcoded-value": 76
+    "hardcoded-value": 73
   },
   "topColors": [
     {
@@ -190,10 +190,6 @@
       "count": 7
     },
     {
-      "file": "web/src/features/in-app-agent/components/InAppAgentMessage.tsx",
-      "count": 5
-    },
-    {
       "file": "web/src/features/scores-chart-view/components/ScoreOutlierBarStrip/ScoreOutlierBarStrip.tsx",
       "count": 5
     },
@@ -208,14 +204,18 @@
     {
       "file": "web/src/features/events/components/outlier-strip/OutlierBarStrip.tsx",
       "count": 4
+    },
+    {
+      "file": "web/src/features/sessions/components/ConnectedModernSessionBodyTimeline/components/ConnectedSessionConversationTimeline/components/SessionConversationalView/components/SessionConversationSidebar/SessionConversationSidebar.tsx",
+      "count": 4
     }
   ],
   "samples": [
     {
       "component": "Codeblock",
-      "location": "web/src/components/design-system/Codeblock/Codeblock.tsx:123",
+      "location": "web/src/components/design-system/Codeblock/Codeblock.tsx:122",
       "entries": [
-        "fontSize: 0.75rem (line 319)"
+        "fontSize: 0.75rem (line 318)"
       ]
     },
     {
@@ -304,5 +304,5 @@
       ]
     }
   ],
-  "scanSeconds": 91
+  "scanSeconds": 92
 }

@@ -3,12 +3,12 @@
   "owner": "Stirling-Tools",
   "name": "Stirling-PDF",
   "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
-  "stars": 98580,
+  "stars": 98651,
   "homepage": "https://stirling.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "22944fe6a38c9af9f97f838f471b7824e14196b7",
-  "generatedAt": "2026-12-10T23:45:33.379Z",
+  "commit": "f0b9c34dda15ea53b0c5dc80e8e78ec219cf4a80",
+  "generatedAt": "2026-12-12T00:16:21.334Z",
   "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 4724,
+    "hardcodedValueCount": 4522,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 4724,
+    "totalDriftCount": 4522,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,39 +47,39 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 307,
+    "highDensityFileCount": 292,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#fff",
-      "count": 18
+      "count": 16
     },
     "worstFile": {
       "path": "frontend/src/processor/proprietary/components/billing/billing.css",
       "issueCount": 227
     },
     "uniqueSpacingValues": 57,
-    "componentCount": 1902,
-    "tokenCount": 650,
+    "componentCount": 1907,
+    "tokenCount": 647,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "notedCount": 61,
+    "notedCount": 56,
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "4724 hardcoded values across your components — high density. Most common: #fff (18×). You already define 650 tokens: use them where the value matches and add tokens for the rest",
+    "4522 hardcoded values across your components — high density. Most common: #fff (16×). You already define 647 tokens: use them where the value matches and add tokens for the rest",
     "57 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 4720 of the 4724 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 4518 of the 4522 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 61,
+    "count": 56,
     "byKind": {
-      "optical-nudge": 58,
+      "optical-nudge": 53,
       "explained": 2,
       "known-debt": 1
     },
@@ -106,42 +106,42 @@
         "reason": "marginTop: 2px is a 2-3px optical adjustment"
       },
       {
-        "file": "app/core/src/main/resources/static/css/fileSelect.css",
-        "line": 265,
-        "value": "3px",
-        "kind": "optical-nudge",
-        "reason": "padding-right: 3px is a 2-3px optical adjustment"
-      },
-      {
-        "file": "app/core/src/main/resources/static/css/pipeline.css",
-        "line": 2,
-        "value": "2px",
-        "kind": "optical-nudge",
-        "reason": "margin-right: 2px is a 2-3px optical adjustment"
-      },
-      {
-        "file": "app/core/src/main/resources/static/css/redact.css",
-        "line": 44,
+        "file": "frontend/src/editor/cloud/components/onboarding/OnboardingChecklist.module.css",
+        "line": 65,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "padding: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/src/editor/cloud/components/shared/config/configSections/Payg.css",
+        "line": 152,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "margin-top: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/src/editor/cloud/components/shared/config/configSections/Payg.css",
+        "line": 627,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "margin-top: 2px is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 579,
-    "hardcodedValues": 4724,
+    "total": 560,
+    "hardcodedValues": 4522,
     "critical": 0,
-    "warning": 264,
-    "info": 315
+    "warning": 247,
+    "info": 313
   },
   "driftByType": {
-    "hardcoded-value": 579
+    "hardcoded-value": 560
   },
   "topColors": [
     {
       "value": "#fff",
-      "count": 18
+      "count": 16
     },
     {
       "value": "#ffffff",
@@ -149,10 +149,6 @@
     },
     {
       "value": "rgba(255, 255, 255, 0.9)",
-      "count": 6
-    },
-    {
-      "value": "rgba(6, 114, 197, 0.82)",
       "count": 6
     },
     {
@@ -168,42 +164,46 @@
       "count": 3
     },
     {
-      "value": "rgba(0, 0, 0, 0.5)",
+      "value": "#e0e0e0",
+      "count": 3
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.12)",
       "count": 3
     }
   ],
   "topSpacing": [
     {
       "value": "1rem",
-      "count": 342
+      "count": 335
     },
     {
       "value": "0.5rem",
-      "count": 328
+      "count": 326
     },
     {
       "value": "0.75rem",
-      "count": 227
+      "count": 226
     },
     {
       "value": "0.25rem",
       "count": 129
     },
     {
-      "value": "8px",
-      "count": 98
-    },
-    {
       "value": "0.375rem",
       "count": 97
+    },
+    {
+      "value": "8px",
+      "count": 95
     },
     {
       "value": "0.625rem",
       "count": 80
     },
     {
-      "value": "12px",
-      "count": 74
+      "value": "0.875rem",
+      "count": 73
     }
   ],
   "worstFiles": [
