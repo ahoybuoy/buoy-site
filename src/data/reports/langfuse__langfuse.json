@@ -3,14 +3,14 @@
   "owner": "langfuse",
   "name": "langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-  "stars": 38550,
+  "stars": 38611,
   "homepage": "https://langfuse.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "370bd76bf28d92c9b7140832dc3c3f97a812aa39",
-  "generatedAt": "2026-12-13T22:24:42.374Z",
+  "commit": "f880df29212af90f31d3bff5b170de59d3998d04",
+  "generatedAt": "2026-12-15T02:47:19.705Z",
   "cliVersion": "0.8.27",
-  "score": 92,
+  "score": 90,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
@@ -26,7 +26,7 @@
       "max": 10
     },
     "criticalIssues": {
-      "score": 10,
+      "score": 8,
       "max": 10
     }
   },
@@ -37,12 +37,12 @@
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 128,
+    "totalDriftCount": 129,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
     "semanticMismatchCount": 0,
-    "deprecatedPatternCount": 0,
+    "deprecatedPatternCount": 1,
     "orphanedTokenCount": 0,
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
@@ -58,7 +58,7 @@
       "issueCount": 7
     },
     "uniqueSpacingValues": 9,
-    "componentCount": 3054,
+    "componentCount": 3092,
     "tokenCount": 374,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -70,13 +70,19 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 128 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx has the most (7)"
+    "Nearly there — just 128 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx has the most (7)",
+    "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 8,
       "action": "Replace the hardcoded values in 121 of the 128 findings with tokens or scale steps"
+    },
+    {
+      "pillar": "criticalIssues",
+      "points": 2,
+      "action": "Migrate 1 deprecated pattern"
     }
   ],
   "noted": {
@@ -115,7 +121,7 @@
       },
       {
         "file": "web/src/components/table/data-table.tsx",
-        "line": 567,
+        "line": 577,
         "value": "pb-[3px]",
         "kind": "optical-nudge",
         "reason": "pb-[3px] is a 2-3px optical adjustment"
@@ -123,14 +129,15 @@
     ]
   },
   "driftSummary": {
-    "total": 73,
+    "total": 74,
     "hardcodedValues": 128,
     "critical": 0,
-    "warning": 4,
+    "warning": 5,
     "info": 69
   },
   "driftByType": {
-    "hardcoded-value": 73
+    "hardcoded-value": 73,
+    "deprecated-pattern": 1
   },
   "topColors": [
     {
@@ -304,5 +311,5 @@
       ]
     }
   ],
-  "scanSeconds": 94
+  "scanSeconds": 102
 }
