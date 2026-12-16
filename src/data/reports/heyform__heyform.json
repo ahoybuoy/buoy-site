@@ -3,12 +3,12 @@
   "owner": "heyform",
   "name": "heyform",
   "description": "Open-Source Form Builder",
-  "stars": 9113,
+  "stars": 9112,
   "homepage": "https://heyform.net",
   "language": "TypeScript",
   "defaultBranch": "next",
-  "commit": "7208b4ca5f5a043b6d00ad012e2b9d9631a1f009",
-  "generatedAt": "2026-12-15T03:03:45.401Z",
+  "commit": "30a914eeaec921257f45b776b0b71b9ebe502ff1",
+  "generatedAt": "2026-12-16T03:05:42.829Z",
   "cliVersion": "0.8.27",
   "score": null,
   "tier": "N/A",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 88,
+    "hardcodedValueCount": 87,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 88,
+    "totalDriftCount": 87,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -55,13 +55,13 @@
     },
     "worstFile": {
       "path": "packages/form-renderer/src/style.scss",
-      "issueCount": 47
+      "issueCount": 46
     },
     "componentCount": 0,
     "tokenCount": 10,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "notedCount": 2,
+    "notedCount": 3,
     "detectedFrameworkNames": []
   },
   "suggestions": [
@@ -69,11 +69,19 @@
   ],
   "pathTo100": null,
   "noted": {
-    "count": 2,
+    "count": 3,
     "byKind": {
-      "optical-nudge": 2
+      "optical-nudge": 2,
+      "explained": 1
     },
     "samples": [
+      {
+        "file": "packages/webapp/src/styles/globals.scss",
+        "line": 55,
+        "value": "'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Geeza Pro', ui-sans-serif, system-ui, sans-serif",
+        "kind": "explained",
+        "reason": "Arabic text: faces with Arabic letterforms first (Windows, Linux with Noto), then the generic ones. Letter spacing stay…"
+      },
       {
         "file": "packages/embed/src/style.scss",
         "line": 96,
@@ -92,7 +100,7 @@
   },
   "driftSummary": {
     "total": 5,
-    "hardcodedValues": 88,
+    "hardcodedValues": 87,
     "critical": 0,
     "warning": 4,
     "info": 1
@@ -167,7 +175,7 @@
   "worstFiles": [
     {
       "file": "packages/form-renderer/src/style.scss",
-      "count": 47
+      "count": 46
     },
     {
       "file": "packages/embed/src/style.scss",
@@ -202,7 +210,7 @@
       "entries": [
         "radius: 6px (line 11)",
         "colour: rgba(0, 0, 0, 0.2) (line 16)",
-        "spacing: 24px (line 643)"
+        "spacing: 24px (line 644)"
       ]
     },
     {
@@ -216,9 +224,9 @@
     },
     {
       "component": "packages/webapp/src/styles/globals.scss",
-      "location": "packages/webapp/src/styles/globals.scss:64",
+      "location": "packages/webapp/src/styles/globals.scss:74",
       "entries": [
-        "radius: 6px (line 64)"
+        "radius: 6px (line 74)"
       ]
     },
     {

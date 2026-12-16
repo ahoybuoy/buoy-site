@@ -3,12 +3,12 @@
   "owner": "supabase",
   "name": "supabase",
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-  "stars": 115982,
+  "stars": 116015,
   "homepage": "https://supabase.com",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "6bd1f22d719216202b915fc0bda2a5d9d8890de7",
-  "generatedAt": "2026-12-15T02:30:24.367Z",
+  "commit": "ddf0437589aad7fb0813d5627bb38e289eee340c",
+  "generatedAt": "2026-12-16T02:34:13.182Z",
   "cliVersion": "0.8.27",
   "score": 66,
   "tier": "Good",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 814,
+    "hardcodedValueCount": 813,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 822,
+    "totalDriftCount": 821,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 7,
     "orphanedComponentCount": 0,
@@ -58,11 +58,11 @@
       "issueCount": 66
     },
     "uniqueSpacingValues": 6,
-    "componentCount": 5137,
+    "componentCount": 5133,
     "tokenCount": 865,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "notedCount": 23,
+    "notedCount": 24,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -73,7 +73,7 @@
     ]
   },
   "suggestions": [
-    "814 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/config/code-hike.css (66 issues)",
+    "813 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/config/code-hike.css (66 issues)",
     "7 repeated patterns — extract to shared components",
     "1 deprecated pattern — migrate to current API"
   ],
@@ -81,7 +81,7 @@
     {
       "pillar": "valueDiscipline",
       "points": 32,
-      "action": "Replace the hardcoded values in 802 of the 814 findings with tokens or scale steps, and remove or reuse 7 unused components and repeated patterns"
+      "action": "Replace the hardcoded values in 801 of the 813 findings with tokens or scale steps, and remove or reuse 7 unused components and repeated patterns"
     },
     {
       "pillar": "criticalIssues",
@@ -90,12 +90,20 @@
     }
   ],
   "noted": {
-    "count": 23,
+    "count": 24,
     "byKind": {
       "optical-nudge": 17,
+      "explained": 1,
       "vendored": 6
     },
     "samples": [
+      {
+        "file": "apps/www/app/(products)/compute/_components/ComputeVisual.tsx",
+        "line": 189,
+        "value": "text-[11px]",
+        "kind": "explained",
+        "reason": "oxlint-disable-next-line shadcn/no-arbitrary-values -- 11px is a deliberate micro-size for this diagram's dense card he…"
+      },
       {
         "file": "packages/ui/src/components/shadcn/ui/badge.tsx",
         "line": 7,
@@ -130,26 +138,19 @@
         "value": "has-[>button]:ml-[-0.45rem], has-[>kbd]:ml-[-0.35rem], has-[>button]:mr-[-0.4rem], has-[>kbd]:mr-[-0.35rem]",
         "kind": "vendored",
         "reason": "shadcn/ui component (components.json)"
-      },
-      {
-        "file": "apps/ui-library/registry/default/components/ui/chart.tsx",
-        "line": 192,
-        "value": "rounded-[2px], border-[1.5px], rounded-[2px]",
-        "kind": "vendored",
-        "reason": "shadcn/ui component (components.json)"
       }
     ]
   },
   "driftSummary": {
-    "total": 284,
-    "hardcodedValues": 803,
+    "total": 283,
+    "hardcodedValues": 802,
     "critical": 0,
     "warning": 63,
-    "info": 221
+    "info": 220
   },
   "driftByType": {
     "deprecated-pattern": 1,
-    "hardcoded-value": 276,
+    "hardcoded-value": 275,
     "repeated-pattern": 7
   },
   "topColors": [
@@ -359,5 +360,5 @@
       ]
     }
   ],
-  "scanSeconds": 159
+  "scanSeconds": 152
 }

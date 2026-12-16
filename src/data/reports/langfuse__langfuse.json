@@ -3,18 +3,18 @@
   "owner": "langfuse",
   "name": "langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-  "stars": 38611,
+  "stars": 38661,
   "homepage": "https://langfuse.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "f880df29212af90f31d3bff5b170de59d3998d04",
-  "generatedAt": "2026-12-15T02:47:19.705Z",
+  "commit": "b113ad6592ede65ae8b206669edac98e7907db3f",
+  "generatedAt": "2026-12-16T02:50:11.835Z",
   "cliVersion": "0.8.27",
-  "score": 90,
+  "score": 88,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 52,
+      "score": 50,
       "max": 60
     },
     "tokenHealth": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 128,
+    "hardcodedValueCount": 156,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 129,
+    "totalDriftCount": 157,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,18 +47,18 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 11,
+    "highDensityFileCount": 13,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#e5e7eb",
       "count": 2
     },
     "worstFile": {
-      "path": "web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx",
-      "issueCount": 7
+      "path": "web/src/features/dashboard/components/HomeBannerCarouselView.module.css",
+      "issueCount": 16
     },
     "uniqueSpacingValues": 9,
-    "componentCount": 3092,
+    "componentCount": 3149,
     "tokenCount": 374,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -70,14 +70,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 128 hardcoded values left to tokenize. web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx has the most (7)",
+    "Nearly there — just 156 hardcoded values left to tokenize. web/src/features/dashboard/components/HomeBannerCarouselView.module.css has the most (16)",
     "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 8,
-      "action": "Replace the hardcoded values in 121 of the 128 findings with tokens or scale steps"
+      "points": 10,
+      "action": "Replace the hardcoded values in 149 of the 156 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -129,14 +129,14 @@
     ]
   },
   "driftSummary": {
-    "total": 74,
-    "hardcodedValues": 128,
+    "total": 77,
+    "hardcodedValues": 156,
     "critical": 0,
-    "warning": 5,
-    "info": 69
+    "warning": 6,
+    "info": 71
   },
   "driftByType": {
-    "hardcoded-value": 73,
+    "hardcoded-value": 76,
     "deprecated-pattern": 1
   },
   "topColors": [
@@ -145,7 +145,31 @@
       "count": 2
     },
     {
+      "value": "#c9cad6",
+      "count": 2
+    },
+    {
       "value": "#6b7280",
+      "count": 1
+    },
+    {
+      "value": "oklch(0.8 0.13 293 / 0.72)",
+      "count": 1
+    },
+    {
+      "value": "oklch(0.8 0.12 252 / 0.72)",
+      "count": 1
+    },
+    {
+      "value": "oklch(0.82 0.14 70 / 0.72)",
+      "count": 1
+    },
+    {
+      "value": "oklch(0.8 0.13 293 / 0.4)",
+      "count": 1
+    },
+    {
+      "value": "oklch(0.8 0.12 252 / 0.4)",
       "count": 1
     }
   ],
@@ -185,6 +209,14 @@
   ],
   "worstFiles": [
     {
+      "file": "web/src/features/dashboard/components/HomeBannerCarouselView.module.css",
+      "count": 16
+    },
+    {
+      "file": "web/src/features/dashboard/components/HomeBannerCarouselView.tsx",
+      "count": 11
+    },
+    {
       "file": "web/src/features/traces/components/AdvancedJsonViewer/components/MultiSectionJsonViewerHeader.tsx",
       "count": 7
     },
@@ -206,14 +238,6 @@
     },
     {
       "file": "web/src/components/design-system/fields/QueryInput/QueryInput.tsx",
-      "count": 4
-    },
-    {
-      "file": "web/src/features/events/components/outlier-strip/OutlierBarStrip.tsx",
-      "count": 4
-    },
-    {
-      "file": "web/src/features/sessions/components/ConnectedModernSessionBodyTimeline/components/ConnectedSessionConversationTimeline/components/SessionConversationalView/components/SessionConversationSidebar/SessionConversationSidebar.tsx",
       "count": 4
     }
   ],
@@ -311,5 +335,5 @@
       ]
     }
   ],
-  "scanSeconds": 102
+  "scanSeconds": 93
 }

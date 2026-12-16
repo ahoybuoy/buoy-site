@@ -3,12 +3,12 @@
   "owner": "windmill-labs",
   "name": "windmill",
   "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
-  "stars": 19107,
+  "stars": 19120,
   "homepage": "https://windmill.dev",
   "language": "Rust",
   "defaultBranch": "main",
-  "commit": "6886fdc93fd4a947509a44d9cb9df6c79a582be1",
-  "generatedAt": "2026-12-15T03:19:01.112Z",
+  "commit": "b809c0bffb5356d8b3554f96725aa12c6f855c25",
+  "generatedAt": "2026-12-16T03:20:15.020Z",
   "cliVersion": "0.8.27",
   "score": 36,
   "tier": "Bad",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 643,
+    "hardcodedValueCount": 645,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 647,
+    "totalDriftCount": 649,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -58,7 +58,7 @@
       "issueCount": 184
     },
     "uniqueSpacingValues": 4,
-    "componentCount": 2097,
+    "componentCount": 2098,
     "tokenCount": 421,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
@@ -66,14 +66,14 @@
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "643 hardcoded values to extract. Focus on frontend/static/tailwind_full.css (184 issues)",
+    "645 hardcoded values to extract. Focus on frontend/static/tailwind_full.css (184 issues)",
     "4 deprecated patterns — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 638 of the 643 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 640 of the 645 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -132,15 +132,15 @@
     ]
   },
   "driftSummary": {
-    "total": 114,
-    "hardcodedValues": 643,
+    "total": 116,
+    "hardcodedValues": 645,
     "critical": 0,
     "warning": 30,
-    "info": 84
+    "info": 86
   },
   "driftByType": {
     "deprecated-pattern": 4,
-    "hardcoded-value": 110
+    "hardcoded-value": 112
   },
   "topColors": [
     {
@@ -270,6 +270,13 @@
       ]
     },
     {
+      "component": "frontend/src/lib/components/Awareness.svelte",
+      "location": "frontend/src/lib/components/Awareness.svelte:60",
+      "entries": [
+        "text-[9px] (line 60)"
+      ]
+    },
+    {
       "component": "frontend/src/lib/components/DraftBadge.svelte",
       "location": "frontend/src/lib/components/DraftBadge.svelte:295",
       "entries": [
@@ -328,14 +335,7 @@
         "text-[10px] (line 360)",
         "text-[10px] (line 371)"
       ]
-    },
-    {
-      "component": "frontend/src/lib/components/SummaryPathDisplay.svelte",
-      "location": "frontend/src/lib/components/SummaryPathDisplay.svelte:382",
-      "entries": [
-        "text-[10px] (line 382)"
-      ]
     }
   ],
-  "scanSeconds": 57
+  "scanSeconds": 53
 }
