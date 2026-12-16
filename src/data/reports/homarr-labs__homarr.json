@@ -3,12 +3,12 @@
   "owner": "homarr-labs",
   "name": "homarr",
   "description": "A modern and easy to use dashboard. 80+ integrations. 20K+ icons built in. Authentication out of the box. No YAML, drag and drop configuration.",
-  "stars": 5561,
+  "stars": 5564,
   "homepage": "https://homarr.dev",
   "language": "TypeScript",
   "defaultBranch": "dev",
-  "commit": "814d349c0e56f0e6421228663603a9a2e17d4146",
-  "generatedAt": "2026-12-16T03:06:55.359Z",
+  "commit": "0589fc3c2b983717ea3db91e5065db0ca69e8036",
+  "generatedAt": "2026-12-16T18:05:05.634Z",
   "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 976,
+    "hardcodedValueCount": 972,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 976,
+    "totalDriftCount": 972,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,7 +47,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 57,
+    "highDensityFileCount": 56,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#fff",
@@ -58,7 +58,7 @@
       "issueCount": 163
     },
     "uniqueSpacingValues": 17,
-    "componentCount": 1682,
+    "componentCount": 1703,
     "tokenCount": 98,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -71,14 +71,14 @@
     ]
   },
   "suggestions": [
-    "976 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/widgets/src/smart-home/controls/control-center/styles.module.css (163 issues)",
+    "972 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/widgets/src/smart-home/controls/control-center/styles.module.css (163 issues)",
     "17 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 972 of the 976 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 968 of the 972 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -133,14 +133,14 @@
     ]
   },
   "driftSummary": {
-    "total": 128,
-    "hardcodedValues": 976,
+    "total": 125,
+    "hardcodedValues": 972,
     "critical": 0,
     "warning": 17,
-    "info": 111
+    "info": 108
   },
   "driftByType": {
-    "hardcoded-value": 128
+    "hardcoded-value": 125
   },
   "topColors": [
     {
@@ -179,11 +179,11 @@
   "topSpacing": [
     {
       "value": "1rem",
-      "count": 69
+      "count": 66
     },
     {
       "value": "8px",
-      "count": 43
+      "count": 39
     },
     {
       "value": "4px",
@@ -199,7 +199,7 @@
     },
     {
       "value": "10px",
-      "count": 24
+      "count": 23
     },
     {
       "value": "0.75rem",
@@ -311,22 +311,6 @@
       ]
     },
     {
-      "component": "SystemHealthMonitoring",
-      "location": "packages/widgets/src/health-monitoring/system-health.tsx:66",
-      "entries": [
-        "gap: 10px (line 187)",
-        "size: 1rem (line 252)",
-        "size: 1rem (line 265)"
-      ]
-    },
-    {
-      "component": "DiskStatus",
-      "location": "packages/widgets/src/health-monitoring/system-health.tsx:415",
-      "entries": [
-        "size: 1rem (line 439)"
-      ]
-    },
-    {
       "component": "ColorControl",
       "location": "packages/widgets/src/notebook/notebook.tsx:687",
       "entries": [
@@ -334,7 +318,21 @@
         "size: 1rem (line 778)",
         "size: 1rem (line 787)"
       ]
+    },
+    {
+      "component": "EmbedImage",
+      "location": "packages/widgets/src/notebook/notebook.tsx:796",
+      "entries": [
+        "size: 1rem (line 847)"
+      ]
+    },
+    {
+      "component": "TaskListToggle",
+      "location": "packages/widgets/src/notebook/notebook.tsx:869",
+      "entries": [
+        "size: 1rem (line 882)"
+      ]
     }
   ],
-  "scanSeconds": 38
+  "scanSeconds": 40
 }

@@ -3,12 +3,12 @@
   "owner": "novuhq",
   "name": "novu",
   "description": "The open-source communication infrastructure for agents and products",
-  "stars": 40515,
+  "stars": 40520,
   "homepage": "https://go.novu.co/github",
   "language": "TypeScript",
   "defaultBranch": "next",
-  "commit": "a9c5364b9e5bb561e9f9ee9ce1472c4feea97030",
-  "generatedAt": "2026-12-16T02:36:05.629Z",
+  "commit": "dac312bb2ec612f0c77eda08b5acd145183146b8",
+  "generatedAt": "2026-12-16T17:33:36.039Z",
   "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 2550,
+    "hardcodedValueCount": 2654,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 2552,
+    "totalDriftCount": 2656,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 2,
     "orphanedComponentCount": 0,
@@ -47,7 +47,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 235,
+    "highDensityFileCount": 239,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#e1e4ea",
@@ -58,11 +58,11 @@
       "issueCount": 122
     },
     "uniqueSpacingValues": 1,
-    "componentCount": 3543,
+    "componentCount": 3575,
     "tokenCount": 827,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "notedCount": 41,
+    "notedCount": 43,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -72,19 +72,19 @@
     ]
   },
   "suggestions": [
-    "2550 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/novu/src/commands/init/templates/app-react-email/ts/app/page.module.css (122 issues)"
+    "2654 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/novu/src/commands/init/templates/app-react-email/ts/app/page.module.css (122 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 2542 of the 2550 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
+      "action": "Replace the hardcoded values in 2646 of the 2654 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
     }
   ],
   "noted": {
-    "count": 41,
+    "count": 43,
     "byKind": {
-      "optical-nudge": 30,
+      "optical-nudge": 32,
       "vendored": 11
     },
     "samples": [
@@ -133,14 +133,14 @@
     ]
   },
   "driftSummary": {
-    "total": 754,
-    "hardcodedValues": 2550,
+    "total": 766,
+    "hardcodedValues": 2654,
     "critical": 0,
-    "warning": 138,
-    "info": 616
+    "warning": 143,
+    "info": 623
   },
   "driftByType": {
-    "hardcoded-value": 752,
+    "hardcoded-value": 764,
     "repeated-pattern": 2
   },
   "topColors": [
@@ -149,15 +149,15 @@
       "count": 22
     },
     {
-      "value": "#525866",
-      "count": 21
-    },
-    {
-      "value": "#dd2476",
-      "count": 20
-    },
-    {
       "value": "#99a0ae",
+      "count": 22
+    },
+    {
+      "value": "#fafafa",
+      "count": 22
+    },
+    {
+      "value": "#525866",
       "count": 19
     },
     {
@@ -165,15 +165,15 @@
       "count": 18
     },
     {
+      "value": "#f4f4f5",
+      "count": 15
+    },
+    {
       "value": "#0e121b",
       "count": 15
     },
     {
-      "value": "#f4f4f5",
-      "count": 14
-    },
-    {
-      "value": "#fafafa",
+      "value": "#dd2476",
       "count": 14
     }
   ],
@@ -188,7 +188,7 @@
     },
     {
       "value": "18px",
-      "count": 15
+      "count": 17
     },
     {
       "value": "2rem",
@@ -208,7 +208,7 @@
     },
     {
       "value": "12px",
-      "count": 10
+      "count": 9
     }
   ],
   "worstFiles": [
@@ -219,6 +219,10 @@
     {
       "file": "packages/novu/src/commands/connect/templates/web-chat/ts/globals.css",
       "count": 98
+    },
+    {
+      "file": "apps/dashboard/src/components/onboarding/choose-path.tsx",
+      "count": 92
     },
     {
       "file": "apps/human-dashboard/src/styles/home.css",
@@ -239,34 +243,30 @@
     {
       "file": "packages/novu/src/commands/init/templates/app-agent-ai-sdk/ts/app/page.module.css",
       "count": 30
-    },
-    {
-      "file": "packages/novu/src/commands/init/templates/app-agent-langchain/ts/app/page.module.css",
-      "count": 30
     }
   ],
   "samples": [
     {
       "component": "InboxFeatureList",
-      "location": "apps/dashboard/src/pages/usecase-select-page.tsx:126",
+      "location": "apps/dashboard/src/pages/usecase-select-page.tsx:131",
       "entries": [
-        "color: #335cff (line 133)",
-        "color: #47c2ff (line 136)",
-        "color: #7d52f4 (line 139)"
+        "color: #335cff (line 138)",
+        "color: #47c2ff (line 141)",
+        "color: #7d52f4 (line 144)"
       ]
     },
     {
       "component": "AuthSideBanner",
-      "location": "apps/dashboard/src/components/auth/auth-side-banner.tsx:25",
+      "location": "apps/dashboard/src/components/auth/auth-side-banner.tsx:104",
       "entries": [
-        "color: #99a0ad (line 59)"
+        "color: #99a0ad (line 138)"
       ]
     },
     {
       "component": "AgentsSideBanner",
-      "location": "apps/dashboard/src/components/auth/auth-side-banner.tsx:168",
+      "location": "apps/dashboard/src/components/auth/auth-side-banner.tsx:191",
       "entries": [
-        "color: #99a0ad (line 182)"
+        "color: #99a0ad (line 205)"
       ]
     },
     {
@@ -278,9 +278,9 @@
     },
     {
       "component": "StepButton",
-      "location": "apps/dashboard/src/components/welcome/framework-guides.tsx:195",
+      "location": "apps/dashboard/src/components/welcome/framework-guides.tsx:120",
       "entries": [
-        "fontSize: 12px (line 252)"
+        "fontSize: 12px (line 177)"
       ]
     },
     {
@@ -313,11 +313,11 @@
     },
     {
       "component": "UsecaseTag",
-      "location": "apps/dashboard/src/pages/usecase-select-page.tsx:197",
+      "location": "apps/dashboard/src/pages/usecase-select-page.tsx:202",
       "entries": [
-        "backgroundColor: rgba(125,82,244,0.1) (line 202)",
-        "borderColor: rgba(125,82,244,0.05) (line 202)",
-        "backgroundColor: rgba(251,55,72,0.1) (line 213)"
+        "backgroundColor: rgba(125,82,244,0.1) (line 207)",
+        "borderColor: rgba(125,82,244,0.05) (line 207)",
+        "backgroundColor: rgba(251,55,72,0.1) (line 218)"
       ]
     },
     {
@@ -335,5 +335,5 @@
       ]
     }
   ],
-  "scanSeconds": 82
+  "scanSeconds": 86
 }

@@ -3,18 +3,18 @@
   "owner": "langfuse",
   "name": "langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-  "stars": 38661,
+  "stars": 38707,
   "homepage": "https://langfuse.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "b113ad6592ede65ae8b206669edac98e7907db3f",
-  "generatedAt": "2026-12-16T02:50:11.835Z",
+  "commit": "68fc78297ad8c31037f67ac5dc43649c36c85989",
+  "generatedAt": "2026-12-16T17:47:52.517Z",
   "cliVersion": "0.8.27",
-  "score": 88,
+  "score": 87,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 50,
+      "score": 49,
       "max": 60
     },
     "tokenHealth": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 156,
+    "hardcodedValueCount": 181,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 157,
+    "totalDriftCount": 182,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,18 +47,18 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 13,
+    "highDensityFileCount": 14,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#e5e7eb",
       "count": 2
     },
     "worstFile": {
-      "path": "web/src/features/dashboard/components/HomeBannerCarouselView.module.css",
-      "issueCount": 16
+      "path": "web/src/features/ai-gateway/components/GatewayMcpServerDialogController/components/GatewayMcpServerTemplateGallery/GatewayMcpServerTemplateGallery.module.css",
+      "issueCount": 25
     },
     "uniqueSpacingValues": 9,
-    "componentCount": 3149,
+    "componentCount": 3184,
     "tokenCount": 374,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -70,14 +70,14 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 156 hardcoded values left to tokenize. web/src/features/dashboard/components/HomeBannerCarouselView.module.css has the most (16)",
+    "181 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on web/src/features/ai-gateway/components/GatewayMcpServerDialogController/components/GatewayMcpServerTemplateGallery/GatewayMcpServerTemplateGallery.module.css (25 issues)",
     "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 10,
-      "action": "Replace the hardcoded values in 149 of the 156 findings with tokens or scale steps"
+      "points": 11,
+      "action": "Replace the hardcoded values in 174 of the 181 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -121,7 +121,7 @@
       },
       {
         "file": "web/src/components/table/data-table.tsx",
-        "line": 577,
+        "line": 585,
         "value": "pb-[3px]",
         "kind": "optical-nudge",
         "reason": "pb-[3px] is a 2-3px optical adjustment"
@@ -129,14 +129,14 @@
     ]
   },
   "driftSummary": {
-    "total": 77,
-    "hardcodedValues": 156,
+    "total": 78,
+    "hardcodedValues": 181,
     "critical": 0,
-    "warning": 6,
+    "warning": 7,
     "info": 71
   },
   "driftByType": {
-    "hardcoded-value": 76,
+    "hardcoded-value": 77,
     "deprecated-pattern": 1
   },
   "topColors": [
@@ -153,23 +153,23 @@
       "count": 1
     },
     {
-      "value": "oklch(0.8 0.13 293 / 0.72)",
+      "value": "#5e6ad2",
       "count": 1
     },
     {
-      "value": "oklch(0.8 0.12 252 / 0.72)",
+      "value": "#7a86f5",
       "count": 1
     },
     {
-      "value": "oklch(0.82 0.14 70 / 0.72)",
+      "value": "#4a154b",
       "count": 1
     },
     {
-      "value": "oklch(0.8 0.13 293 / 0.4)",
+      "value": "#e01e5a",
       "count": 1
     },
     {
-      "value": "oklch(0.8 0.12 252 / 0.4)",
+      "value": "#6c5fc7",
       "count": 1
     }
   ],
@@ -209,6 +209,10 @@
   ],
   "worstFiles": [
     {
+      "file": "web/src/features/ai-gateway/components/GatewayMcpServerDialogController/components/GatewayMcpServerTemplateGallery/GatewayMcpServerTemplateGallery.module.css",
+      "count": 25
+    },
+    {
       "file": "web/src/features/dashboard/components/HomeBannerCarouselView.module.css",
       "count": 16
     },
@@ -234,10 +238,6 @@
     },
     {
       "file": "web/src/components/ChatMessages/ChatMessageComponent.tsx",
-      "count": 4
-    },
-    {
-      "file": "web/src/components/design-system/fields/QueryInput/QueryInput.tsx",
       "count": 4
     }
   ],
@@ -335,5 +335,5 @@
       ]
     }
   ],
-  "scanSeconds": 93
+  "scanSeconds": 96
 }
