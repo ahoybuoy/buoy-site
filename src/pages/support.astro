@@ -82,6 +82,7 @@ const supportOptions = [
             <select id="subject" name="subject" required>
               <option value="">Select a topic</option>
               <option value="general">General Question</option>
+              <option value="setup">Free hands-on setup</option>
               <option value="bug">Bug Report</option>
               <option value="feature">Feature Request</option>
               <option value="enterprise">Enterprise Inquiry</option>
@@ -152,6 +153,15 @@ const supportOptions = [
   const form = document.getElementById('support-form') as HTMLFormElement;
   const statusDiv = document.getElementById('form-status') as HTMLDivElement;
   const statusContent = statusDiv?.querySelector('div');
+  const subjectEl = document.getElementById('subject') as HTMLSelectElement | null;
+  const messageEl = document.getElementById('message') as HTMLTextAreaElement | null;
+  const requestedSubject = new URLSearchParams(window.location.search).get('subject');
+  if (requestedSubject && subjectEl?.querySelector(`option[value="${CSS.escape(requestedSubject)}"]`)) {
+    subjectEl.value = requestedSubject;
+    if (requestedSubject === 'setup' && messageEl && !messageEl.value) {
+      messageEl.placeholder = 'Which repo should I install it on?';
+    }
+  }
 
   function showStatus(type: 'success' | 'error', message: string) {
     if (!statusDiv || !statusContent) return;

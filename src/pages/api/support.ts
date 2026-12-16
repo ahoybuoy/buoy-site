@@ -49,6 +49,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
     // Subject line mapping
     const subjectLabels: Record<string, string> = {
       general: 'General Question',
+      setup: 'Free hands-on setup',
       bug: 'Bug Report',
       feature: 'Feature Request',
       enterprise: 'Enterprise Inquiry',
