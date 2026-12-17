@@ -3,18 +3,18 @@
   "owner": "usememos",
   "name": "memos",
   "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-  "stars": 65131,
+  "stars": 65151,
   "homepage": "https://usememos.com",
   "language": "Go",
   "defaultBranch": "main",
-  "commit": "7bf733d6c22ea567ab28b5c3223888a45e196b72",
-  "generatedAt": "2026-12-16T18:17:48.146Z",
+  "commit": "989f9ebce2717aaf2a5ccd447c7ad03ec0030bbf",
+  "generatedAt": "2026-12-17T14:32:15.799Z",
   "cliVersion": "0.8.27",
-  "score": 73,
+  "score": 74,
   "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 33,
+      "score": 34,
       "max": 60
     },
     "tokenHealth": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 50,
+    "hardcodedValueCount": 49,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 50,
+    "totalDriftCount": 49,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,13 +47,13 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 8,
+    "highDensityFileCount": 7,
     "vendoredDriftCount": 0,
     "worstFile": {
       "path": "web/src/components/MapView/MapCanvas.tsx",
       "issueCount": 5
     },
-    "componentCount": 372,
+    "componentCount": 378,
     "tokenCount": 3,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
@@ -63,13 +63,13 @@
     ]
   },
   "suggestions": [
-    "50 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on web/src/components/MapView/MapCanvas.tsx (5 issues)"
+    "49 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on web/src/components/MapView/MapCanvas.tsx (5 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 27,
-      "action": "Replace the hardcoded values in all 50 findings with tokens or scale steps"
+      "points": 26,
+      "action": "Replace the hardcoded values in all 49 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -117,7 +117,7 @@
   },
   "driftSummary": {
     "total": 29,
-    "hardcodedValues": 50,
+    "hardcodedValues": 49,
     "critical": 0,
     "warning": 1,
     "info": 28
@@ -187,10 +187,6 @@
       "count": 4
     },
     {
-      "file": "web/src/components/AttachmentLibrary/AttachmentFileRows.tsx",
-      "count": 3
-    },
-    {
       "file": "web/src/components/CalendarView/CalendarGrid.tsx",
       "count": 3
     },
@@ -205,16 +201,19 @@
     {
       "file": "web/src/components/AboutLandscape.css",
       "count": 3
+    },
+    {
+      "file": "web/src/components/AttachmentLibrary/AttachmentFileRows.tsx",
+      "count": 2
     }
   ],
   "samples": [
     {
       "component": "web/src/components/AttachmentLibrary/AttachmentFileRows.tsx",
-      "location": "web/src/components/AttachmentLibrary/AttachmentFileRows.tsx:54",
+      "location": "web/src/components/AttachmentLibrary/AttachmentFileRows.tsx:67",
       "entries": [
-        "rounded-[18px] (line 54)",
-        "rounded-[18px] (line 82)",
-        "rounded-[18px] (line 109)"
+        "rounded-[18px] (line 67)",
+        "rounded-[18px] (line 110)"
       ]
     },
     {
@@ -233,16 +232,16 @@
     },
     {
       "component": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx",
-      "location": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx:24",
+      "location": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx:33",
       "entries": [
-        "rounded-[20px] (line 24)"
+        "rounded-[20px] (line 33)"
       ]
     },
     {
       "component": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx",
-      "location": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx:95",
+      "location": "web/src/components/AttachmentLibrary/AttachmentMediaGrid.tsx:112",
       "entries": [
-        "tracking-[0.24em] (line 95)"
+        "tracking-[0.24em] (line 112)"
       ]
     },
     {
@@ -304,5 +303,5 @@
       ]
     }
   ],
-  "scanSeconds": 9
+  "scanSeconds": 11
 }

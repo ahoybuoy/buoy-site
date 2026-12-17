@@ -7,14 +7,14 @@
   "homepage": "https://element.io",
   "language": "TypeScript",
   "defaultBranch": "develop",
-  "commit": "aec4ccb4750b69839225171eef62485e5fe3466a",
-  "generatedAt": "2026-12-16T17:58:58.346Z",
+  "commit": "0309adfd908baec9ea3ab8c52463b9af7c438840",
+  "generatedAt": "2026-12-17T14:11:52.604Z",
   "cliVersion": "0.8.27",
-  "score": 41,
+  "score": 42,
   "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 1,
+      "score": 2,
       "max": 60
     },
     "tokenHealth": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 230,
+    "hardcodedValueCount": 231,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 230,
+    "totalDriftCount": 231,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -57,8 +57,8 @@
       "path": "packages/shared-components/src/room/timeline/event-tile/EventTileView/EventTileView.module.css",
       "issueCount": 20
     },
-    "uniqueSpacingValues": 15,
-    "componentCount": 784,
+    "uniqueSpacingValues": 16,
+    "componentCount": 790,
     "tokenCount": 0,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -70,13 +70,14 @@
     ]
   },
   "suggestions": [
-    "230 hardcoded values to extract. Focus on packages/shared-components/src/room/timeline/event-tile/EventTileView/EventTileView.module.css (20 issues)"
+    "231 hardcoded values to extract. Focus on packages/shared-components/src/room/timeline/event-tile/EventTileView/EventTileView.module.css (20 issues)",
+    "16 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 59,
-      "action": "Replace the hardcoded values in 229 of the 230 findings with tokens or scale steps"
+      "points": 58,
+      "action": "Replace the hardcoded values in 230 of the 231 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -131,14 +132,14 @@
     ]
   },
   "driftSummary": {
-    "total": 109,
-    "hardcodedValues": 230,
+    "total": 110,
+    "hardcodedValues": 231,
     "critical": 0,
     "warning": 7,
-    "info": 102
+    "info": 103
   },
   "driftByType": {
-    "hardcoded-value": 109
+    "hardcoded-value": 110
   },
   "topColors": [
     {
@@ -295,6 +296,13 @@
       ]
     },
     {
+      "component": "IntegrationManagerInviteView",
+      "location": "packages/shared-components/src/integrations/IntegrationManagerInviteView/IntegrationManagerInviteView.tsx:64",
+      "entries": [
+        "size: 44px (line 88)"
+      ]
+    },
+    {
       "component": "RoomListHeaderView",
       "location": "packages/shared-components/src/room-list/RoomListHeaderView/RoomListHeaderView.tsx:154",
       "entries": [
@@ -325,14 +333,7 @@
         "size: 32px (line 51)",
         "size: 32px (line 71)"
       ]
-    },
-    {
-      "component": "BeaconListItem",
-      "location": "apps/web/src/components/views/beacon/BeaconListItem.tsx:27",
-      "entries": [
-        "size: 32px (line 48)"
-      ]
     }
   ],
-  "scanSeconds": 19
+  "scanSeconds": 21
 }

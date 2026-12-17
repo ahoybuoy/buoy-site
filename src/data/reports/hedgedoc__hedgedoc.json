@@ -3,12 +3,12 @@
   "owner": "hedgedoc",
   "name": "hedgedoc",
   "description": "HedgeDoc - Ideas grow better together",
-  "stars": 7626,
+  "stars": 7628,
   "homepage": "https://hedgedoc.org",
   "language": "TypeScript",
   "defaultBranch": "develop",
-  "commit": "389206fce19abb92c8a2490e0ae95c66f1ea0903",
-  "generatedAt": "2026-12-16T18:03:37.728Z",
+  "commit": "8b560a863f1dc808a9cebe457a2dfd7c2678abc6",
+  "generatedAt": "2026-12-17T14:16:51.232Z",
   "cliVersion": "0.8.27",
   "score": 61,
   "tier": "Good",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 222,
+    "hardcodedValueCount": 224,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 222,
+    "totalDriftCount": 224,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -57,7 +57,8 @@
       "path": "frontend/global-styles/github-markdown.scss",
       "issueCount": 135
     },
-    "componentCount": 2310,
+    "uniqueSpacingValues": 1,
+    "componentCount": 2308,
     "tokenCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
@@ -65,14 +66,14 @@
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "222 hardcoded values to extract. Focus on frontend/global-styles/github-markdown.scss (135 issues)",
+    "224 hardcoded values to extract. Focus on frontend/global-styles/github-markdown.scss (135 issues)",
     "No design token system detected — add CSS custom properties or a utility framework like Tailwind"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 19,
-      "action": "Replace the hardcoded values in 217 of the 222 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 219 of the 224 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -132,14 +133,14 @@
     ]
   },
   "driftSummary": {
-    "total": 38,
-    "hardcodedValues": 222,
+    "total": 40,
+    "hardcodedValues": 224,
     "critical": 0,
-    "warning": 16,
-    "info": 22
+    "warning": 17,
+    "info": 23
   },
   "driftByType": {
-    "hardcoded-value": 38
+    "hardcoded-value": 40
   },
   "topColors": [
     {
@@ -193,16 +194,16 @@
       "count": 7
     },
     {
+      "value": "24px",
+      "count": 4
+    },
+    {
       "value": "4px",
       "count": 4
     },
     {
       "value": "0.5rem",
       "count": 4
-    },
-    {
-      "value": "24px",
-      "count": 3
     },
     {
       "value": "2em",
@@ -246,9 +247,16 @@
   "samples": [
     {
       "component": "RootLayout",
-      "location": "frontend/src/app/(editor)/layout.tsx:30",
+      "location": "frontend/src/app/(editor)/layout.tsx:32",
       "entries": [
-        "color: #b51f08 (line 38)"
+        "color: #b51f08 (line 40)"
+      ]
+    },
+    {
+      "component": "AliasesListEntry",
+      "location": "frontend/src/components/editor-page/sidebar/specific-sidebar-entries/aliases-sidebar-entry/alias-menu/aliases-list-entry.tsx:33",
+      "entries": [
+        "size: 24px (line 60)"
       ]
     },
     {
@@ -335,14 +343,7 @@
         "colour: #5a0f04 (line 8)",
         "spacing: 8px (line 19)"
       ]
-    },
-    {
-      "component": "frontend/src/components/common/custom-branding/branding.module.scss",
-      "location": "frontend/src/components/common/custom-branding/branding.module.scss:16",
-      "entries": [
-        "font size: 18px (line 16)"
-      ]
     }
   ],
-  "scanSeconds": 19
+  "scanSeconds": 21
 }
