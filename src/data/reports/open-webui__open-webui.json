@@ -3,12 +3,12 @@
   "owner": "open-webui",
   "name": "open-webui",
   "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-  "stars": 161335,
+  "stars": 161422,
   "homepage": "https://openwebui.com",
   "language": "Svelte",
   "defaultBranch": "main",
-  "commit": "1a60bc562b5f002cefe136332f30d54bfefac7c5",
-  "generatedAt": "2026-12-17T14:26:15.017Z",
+  "commit": "e18db2e4badac10eb50c219483694b6cccf1faea",
+  "generatedAt": "2026-12-18T14:06:29.459Z",
   "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 1733,
+    "hardcodedValueCount": 1741,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 1733,
+    "totalDriftCount": 1741,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,7 +47,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 170,
+    "highDensityFileCount": 171,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#7a7a7a",
@@ -58,7 +58,7 @@
       "issueCount": 70
     },
     "uniqueSpacingValues": 1,
-    "componentCount": 891,
+    "componentCount": 893,
     "tokenCount": 84,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
@@ -69,13 +69,13 @@
     ]
   },
   "suggestions": [
-    "1733 hardcoded values across your components — high density. Most common: #7a7a7a (12×). Add values to your Tailwind theme config instead of using arbitrary values"
+    "1741 hardcoded values across your components — high density. Most common: #7a7a7a (12×). Add values to your Tailwind theme config instead of using arbitrary values"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 1731 of the 1733 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 1739 of the 1741 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -86,35 +86,35 @@
     "samples": [
       {
         "file": "src/lib/components/chat/Tabs/Browser.svelte",
-        "line": 226,
+        "line": 138,
         "value": "py-[3px]",
         "kind": "optical-nudge",
         "reason": "py-[3px] is a 2-3px optical adjustment"
       },
       {
         "file": "src/lib/components/layout/Sidebar/ChannelItem.svelte",
-        "line": 84,
+        "line": 87,
         "value": "py-[0.1875rem]",
         "kind": "optical-nudge",
         "reason": "py-[0.1875rem] is a 2-3px optical adjustment"
       },
       {
         "file": "src/app.css",
-        "line": 874,
+        "line": 880,
         "value": "0.125rem",
         "kind": "optical-nudge",
         "reason": "margin-block: 0.125rem is a 2-3px optical adjustment"
       },
       {
         "file": "src/app.css",
-        "line": 977,
+        "line": 983,
         "value": "0.125rem",
         "kind": "optical-nudge",
         "reason": "padding-left: 0.125rem is a 2-3px optical adjustment"
       },
       {
         "file": "src/app.css",
-        "line": 978,
+        "line": 984,
         "value": "0.125rem",
         "kind": "optical-nudge",
         "reason": "padding-right: 0.125rem is a 2-3px optical adjustment"
@@ -122,14 +122,14 @@
     ]
   },
   "driftSummary": {
-    "total": 414,
-    "hardcodedValues": 1733,
+    "total": 416,
+    "hardcodedValues": 1741,
     "critical": 0,
     "warning": 27,
-    "info": 387
+    "info": 389
   },
   "driftByType": {
-    "hardcoded-value": 414
+    "hardcoded-value": 416
   },
   "topColors": [
     {
@@ -172,7 +172,7 @@
     },
     {
       "value": "0.3125rem",
-      "count": 15
+      "count": 18
     },
     {
       "value": "0.0625rem",
@@ -206,7 +206,7 @@
     },
     {
       "file": "src/app.css",
-      "count": 54
+      "count": 56
     },
     {
       "file": "src/lib/components/chat/Settings/UsageExportCard.svelte",
@@ -221,12 +221,12 @@
       "count": 38
     },
     {
-      "file": "src/lib/components/chat/MessageInput/CallOverlay/BridgeCallOverlay.svelte",
-      "count": 28
+      "file": "src/lib/components/chat/Tabs/GitBar.svelte",
+      "count": 29
     },
     {
-      "file": "src/lib/components/chat/Tabs/GitBar.svelte",
-      "count": 27
+      "file": "src/lib/components/chat/MessageInput/CallOverlay/BridgeCallOverlay.svelte",
+      "count": 28
     },
     {
       "file": "src/lib/components/chat/MessageInput/Commands/SlashCommands.svelte",
@@ -243,9 +243,9 @@
     },
     {
       "component": "src/lib/components/AddConnectionModal.svelte",
-      "location": "src/lib/components/AddConnectionModal.svelte:533",
+      "location": "src/lib/components/AddConnectionModal.svelte:534",
       "entries": [
-        "text-[0.6875rem] (line 533)"
+        "text-[0.6875rem] (line 534)"
       ]
     },
     {
@@ -253,40 +253,40 @@
       "location": "src/lib/components/AddMachineModal.svelte:709",
       "entries": [
         "text-[0.6875rem] (line 709)",
-        "text-[0.6875rem] (line 764)"
+        "text-[0.6875rem] (line 767)"
       ]
     },
     {
       "component": "src/lib/components/AddRuntimeModal.svelte",
-      "location": "src/lib/components/AddRuntimeModal.svelte:350",
+      "location": "src/lib/components/AddRuntimeModal.svelte:351",
       "entries": [
-        "text-[0.6875rem] (line 350)",
-        "text-[0.625rem] (line 396)"
+        "text-[0.6875rem] (line 351)",
+        "text-[0.625rem] (line 397)"
       ]
     },
     {
       "component": "src/lib/components/AutomationModal.svelte",
-      "location": "src/lib/components/AutomationModal.svelte:289",
+      "location": "src/lib/components/AutomationModal.svelte:290",
       "entries": [
-        "text-[0.6875rem] (line 289)",
-        "text-[0.6875rem] (line 327)",
-        "text-[0.6875rem] (line 369)"
+        "text-[0.6875rem] (line 290)",
+        "text-[0.6875rem] (line 328)",
+        "text-[0.6875rem] (line 372)"
       ]
     },
     {
       "component": "src/lib/components/ChangelogModal.svelte",
-      "location": "src/lib/components/ChangelogModal.svelte:155",
+      "location": "src/lib/components/ChangelogModal.svelte:156",
       "entries": [
-        "mt-[0.6em] (line 155)"
+        "mt-[0.6em] (line 156)"
       ]
     },
     {
       "component": "src/lib/components/ChangelogModal.svelte",
-      "location": "src/lib/components/ChangelogModal.svelte:129",
+      "location": "src/lib/components/ChangelogModal.svelte:130",
       "entries": [
-        "text-[0.6875rem] (line 129)",
-        "text-[0.6875rem] (line 137)",
-        "text-[0.8125rem] (line 151)"
+        "text-[0.6875rem] (line 130)",
+        "text-[0.6875rem] (line 138)",
+        "text-[0.8125rem] (line 152)"
       ]
     },
     {
@@ -300,18 +300,18 @@
     },
     {
       "component": "src/lib/components/RuntimeModelsModal.svelte",
-      "location": "src/lib/components/RuntimeModelsModal.svelte:292",
+      "location": "src/lib/components/RuntimeModelsModal.svelte:293",
       "entries": [
-        "text-[0.6875rem] (line 292)",
-        "text-[0.6875rem] (line 336)",
-        "text-[0.5625rem] (line 367)"
+        "text-[0.6875rem] (line 293)",
+        "text-[0.6875rem] (line 337)",
+        "text-[0.5625rem] (line 368)"
       ]
     },
     {
       "component": "src/lib/components/UserProfileModal.svelte",
-      "location": "src/lib/components/UserProfileModal.svelte:185",
+      "location": "src/lib/components/UserProfileModal.svelte:186",
       "entries": [
-        "text-[0.8125rem] (line 185)"
+        "text-[0.8125rem] (line 186)"
       ]
     },
     {
@@ -325,13 +325,13 @@
     },
     {
       "component": "src/lib/components/admin/Analytics/Dashboard.svelte",
-      "location": "src/lib/components/admin/Analytics/Dashboard.svelte:565",
+      "location": "src/lib/components/admin/Analytics/Dashboard.svelte:566",
       "entries": [
-        "text-[0.6875rem] (line 565)",
-        "text-[0.6875rem] (line 800)",
-        "text-[0.6875rem] (line 967)"
+        "text-[0.6875rem] (line 566)",
+        "text-[0.6875rem] (line 801)",
+        "text-[0.6875rem] (line 968)"
       ]
     }
   ],
-  "scanSeconds": 27
+  "scanSeconds": 32
 }

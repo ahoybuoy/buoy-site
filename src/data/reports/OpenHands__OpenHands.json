@@ -3,18 +3,18 @@
   "owner": "OpenHands",
   "name": "OpenHands",
   "description": "🙌 OpenHands: AI-Driven Development",
-  "stars": 95759,
+  "stars": 95824,
   "homepage": "https://openhands.dev",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "7c5e2277eb1801e8f9e7d1228beb0f627d385a5f",
-  "generatedAt": "2026-12-17T14:05:30.583Z",
+  "commit": "00a0d4d23e8f54304c4bf30459642a67d42373e1",
+  "generatedAt": "2026-12-18T13:43:43.879Z",
   "cliVersion": "0.8.27",
-  "score": 90,
+  "score": 92,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 50,
+      "score": 52,
       "max": 60
     },
     "tokenHealth": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 45,
+    "hardcodedValueCount": 37,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 47,
+    "totalDriftCount": 39,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 2,
     "orphanedComponentCount": 0,
@@ -47,7 +47,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 3,
+    "highDensityFileCount": 2,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#F87171",
@@ -58,7 +58,7 @@
       "issueCount": 21
     },
     "componentCount": 956,
-    "tokenCount": 360,
+    "tokenCount": 368,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
     "notedCount": 0,
@@ -68,13 +68,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 45 hardcoded values left to tokenize. src/tailwind.css has the most (21)"
+    "Nearly there — just 37 hardcoded values left to tokenize. src/tailwind.css has the most (21)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 10,
-      "action": "Replace the hardcoded values in 43 of the 45 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
+      "points": 8,
+      "action": "Replace the hardcoded values in 35 of the 37 findings with tokens or scale steps, and remove or reuse 2 unused components and repeated patterns"
     }
   ],
   "noted": {
@@ -83,31 +83,19 @@
     "samples": []
   },
   "driftSummary": {
-    "total": 12,
-    "hardcodedValues": 45,
+    "total": 7,
+    "hardcodedValues": 37,
     "critical": 0,
-    "warning": 5,
-    "info": 7
+    "warning": 3,
+    "info": 4
   },
   "driftByType": {
-    "hardcoded-value": 10,
+    "hardcoded-value": 5,
     "repeated-pattern": 2
   },
   "topColors": [
     {
       "value": "#F87171",
-      "count": 1
-    },
-    {
-      "value": "#C63143",
-      "count": 1
-    },
-    {
-      "value": "#FF0006",
-      "count": 1
-    },
-    {
-      "value": "#4A0709",
       "count": 1
     },
     {
@@ -125,16 +113,16 @@
     {
       "value": "rgba(255, 255, 255, 0.1)",
       "count": 1
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.2)",
+      "count": 1
     }
   ],
   "topSpacing": [
     {
       "value": "8px",
       "count": 2
-    },
-    {
-      "value": "5px",
-      "count": 1
     },
     {
       "value": "16px",
@@ -159,20 +147,8 @@
       "count": 12
     },
     {
-      "file": "src/components/features/chat/components/chat-input-field.tsx",
-      "count": 3
-    },
-    {
-      "file": "src/components/shared/risk-alert.tsx",
-      "count": 2
-    },
-    {
       "file": "src/index.css",
       "count": 2
-    },
-    {
-      "file": "src/components/conversation-events/chat/event-message-components/corrective-nudge-message.tsx",
-      "count": 1
     },
     {
       "file": "src/components/features/automations/setup/setup-field.tsx",
@@ -185,13 +161,6 @@
   ],
   "samples": [
     {
-      "component": "src/components/conversation-events/chat/event-message-components/corrective-nudge-message.tsx",
-      "location": "src/components/conversation-events/chat/event-message-components/corrective-nudge-message.tsx:19",
-      "entries": [
-        "mt-[5px] (line 19)"
-      ]
-    },
-    {
       "component": "src/components/features/automations/setup/setup-field.tsx",
       "location": "src/components/features/automations/setup/setup-field.tsx:6",
       "entries": [
@@ -199,41 +168,10 @@
       ]
     },
     {
-      "component": "src/components/features/chat/components/chat-input-field.tsx",
-      "location": "src/components/features/chat/components/chat-input-field.tsx:60",
-      "entries": [
-        "text-[16px] (line 60)",
-        "leading-[0] (line 60)",
-        "text-[16px] (line 65)"
-      ]
-    },
-    {
       "component": "src/components/features/conversation-panel/cloud-new-conversation-menu.tsx",
       "location": "src/components/features/conversation-panel/cloud-new-conversation-menu.tsx:368",
       "entries": [
         "dark:text-[#F87171] (line 368)"
-      ]
-    },
-    {
-      "component": "src/components/features/conversation-panel/exit-conversation-modal.tsx",
-      "location": "src/components/features/conversation-panel/exit-conversation-modal.tsx:34",
-      "entries": [
-        "bg-[#C63143] (line 34)"
-      ]
-    },
-    {
-      "component": "src/components/features/onboarding/steps/say-hello-step.tsx",
-      "location": "src/components/features/onboarding/steps/say-hello-step.tsx:116",
-      "entries": [
-        "text-[16px] (line 116)"
-      ]
-    },
-    {
-      "component": "src/components/shared/risk-alert.tsx",
-      "location": "src/components/shared/risk-alert.tsx:24",
-      "entries": [
-        "dark:border-[#FF0006] (line 24)",
-        "dark:bg-[#4A0709] (line 24)"
       ]
     },
     {
@@ -255,13 +193,13 @@
     },
     {
       "component": "src/tailwind.css",
-      "location": "src/tailwind.css:506",
+      "location": "src/tailwind.css:518",
       "entries": [
-        "radius: 3px (line 506)",
-        "radius: 3px (line 544)",
-        "spacing: 0.5rem (line 568)"
+        "radius: 3px (line 518)",
+        "radius: 3px (line 556)",
+        "spacing: 0.5rem (line 580)"
       ]
     }
   ],
-  "scanSeconds": 23
+  "scanSeconds": 26
 }

@@ -3,12 +3,12 @@
   "owner": "n8n-io",
   "name": "n8n",
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-  "stars": 214430,
+  "stars": 214551,
   "homepage": "https://n8n.io",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "55b9c29f8487ed2c3d616b533ee87d25cc0b1db2",
-  "generatedAt": "2026-12-17T13:52:12.662Z",
+  "commit": "f491ce51594645c37e4430c59e7f6c184fbb41a2",
+  "generatedAt": "2026-12-18T13:28:15.605Z",
   "cliVersion": "0.8.27",
   "score": 38,
   "tier": "Bad",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 803,
+    "hardcodedValueCount": 804,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 809,
+    "totalDriftCount": 810,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 4,
@@ -58,7 +58,7 @@
       "issueCount": 64
     },
     "uniqueSpacingValues": 2,
-    "componentCount": 1578,
+    "componentCount": 1589,
     "tokenCount": 672,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": true,
@@ -72,14 +72,14 @@
     ]
   },
   "suggestions": [
-    "803 hardcoded values to extract. Focus on packages/@n8n/backend-docs-site/src/styles/custom.css (64 issues)",
+    "804 hardcoded values to extract. Focus on packages/@n8n/backend-docs-site/src/styles/custom.css (64 issues)",
     "2 deprecated patterns — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 800 of the 803 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
+      "action": "Replace the hardcoded values in 801 of the 804 findings with tokens or scale steps, and remove or reuse 4 unused components and repeated patterns"
     },
     {
       "pillar": "criticalIssues",
@@ -110,7 +110,7 @@
       },
       {
         "file": "packages/frontend/editor-ui/src/features/workflows/canvas/components/elements/selection/CanvasSelectionToolbar.vue",
-        "line": 182,
+        "line": 185,
         "value": "var.$index-popper",
         "kind": "explained",
         "reason": "Matches the design-system $index-popper tier (var.scss) — sits above vue-flow's elevated selected nodes so the per-node…"
@@ -139,15 +139,15 @@
     ]
   },
   "driftSummary": {
-    "total": 232,
-    "hardcodedValues": 803,
+    "total": 233,
+    "hardcodedValues": 804,
     "critical": 0,
     "warning": 107,
-    "info": 125
+    "info": 126
   },
   "driftByType": {
     "deprecated-pattern": 2,
-    "hardcoded-value": 226,
+    "hardcoded-value": 227,
     "orphaned-component": 4
   },
   "topColors": [
@@ -352,5 +352,5 @@
       ]
     }
   ],
-  "scanSeconds": 94
+  "scanSeconds": 109
 }
