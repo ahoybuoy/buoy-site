@@ -3,12 +3,12 @@
   "owner": "frappe",
   "name": "crm",
   "description": "Fully featured, open source CRM",
-  "stars": 4148,
+  "stars": 4154,
   "homepage": "https://frappe.io/crm",
   "language": "JavaScript",
   "defaultBranch": "develop",
-  "commit": "d914d0d510e0133e6ad0cb3e60251e501d03c111",
-  "generatedAt": "2026-12-18T13:54:49.111Z",
+  "commit": "1c41463d69360028a27617ae9ad31f1dffba958b",
+  "generatedAt": "2026-12-19T13:20:23.363Z",
   "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 183,
+    "hardcodedValueCount": 187,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 183,
+    "totalDriftCount": 187,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,7 +47,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 11,
+    "highDensityFileCount": 12,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#FF5F57",
@@ -57,7 +57,7 @@
       "path": "crm/templates/includes/crm_book.css",
       "issueCount": 65
     },
-    "componentCount": 573,
+    "componentCount": 610,
     "tokenCount": 19,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
@@ -65,13 +65,13 @@
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "183 hardcoded values to extract. Focus on crm/templates/includes/crm_book.css (65 issues)"
+    "187 hardcoded values to extract. Focus on crm/templates/includes/crm_book.css (65 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 182 of the 183 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 186 of the 187 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -125,14 +125,14 @@
     ]
   },
   "driftSummary": {
-    "total": 47,
-    "hardcodedValues": 183,
+    "total": 49,
+    "hardcodedValues": 187,
     "critical": 0,
     "warning": 4,
-    "info": 43
+    "info": 45
   },
   "driftByType": {
-    "hardcoded-value": 47
+    "hardcoded-value": 49
   },
   "topColors": [
     {
@@ -298,6 +298,22 @@
       ]
     },
     {
+      "component": "frontend/src/components/FlowSetup/preview/PreviewForm.vue",
+      "location": "frontend/src/components/FlowSetup/preview/PreviewForm.vue:21",
+      "entries": [
+        "rounded-[14px] (line 21)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/FlowSetup/preview/PreviewFormBody.vue",
+      "location": "frontend/src/components/FlowSetup/preview/PreviewFormBody.vue:4",
+      "entries": [
+        "text-[20px] (line 4)",
+        "leading-[1.3] (line 4)",
+        "tracking-[-0.01em] (line 4)"
+      ]
+    },
+    {
       "component": "frontend/src/components/GenericRecord/RecordSummary.vue",
       "location": "frontend/src/components/GenericRecord/RecordSummary.vue:19",
       "entries": [
@@ -311,20 +327,6 @@
       "location": "frontend/src/components/GenericRecord/RecordTimeline.vue:28",
       "entries": [
         "sm:[&_.activity-timeline>div]:pl-[13px] (line 28)"
-      ]
-    },
-    {
-      "component": "frontend/src/components/GenericRecord/customize/ArrangeCard.vue",
-      "location": "frontend/src/components/GenericRecord/customize/ArrangeCard.vue:51",
-      "entries": [
-        "pl-[22px] (line 51)"
-      ]
-    },
-    {
-      "component": "frontend/src/components/GenericRecord/customize/QuickActionRow.vue",
-      "location": "frontend/src/components/GenericRecord/customize/QuickActionRow.vue:41",
-      "entries": [
-        "pl-[5px] (line 41)"
       ]
     }
   ],
