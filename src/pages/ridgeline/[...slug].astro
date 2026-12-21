@@ -5,6 +5,7 @@
  *   /ridgeline/stripe.com/pricing    a deeper page
  *   /ridgeline/p/<id>                one specific render: progress while it
  *                                    runs, and the only address of a private one
+ * These pages are noindex: /ridgeline and /ridgeline/compare are the indexed ones.
  */
 import Layout from '../../layouts/Layout.astro'
 import Nav from '../../components/Nav.astro'
@@ -48,7 +49,7 @@ const description = result
   : 'See any website as a ridgeline: every band of the page as one line, with its components marked.'
 ---
 
-<Layout title={title} description={description} noindex={isPrivate || !result}>
+<Layout title={title} description={description} noindex>
   <Nav />
   <main class="ui-nav-offset">
   <section class="ui-section ui-section--first ui-section--last !pt-12">

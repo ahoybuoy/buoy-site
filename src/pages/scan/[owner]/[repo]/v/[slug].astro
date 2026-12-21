@@ -3,6 +3,7 @@
  * buoy.design/scan/<owner>/<repo>/v/<visualizer>: one Buoy visualizer drawing
  * a public repository's latest snapshot. Shareable; only public scans (repos
  * verified public) have snapshots here.
+ * These pages are noindex: the curated /reports pages are the indexed ones.
  */
 import Layout from '../../../../../layouts/Layout.astro'
 import Nav from '../../../../../components/Nav.astro'
@@ -40,7 +41,7 @@ const title = current ? `${fullName}: ${current.name} | Buoy` : `${fullName} | B
 const description = current ? `${current.name} for ${fullName}. ${current.description}` : 'See inside a repository’s UI code.'
 ---
 
-<Layout title={title} description={description}>
+<Layout title={title} description={description} noindex>
   <Nav />
   <main class="ui-nav-offset"><section class="ui-section ui-section--first ui-section--last !pt-12 min-h-[60vh]">
     <div class="ui-wrap !max-w-[1280px]">
