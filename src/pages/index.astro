@@ -1,7 +1,7 @@
 ---
 // Homepage. Built from the chosen design at /taste/dark/feel-better, on the shared
 // Nav/Footer and the ui-* classes (src/styles/site.css). Only the hero and the
-// pull-request mock are styled on this page.
+// agent / pull-request mocks are styled on this page.
 import Layout from '../layouts/Layout.astro'
 import Nav from '../components/Nav.astro'
 import Footer from '../components/Footer.astro'
@@ -27,6 +27,12 @@ const steps = [
   { title: 'Measure', command: 'buoy show health', description: 'Tracks design system health over time.' },
 ]
 
+const editLoop = [
+  { title: 'MCP while writing', text: 'The agent looks up the token for a value, the components to reuse, and the rules in DESIGN.md before a style lands.' },
+  { title: 'Edit and stop hooks', text: 'After each write, Buoy checks the lines that changed. A stop hook checks the turn again before Claude Code finishes.' },
+  { title: 'Same rules in CI', text: 'DESIGN.md, tokens, and .buoy.yaml give the agent and the pull-request check one source of truth.' },
+]
+
 const driftTypes = [
   { title: 'Hardcoded values', severity: 'Warning', description: 'Colors, spacing and fonts that do not use tokens.', href: '/features/hardcoded-values' },
   { title: 'Duplicate components', severity: 'Warning', description: 'Similar components that should be consolidated.', href: '/features/duplicate-detection' },
@@ -44,23 +50,27 @@ const core = [
   'Deterministic, with no LLM',
   'No data leaves your machine',
   'Works air-gapped and offline',
+  'Works while the token file is still taking shape',
 ]
 
 const app = [
   'Runs the same open-source scanner on every pull request',
+  'Catches drift that slipped past edit-time hooks',
   'Inline fix suggestions you can commit',
   'LLM-written summaries and coaching. Findings stay deterministic',
   'Dashboard with health scores and trends',
-  'Builder mode coaching for new design systems',
 ]
 
 const tiers = [
-  { tier: 'free', tag: 'Open source, free', title: 'Detect locally', text: 'Run buoy drift check in any project. See every hardcoded value and naming issue.', items: ['Unlimited scans', 'All detection rules', 'Fix suggestions'] },
-  { tier: 'app', tag: 'GitHub App', title: 'Catch it at the PR', text: 'Install the Buoy GitHub App and every pull request gets checked before merge.', items: ['Inline PR comments', 'Check status integration', 'Committable fix suggestions'] },
+  { tier: 'free', tag: 'Open source, free', title: 'Enforce while the agent writes', text: 'Give Claude Code and Cursor your tokens, components, MCP tools, and edit hooks. Scan locally with the same engine.', items: ['MCP server and agent skill', 'Edit and stop hooks', 'Unlimited local scans'] },
+  { tier: 'app', tag: 'GitHub App', title: 'Catch leftovers at the PR', text: 'The CI safety net. Every pull request is checked for drift that got past edit time, from agents and people alike.', items: ['Inline PR comments', 'Check status integration', 'Committable fix suggestions'] },
   { tier: 'org', tag: 'Organization', title: 'Own the record', text: 'For design-system owners: how your system holds up across every repo that uses it.', items: ['Org-wide drift record', 'Design-partner relationship'] },
 ]
 
 const integrations = [
+  { name: 'Claude Code', href: '/docs/integrations/claude-code' },
+  { name: 'Cursor', href: '/docs/integrations/cursor' },
+  { name: 'MCP', href: '/docs/integrations/mcp' },
   { name: 'React', href: '/integrations/react' },
   { name: 'Vue', href: '/integrations/vue' },
   { name: 'Svelte', href: '/integrations/svelte' },
@@ -68,9 +78,6 @@ const integrations = [
   { name: 'Next.js', href: '/integrations/nextjs' },
   { name: 'Tailwind', href: '/integrations/tailwind' },
   { name: 'GitHub', href: '/integrations/github' },
-  { name: 'Claude Code', href: '/docs/integrations/claude-code' },
-  { name: 'Cursor', href: '/docs/integrations/cursor' },
-  { name: 'MCP', href: '/docs/integrations/mcp' },
 ]
 
 const siteUrl = 'https://buoy.design'
@@ -90,7 +97,7 @@ const homeJsonLd = [
     applicationCategory: 'DeveloperApplication',
     operatingSystem: 'Web, macOS, Linux, Windows',
     description:
-      'Design systems drift over time. Buoy catches it before it ships. Scan your codebase for hardcoded values, duplicate components, and values that skip your design tokens.',
+      'Make Claude Code and Cursor use your design system while they write. Buoy gives coding agents your tokens, components, and DESIGN.md through MCP and edit hooks, then reviews pull requests as the CI safety net.',
     offers: {
       '@type': 'Offer',
       price: '0',
@@ -103,8 +110,8 @@ const homeJsonLd = [
 
 <Layout
   jsonLd={homeJsonLd}
-  title="Buoy: catch design drift before it ships"
-  description="On every pull request, Buoy comments the exact fix for hardcoded colors, off-token values and rogue components. Free open-source CLI, GitHub App for PR review."
+  title="Buoy: make Claude Code and Cursor use your design system"
+  description="Make Claude Code and Cursor use your design tokens and existing components while they write. MCP, edit hooks, stop hooks, and DESIGN.md enforce the system at edit time. The GitHub App reviews pull requests as the CI safety net."
 >
   <a href="#main" class="ui-skip">Skip to content</a>
   <Nav />
@@ -114,31 +121,203 @@ const homeJsonLd = [
     <BoatHero minHeight="calc(100svh - 65px)" class="hp-hero" sea="ascii-tokens">
       <div class="ui-wrap hp-hero-grid">
         <div class="hp-hero-copy">
-          <!-- "before it ships." lands as the boat wiggles free (850ms). -->
           <h1 class="hp-h1">
-            <span class="hero-reveal" style="animation-delay: 0s">Catch</span>
-            <span class="hero-reveal hero-drift-highlight" style="animation-delay: 0.22s">design drift</span>
-            <br />
-            <span class="hero-reveal" style="animation-delay: 0.82s">before</span>
-            <span class="hero-reveal" style="animation-delay: 0.93s">it</span>
-            <span class="hero-reveal" style="animation-delay: 1.04s">ships.</span>
+            <span class="hero-reveal" style="animation-delay: 0s">Make Claude Code and Cursor</span>
+            <span class="hero-reveal" style="animation-delay: 0.18s">use your</span>
+            <span class="hero-reveal hero-drift-highlight" style="animation-delay: 0.32s">design system</span>
+            <span class="hero-reveal" style="animation-delay: 0.82s">while they write.</span>
           </h1>
           <p class="ui-lede">
-            On every pull request, Buoy comments the exact fix for hardcoded colors, off-token values and rogue components.<BoatGlyph />
+            Stop agents from hardcoding values and reinventing components you already have. Buoy gives Claude Code and Cursor your tokens, components, and DESIGN.md through MCP, then checks each edit and the finished turn with hooks.<BoatGlyph />
           </p>
           <div class="ui-actions">
-            <a href={APP_URL} target="_blank" rel="noopener noreferrer" class="ui-btn ui-btn--primary ui-btn--icon">
-              <span>Install the GitHub App</span>
+            <a href="#setup" class="ui-btn ui-btn--primary ui-btn--icon">
+              <span>Set up your agent</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
             <a href="/scan" class="ui-btn ui-btn--secondary">Scan a public repo</a>
           </div>
         </div>
 
-        <!-- Phones: the sea band sits here, between the copy and the review card -->
+        <!-- Phones: the sea band sits here, between the copy and the agent card -->
         <div data-boat-sea-slot aria-hidden="true"></div>
 
         <figure class="ui-figure ui-enter" style="animation-delay:1200ms">
+          <div class="ui-tray">
+            <div class="ui-panel">
+              <div class="ui-panel-head">
+                <span class="ui-mono">Claude Code · src/components/Card.tsx</span>
+              </div>
+              <div class="hp-diff ui-mono" role="img" aria-label="Card.tsx. The agent wrote a hardcoded background color, #3b82f6, and padding 24px.">
+                <div class="hp-line"><span class="hp-ln">21</span><span class="hp-sign"></span><span class="hp-code">{"const Card = ({ children }) => ("}</span></div>
+                <div class="hp-line"><span class="hp-ln">22</span><span class="hp-sign"></span><span class="hp-code">{"  <div style={{"}</span></div>
+                <div class="hp-line hp-flag"><span class="hp-ln">23</span><span class="hp-sign"></span><span class="hp-code">{'    background: "#3b82f6",'}</span></div>
+                <div class="hp-line hp-flag"><span class="hp-ln">24</span><span class="hp-sign"></span><span class="hp-code">{'    padding: "24px",'}</span></div>
+              </div>
+              <div class="hp-comment-row">
+                <div class="hp-comment">
+                  <div class="hp-comment-head">
+                    <span class="hp-avatar"><BuoyMark size={16} /></span>
+                    <span class="hp-comment-author">buoy</span>
+                    <span class="hp-tag">hook</span>
+                    <span class="hp-comment-meta">checked the lines that just changed</span>
+                  </div>
+                  <p class="hp-comment-body">
+                    Hardcoded color <code>#3b82f6</code>. Use <code>var(--color-primary)</code>. Hardcoded spacing <code>24px</code>. Use <code>var(--space-6)</code>. Reuse <code>&lt;Card&gt;</code> if this is a second card.
+                  </p>
+                  <div class="hp-suggest">
+                    <div class="hp-suggest-label">Agent applies the tokens</div>
+                    <div class="hp-diff ui-mono">
+                      <div class="hp-line hp-del"><span class="hp-ln">23</span><span class="hp-sign">-</span><span class="hp-code">background: "#3b82f6",</span></div>
+                      <div class="hp-line hp-add"><span class="hp-ln">23</span><span class="hp-sign">+</span><span class="hp-code">background: "var(--color-primary)",</span></div>
+                      <div class="hp-line hp-del"><span class="hp-ln">24</span><span class="hp-sign">-</span><span class="hp-code">padding: "24px",</span></div>
+                      <div class="hp-line hp-add"><span class="hp-ln">24</span><span class="hp-sign">+</span><span class="hp-code">padding: "var(--space-6)",</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="hp-panel-foot">What Buoy hands back while the agent is still writing.</p>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </BoatHero>
+
+    <!-- Why -->
+    <section class="ui-section">
+      <div class="ui-wrap">
+        <div class="ui-head">
+          <h2>Coding agents write a lot of UI. They skip your tokens and rebuild components you already have.</h2>
+          <p>
+            Hardcoded values and one-off components pile up. Buoy compares each change with the tokens and components your team already has.
+            It does that while Claude Code, Cursor or another coding agent is writing, so the correction lands at edit time.
+          </p>
+        </div>
+
+        <div class="hp-lockon">
+          <LockOn />
+        </div>
+
+        <table class="ui-table hp-fixes">
+          <caption class="ui-sr">What Buoy catches, and the fix it suggests</caption>
+          <thead><tr><th scope="col">Catch</th><th scope="col">Found</th><th scope="col">Suggested</th></tr></thead>
+          <tbody>
+            {catches.map((c) => (
+              <tr>
+                <th scope="row">{c.title}</th>
+                <td class="ui-mono">{c.from.startsWith('a ') ? <span class="hp-plain">{c.from}</span> : <del>{c.from}</del>}</td>
+                <td class="ui-mono"><ins>{c.to}</ins></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+
+        <ol class="ui-cols ui-cols--3 hp-loop">
+          {editLoop.map((item) => (
+            <li class="ui-col">
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <!-- Setup -->
+    <section class="ui-section" id="setup">
+      <div class="ui-wrap">
+        <div class="ui-head">
+          <h2>Set up Buoy where the agent writes.</h2>
+          <p>
+            Paste one prompt and let your coding agent add the skill, MCP server, and hooks. The CLI and the GitHub App use the same scanner.
+          </p>
+        </div>
+
+        <div class="hp-setup" data-setup>
+          <div class="hp-tabs" role="tablist" aria-label="How to set up Buoy">
+            <button type="button" class="hp-tab" role="tab" id="tab-agent" aria-controls="panel-agent" aria-selected="true" tabindex="0">Agent</button>
+            <button type="button" class="hp-tab" role="tab" id="tab-cli" aria-controls="panel-cli" aria-selected="false" tabindex="-1">CLI</button>
+            <button type="button" class="hp-tab" role="tab" id="tab-app" aria-controls="panel-app" aria-selected="false" tabindex="-1">GitHub App</button>
+          </div>
+
+          <div class="hp-setup-panel" role="tabpanel" id="panel-agent" aria-labelledby="tab-agent">
+            <p class="hp-setup-lede">
+              Copy this prompt into Claude Code, Cursor, Codex or another coding agent. It reads the installer, adds the design-tokens skill, registers the MCP server, and turns on the edit hooks for this repo.
+            </p>
+            <div class="ui-tray">
+              <div class="ui-term">
+                <div class="ui-term-bar">
+                  <span>Prompt</span>
+                  <button type="button" class="ui-icon-btn" data-copy={AGENT_PROMPT} aria-label="Copy agent prompt">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                    </svg>
+                  </button>
+                </div>
+                <pre class="hp-prompt">{AGENT_PROMPT}</pre>
+              </div>
+            </div>
+            <p class="ui-note">
+              Installer: <a href="/agent.md" class="ui-link">agent.md</a>.
+              Skill: <a href="/SKILL.md" class="ui-link">SKILL.md</a>.
+              Claude Code: <a href="/docs/integrations/claude-code" class="ui-link">hooks</a>.
+              Cursor: <a href="/docs/integrations/cursor" class="ui-link">shift-left setup</a>.
+              Plugin: <a href={PLUGIN_URL} target="_blank" rel="noopener noreferrer" class="ui-link">ahoybuoy/buoy-plugin</a>.
+              Full setup: <a href="/docs/integrations/mcp" class="ui-link">MCP Server</a>.
+            </p>
+          </div>
+
+          <div class="hp-setup-panel" role="tabpanel" id="panel-cli" aria-labelledby="tab-cli">
+            <p class="hp-setup-lede">The CLI is free and open source. It is the same deterministic scanner the hooks and the GitHub App run. It reports every issue with the exact file, line and suggested fix. No LLM API keys required.</p>
+            <ol class="ui-steps">
+              {steps.map((s, i) => (
+                <li>
+                  <span class="ui-step-n" aria-hidden="true">{i + 1}</span>
+                  <div>
+                    <h3>{s.title}</h3>
+                    <p>{s.description}</p>
+                    <code class="ui-code">{s.command}</code>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <a href="/docs" class="ui-btn ui-btn--secondary">Read the docs</a>
+          </div>
+
+          <div class="hp-setup-panel" role="tabpanel" id="panel-app" aria-labelledby="tab-app">
+            <p class="hp-setup-lede">
+              The GitHub App is the CI safety net. After edit-time checks, every pull request still gets a review with the exact token to use for anything that remains.
+            </p>
+            <div class="ui-actions">
+              <a href={APP_URL} target="_blank" rel="noopener noreferrer" class="ui-btn ui-btn--primary ui-btn--icon">
+                <span>Install the GitHub App</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="/docs/integrations/github-actions" class="ui-btn ui-btn--secondary">GitHub App docs</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CI safety net -->
+    <section class="ui-section ui-section--band" id="ci">
+      <div class="ui-wrap ui-split hp-ci">
+        <div>
+          <div class="ui-head">
+            <h2>Pull requests still get a review.</h2>
+            <p>
+              Edit-time hooks catch drift while the agent writes. The GitHub App is the automated CI safety net behind that.
+              It comments the exact fix on every pull request for anything that slipped through, from agents and people alike.
+            </p>
+          </div>
+          <div class="ui-actions">
+            <a href={APP_URL} target="_blank" rel="noopener noreferrer" class="ui-btn ui-btn--primary">Install the GitHub App</a>
+            <a href="/docs/integrations/github-actions" class="ui-btn ui-btn--secondary">How PR review works</a>
+          </div>
+        </div>
+
+        <figure class="ui-figure">
           <div class="ui-tray">
             <div class="ui-panel">
               <div class="ui-panel-head">
@@ -178,123 +357,17 @@ const homeJsonLd = [
           </div>
         </figure>
       </div>
-    </BoatHero>
-
-    <!-- Why -->
-    <section class="ui-section">
-      <div class="ui-wrap">
-        <div class="ui-head">
-          <h2>Coding agents write a lot of UI. They do not know your tokens.</h2>
-          <p>
-            Hardcoded values creep in, and the drift compounds. Buoy compares each change with the tokens and components your team already has.
-            It also catches that drift while Claude Code, Cursor or another coding agent writes the UI, so the fix happens at edit time instead of waiting for pull-request review.
-          </p>
-        </div>
-
-        <div class="hp-lockon">
-          <LockOn />
-        </div>
-
-        <table class="ui-table hp-fixes">
-          <caption class="ui-sr">What Buoy catches, and the fix it suggests</caption>
-          <thead><tr><th scope="col">Catch</th><th scope="col">Found</th><th scope="col">Suggested</th></tr></thead>
-          <tbody>
-            {catches.map((c) => (
-              <tr>
-                <th scope="row">{c.title}</th>
-                <td class="ui-mono">{c.from.startsWith('a ') ? <span class="hp-plain">{c.from}</span> : <del>{c.from}</del>}</td>
-                <td class="ui-mono"><ins>{c.to}</ins></td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- Setup -->
-    <section class="ui-section" id="setup">
-      <div class="ui-wrap">
-        <div class="ui-head">
-          <h2>Set up Buoy the way you work.</h2>
-          <p>
-            Run the CLI, install the GitHub App, or paste one prompt and let your coding agent add the skill and MCP server.
-          </p>
-        </div>
-
-        <div class="hp-setup" data-setup>
-          <div class="hp-tabs" role="tablist" aria-label="How to set up Buoy">
-            <button type="button" class="hp-tab" role="tab" id="tab-agent" aria-controls="panel-agent" aria-selected="true" tabindex="0">Agent Skill</button>
-            <button type="button" class="hp-tab" role="tab" id="tab-cli" aria-controls="panel-cli" aria-selected="false" tabindex="-1">CLI</button>
-            <button type="button" class="hp-tab" role="tab" id="tab-app" aria-controls="panel-app" aria-selected="false" tabindex="-1">GitHub App</button>
-          </div>
-
-          <div class="hp-setup-panel" role="tabpanel" id="panel-agent" aria-labelledby="tab-agent">
-            <p class="hp-setup-lede">
-              Copy this prompt into Claude Code, Cursor, Codex or another coding agent. It reads the installer, adds the design-tokens skill, and registers Buoy in this repo.
-            </p>
-            <div class="ui-tray">
-              <div class="ui-term">
-                <div class="ui-term-bar">
-                  <span>Prompt</span>
-                  <button type="button" class="ui-icon-btn" data-copy={AGENT_PROMPT} aria-label="Copy agent prompt">
-                    <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
-                    </svg>
-                  </button>
-                </div>
-                <pre class="hp-prompt">{AGENT_PROMPT}</pre>
-              </div>
-            </div>
-            <p class="ui-note">
-              Installer: <a href="/agent.md" class="ui-link">agent.md</a>.
-              Skill: <a href="/SKILL.md" class="ui-link">SKILL.md</a>.
-              Plugin: <a href={PLUGIN_URL} target="_blank" rel="noopener noreferrer" class="ui-link">ahoybuoy/buoy-plugin</a>.
-              Full setup: <a href="/docs/integrations/mcp" class="ui-link">MCP Server</a>.
-            </p>
-          </div>
-
-          <div class="hp-setup-panel" role="tabpanel" id="panel-cli" aria-labelledby="tab-cli">
-            <p class="hp-setup-lede">The CLI is free and open source. It reports every issue with the exact file, line and suggested fix.</p>
-            <ol class="ui-steps">
-              {steps.map((s, i) => (
-                <li>
-                  <span class="ui-step-n" aria-hidden="true">{i + 1}</span>
-                  <div>
-                    <h3>{s.title}</h3>
-                    <p>{s.description}</p>
-                    <code class="ui-code">{s.command}</code>
-                  </div>
-                </li>
-              ))}
-            </ol>
-            <a href="/docs" class="ui-btn ui-btn--secondary">Read the docs</a>
-          </div>
-
-          <div class="hp-setup-panel" role="tabpanel" id="panel-app" aria-labelledby="tab-app">
-            <p class="hp-setup-lede">
-              Install the Buoy GitHub App and every pull request gets a review with the exact token to use. No CLI, no config, no CI setup.
-            </p>
-            <div class="ui-actions">
-              <a href={APP_URL} target="_blank" rel="noopener noreferrer" class="ui-btn ui-btn--primary ui-btn--icon">
-                <span>Install the GitHub App</span>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </a>
-              <a href="/docs/integrations/github-actions" class="ui-btn ui-btn--secondary">GitHub App docs</a>
-            </div>
-          </div>
-        </div>
-      </div>
     </section>
 
     <!-- CLI -->
-    <section class="ui-section ui-section--band ui-section--patterned">
+    <section class="ui-section ui-section--patterned">
       <MarkPattern pattern="swell" drift={0.35} fade class="ui-pattern" />
       <div class="ui-wrap ui-split hp-cli">
         <div>
           <div class="ui-head">
-            <h2>Find drift from the command line.</h2>
+            <h2>Scan locally with the same engine.</h2>
             <p>
-              The CLI is free and open source. It reports every issue with the exact file, line and suggested fix.
+              The CLI is free and open source. Findings are deterministic, with no LLM API keys, so teams still formalizing a design system can start from the values already in the code.
             </p>
           </div>
           <ol class="ui-steps">
@@ -343,7 +416,7 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
       <div class="ui-wrap">
         <div class="ui-head">
           <h2>What Buoy detects</h2>
-          <p>Each finding has a severity, so you can decide what to fix first.</p>
+          <p>Each finding has a severity, so you can decide what to fix first. The same checks run in the agent hooks, the CLI, and pull-request review.</p>
         </div>
         <table class="ui-table ui-table--hover ui-table--stack hp-table">
           <caption class="ui-sr">Drift types Buoy detects, with severity</caption>
@@ -371,8 +444,8 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
     <section class="ui-section">
       <div class="ui-wrap">
         <div class="ui-head">
-          <h2>Start free, scale when ready.</h2>
-          <p>From a first local scan to review on every pull request, to a record of how your design system holds up.</p>
+          <h2>Start at edit time. Add the pull-request check when you want the safety net.</h2>
+          <p>From agent setup in the repo, to review on every pull request, to a record of how your design system holds up.</p>
         </div>
         <ol class="ui-cols ui-cols--3 hp-tiers">
           {tiers.map((t) => (
@@ -395,21 +468,22 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
     <section class="ui-section ui-section--band">
       <div class="ui-wrap">
         <div class="ui-head">
-          <h2>The scanner works without AI.</h2>
+          <h2>Works while you are still formalizing the system.</h2>
           <p>
-            Core drift detection is deterministic. There are no LLMs and no API keys, and no data leaves your machine, so it suits teams where AI tools are restricted.
+            Core drift detection is deterministic. There are no LLMs and no API keys, and no data leaves your machine.
+            Repos without a finished token file still get the values the code already uses, so agents reuse those values.
           </p>
         </div>
         <div class="ui-cols">
           <article class="ui-col">
             <h3>Buoy Core</h3>
-            <p class="ui-col-sub ui-c-ok">Open-source CLI</p>
+            <p class="ui-col-sub ui-c-ok">Open-source CLI, MCP server, and hooks</p>
             <ul class="ui-ruled">{core.map((x) => <li>{x}</li>)}</ul>
             <p class="ui-col-foot">No API keys required. No external calls. MIT licensed.</p>
           </article>
           <article class="ui-col">
             <h3>Buoy GitHub App</h3>
-            <p class="ui-col-sub ui-c-buoy">The same engine, hosted on every pull request</p>
+            <p class="ui-col-sub ui-c-buoy">The same engine, hosted as the CI safety net</p>
             <ul class="ui-ruled">{app.map((x) => <li>{x}</li>)}</ul>
             <p class="ui-col-foot">
               No API key needed. Prose is written through OpenRouter. <a href="/privacy#subprocessors" class="ui-link">See what is sent</a>.
@@ -417,7 +491,7 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
           </article>
         </div>
         <p class="ui-after">
-          The CLI is free. <a href="/pricing" class="ui-link">See pricing</a> for the GitHub App and for organizations.
+          The CLI and MCP server are free. <a href="/pricing" class="ui-link">See pricing</a> for the GitHub App and for organizations.
         </p>
       </div>
     </section>
@@ -438,7 +512,7 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
               <button type="submit" class="ui-btn ui-btn--primary">Scan repository</button>
             </form>
             <p class="ui-note">
-              Or <a href={APP_URL} target="_blank" rel="noopener noreferrer" class="ui-link">install the GitHub App</a> to have every pull request reviewed.
+              Or <a href="#setup" class="ui-link">set up your agent</a>, then <a href={APP_URL} target="_blank" rel="noopener noreferrer" class="ui-link">install the GitHub App</a> as the pull-request safety net.
             </p>
           </div>
         </div>
@@ -481,16 +555,15 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
     display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); gap: 72px; align-items: center;
     padding-block: 24px 200px;
   }
-  /* The headline keeps two lines: "Catch design drift" is about 8.1em wide, so size it from the column. */
   .hp-hero-copy { container-type: inline-size; }
   .hp-h1 {
     margin: 0;
-    font-size: min(var(--text-h1), calc(100cqi / 8.4));
-    white-space: nowrap;
-    line-height: 1.02; letter-spacing: -0.03em; font-weight: 700;
+    font-size: min(var(--text-h1), calc(100cqi / 11.2));
+    line-height: 1.08; letter-spacing: -0.03em; font-weight: 700;
   }
+  .hp-h1 .hero-reveal { margin-right: 0.22em; }
 
-  /* ---------- Pull-request mock ---------- */
+  /* ---------- Agent and pull-request mocks ---------- */
   .hp-diff { font-size: 13px; line-height: 26px; overflow-x: auto; }
   .hp-line { display: grid; grid-template-columns: 44px 20px minmax(0, 1fr); min-width: max-content; }
   .hp-ln { text-align: right; padding-right: 10px; color: var(--color-muted); user-select: none; font-variant-numeric: tabular-nums; }
@@ -527,6 +600,11 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
   .hp-fixes thead th:nth-child(1) { width: 34%; }
   .hp-fixes thead th:nth-child(2) { width: 28%; }
   .hp-plain { color: var(--color-muted); }
+  .hp-loop { margin-top: 48px; }
+  .hp-loop h3 { margin: 0 0 8px; }
+  .hp-loop p { margin: 0; }
+  .hp-ci { align-items: center; }
+  .hp-ci .ui-actions { margin-top: 28px; }
   /* Detects table on a slightly raised panel so it separates from the pattern behind it. */
   .hp-table {
     margin-top: 44px;
@@ -564,7 +642,7 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
     box-shadow: var(--ring-term), 0 0 80px -28px color-mix(in oklab, var(--color-lavender) 45%, transparent);
   }
 
-  /* Setup tabs: Agent Skill, CLI, GitHub App. Same underline tabs as the report views. */
+  /* Setup tabs: Agent, CLI, GitHub App. Same underline tabs as the report views. */
   .hp-setup { margin-top: 36px; }
   .hp-tabs {
     display: flex; flex-wrap: wrap; gap: 8px 24px;
@@ -605,6 +683,7 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
   @media (max-width: 760px) {
     .hp-diff { font-size: 12px; }
     .hp-line { grid-template-columns: 36px 16px minmax(0, 1fr); }
+    .hp-h1 { font-size: clamp(2rem, 8vw, 2.75rem); }
   }
   @media (prefers-reduced-motion: reduce) {
     .hp-h1 :global(.hero-reveal) { animation: none; opacity: 1; }
