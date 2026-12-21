@@ -89,9 +89,11 @@ const jsonLd = {
   .gi-list p { margin: 6px 0 0; color: var(--color-body); }
   .gi-list li > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px 48px; align-items: baseline; }
   .gi-list li > div p { margin: 0; }
-  @media (max-width: 760px) { .gi-list li > div { grid-template-columns: minmax(0, 1fr); } }
   .gi-resources { margin-top: 32px; }
   .gi-resources li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px 48px; align-items: baseline; }
   .gi-resources span { color: var(--color-body); }
-  @media (max-width: 760px) { .gi-resources li { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 760px) {
+    .gi-list li > div { grid-template-columns: minmax(0, 1fr); }
+    .gi-resources li { grid-template-columns: minmax(0, 1fr); }
+  }
 </style>
