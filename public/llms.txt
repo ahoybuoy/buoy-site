@@ -2,6 +2,60 @@
 
 > Buoy detects design drift: code that bypasses a design system, such as hardcoded colors, spacing and font sizes where design tokens exist. It scans React, Vue, Svelte, Angular, Tailwind, CSS and Sass, gives a 0–100 design health score with the path to 100, reviews pull requests with committable fixes, and gives AI coding assistants just the design context each file needs through an MCP server (`context_for_file`), instead of the whole system. The CLI is open source (MIT).
 
+## Start for free (no API key)
+
+No API key and no signup. Public GitHub repositories can be scanned through the hosted MCP server or the REST API. Private code stays on the machine with the local CLI and MCP.
+
+### Hosted keyless MCP server
+
+Streamable HTTP MCP URL for Cursor, Codex, and other agents: `https://api.buoy.design/mcp`
+
+Claude Code:
+
+```
+claude mcp add --transport http buoy https://api.buoy.design/mcp
+```
+
+Keyless public tools:
+
+- `scan_public_repo`: start a design health scan of a public GitHub repository
+- `get_public_report`: fetch the design health report for a public repository
+- `get_public_design_map`: fetch how that repository's tokens, components, and pages connect
+
+### Keyless REST API
+
+Start a scan (`202` with `repo`, `status`, and `reportUrl`):
+
+```
+POST https://api.buoy.design/public/scan
+Content-Type: application/json
+
+{"url":"https://github.com/owner/repo"}
+```
+
+Poll until `status` is `done`:
+
+```
+GET https://api.buoy.design/public/reports/:owner/:repo
+```
+
+Design map (tokens, components, and pages):
+
+```
+GET https://api.buoy.design/public/reports/:owner/:repo/map
+```
+
+Human-readable report: `https://buoy.design/scan/owner/repo`
+
+### Local private-repo CLI and MCP
+
+Runs locally; nothing leaves the machine:
+
+```
+npx @buoy-design/cli show health
+npx @buoy-design/cli mcp install
+```
+
 Key facts:
 - Scan any public GitHub repository at https://buoy.design/scan (free, about a minute). Private code: `npx @buoy-design/cli show health` in a checkout; nothing leaves the machine.
 - The design health score has four pillars: value discipline (60 points: hardcoded values per component), token health (20: a token system exists and its tokens are used), consistency (10: naming conflicts) and critical issues (10: color contrast on the same element, accessibility conflicts, deprecated patterns).
