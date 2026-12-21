@@ -2,45 +2,45 @@
 import IntegrationLayout from '../../layouts/IntegrationLayout.astro'
 import Button from '../../components/Button.astro'
 
-const heroCode = `<span class="ui-t-dim">/* tokens.css, detected */</span>
-:root {
-  --color-primary: #3b82f6;
-  --radius-md: 8px;
+const heroCode = `<span class="ui-t-dim">/* Tokens Studio / Figma export, imported */</span>
+{
+  "color": {
+    "primary": { "$value": "#3b82f6" }
+  }
 }
 
 <span class="ui-t-dim">/* Button.css */</span>
 .btn {
   background: <span class="ui-old">#3b82f6</span> <span class="ui-token">var(--color-primary)</span>;
-  border-radius: <span class="ui-old">8px</span> <span class="ui-token">var(--radius-md)</span>;
 }`
 ---
 
 <IntegrationLayout
-  title="Design Token Import | Buoy"
-  description="Import and compare design tokens from CSS custom properties, JSON files, and theme objects. Auto-detect tokens from your codebase."
-  keywords="design tokens import, css custom properties, design system tokens"
-  heroTitle="Design Token Detection"
-  heroDescription="Buoy auto-detects design tokens from your codebase (CSS custom properties, JS theme objects, Tailwind config) and matches hardcoded values against them."
+  title="Figma Design Tokens | Buoy"
+  description="Import Figma and Tokens Studio token exports into Buoy, then match hardcoded colors and spacing in code against those tokens."
+  keywords="figma design tokens, tokens studio export, figma token import, design token detection"
+  heroTitle="Figma design tokens"
+  heroDescription="Export tokens from Figma or Tokens Studio, import them with Buoy, and catch hardcoded values in code that drift from those tokens."
 >
   <div slot="hero">
-    <div class="ui-tray"><div class="ui-panel"><div class="ui-panel-head">src/styles/tokens.css  ·  Button.css</div><pre class="p-5 text-sm" set:html={heroCode} /></div></div>
+    <div class="ui-tray"><div class="ui-panel"><div class="ui-panel-head">tokens-studio-export.json  ·  Button.css</div><pre class="p-5 text-sm" set:html={heroCode} /></div></div>
   </div>
 
   <section class="ui-section">
     <div class="ui-wrap">
-      <div class="ui-head mb-8"><h2>How token detection works</h2></div>
+      <div class="ui-head mb-8"><h2>How Buoy uses Figma tokens</h2></div>
       <div class="ui-cols ui-cols--3">
         <article class="ui-col">
-          <h3>Auto-detection</h3>
-          <p>Buoy scans your codebase for CSS custom properties, JS/TS theme objects, and Tailwind config to build a token map automatically.</p>
+          <h3>Export from Figma</h3>
+          <p>Export design tokens from Figma with Tokens Studio, or as DTCG / JSON token files. Buoy reads those exports; it does not replace Figma as the design canvas.</p>
         </article>
         <article class="ui-col">
-          <h3>Token import</h3>
-          <p>Import tokens from JSON files, CSS custom properties, or Tokens Studio format using <code class="ui-code">buoy dock tokens import</code>.</p>
+          <h3>Import into the repo</h3>
+          <p>Bring the export in with <code class="ui-code">buoy dock tokens import</code>. You can also point <code class="ui-code">.buoy.yaml</code> at a local token file, or at a Figma file with <code class="ui-code">tokens.figma</code> as described in the configuration docs.</p>
         </article>
         <article class="ui-col">
-          <h3>Value matching</h3>
-          <p>When Buoy finds a hardcoded value like <span class="ui-old">#3b82f6</span>, it suggests the matching token: <span class="ui-token">var(--color-primary)</span>.</p>
+          <h3>Match values in code</h3>
+          <p>When Buoy finds a hardcoded value like <span class="ui-old">#3b82f6</span>, it suggests the matching token: <span class="ui-token">var(--color-primary)</span>. Tokens already in CSS, theme objects, or Tailwind config are auto-detected too.</p>
         </article>
       </div>
     </div>
@@ -52,22 +52,24 @@ const heroCode = `<span class="ui-t-dim">/* tokens.css, detected */</span>
       <table class="ui-table ui-table--stack">
         <thead><tr><th scope="col">Format</th><th scope="col">Where it lives</th><th scope="col" class="ui-end">Example</th></tr></thead>
         <tbody>
+          <tr><th scope="row">Tokens Studio / Figma export</th><td>JSON exported from Figma via Tokens Studio</td><td class="ui-end"><code class="ui-mono ui-c-ok">tokens-studio-export.json</code></td></tr>
+          <tr><th scope="row">JSON token files</th><td>W3C DTCG or Style Dictionary token JSON</td><td class="ui-end"><code class="ui-mono ui-c-ok">tokens.json</code></td></tr>
           <tr><th scope="row">CSS custom properties</th><td>Variables defined in :root or theme files</td><td class="ui-end"><code class="ui-mono ui-c-ok">--color-primary</code></td></tr>
-          <tr><th scope="row">JSON token files</th><td>Standard token JSON format</td><td class="ui-end"><code class="ui-mono ui-c-ok">tokens.json</code></td></tr>
           <tr><th scope="row">JavaScript theme objects</th><td>Exported theme configs (styled-components, etc.)</td><td class="ui-end"><code class="ui-mono ui-c-ok">theme.ts</code></td></tr>
           <tr><th scope="row">Tailwind config</th><td>Token values from your Tailwind configuration</td><td class="ui-end"><code class="ui-mono ui-c-ok">tailwind.config.*</code></td></tr>
         </tbody>
       </table>
+      <p class="ui-after">Figma plugins only see the design file. Buoy checks the code that ships. See <a href="/compare/figma-plugins" class="ui-link">Buoy vs Figma plugins</a>.</p>
     </div>
   </section>
 
   <section class="ui-section">
     <div class="ui-wrap">
-      <div class="ui-head mb-8"><h2>Get started</h2><p>Run the CLI to auto-detect your tokens and start catching drift.</p></div>
-      <div class="ui-term mb-8" style="max-width: 32rem"><div class="ui-term-bar">Terminal</div><pre><span class="ui-t-dim">$</span> <span class="ui-t-hi">npx ahoybuoy dock</span></pre></div>
+      <div class="ui-head mb-8"><h2>Get started</h2><p>Import a Figma token export, or let Buoy detect tokens already in the repo, then scan for drift.</p></div>
+      <div class="ui-term mb-8" style="max-width: 36rem"><div class="ui-term-bar">Terminal</div><pre><span class="ui-t-dim">$</span> <span class="ui-t-hi">buoy dock tokens import tokens-studio-export.json</span></pre></div>
       <div class="ui-actions">
         <Button href="/docs/cli/dock#tokens">Token docs</Button>
-        <Button href="/docs/cli/dock#tokens" variant="secondary">Import command</Button>
+        <Button href="/docs/configuration" variant="secondary">Figma config</Button>
       </div>
     </div>
   </section>
