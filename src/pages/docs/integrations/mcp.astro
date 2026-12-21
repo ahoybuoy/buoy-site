@@ -159,7 +159,7 @@ Replace the literal values with the tokens above, then continue.</code></pre>
 
   <pre><code>&#123;"additional_context":"Buoy: 2 design drift issues in src/components/Hero.css\n- src/components/Hero.css:2 Hardcoded color #1a2744 has a token: --color-navy -> use var(--color-navy)\n- src/components/Hero.css:3 Hardcoded spacing 8px (no matching token)\nReplace the literal values with the tokens above, then continue."&#125;</code></pre>
 
-  <p>The Cursor plugin (1.4.0 and later) registers it on <code>Write</code>. Without the plugin, add it to <code>.cursor/hooks.json</code>:</p>
+  <p>The Cursor plugin (1.4.0 and later) registers it on <code>Write</code>. Without the plugin, add it to <code>.cursor/hooks.json</code>. Full Cursor setup, including the <code>design-tokens</code> rule, is on the <a href="/docs/integrations/cursor">Cursor</a> page:</p>
 
   <pre><code>&#123;
   "version": 1,
@@ -206,6 +206,7 @@ Replace the literal values with the tokens above, then continue.</code></pre>
 
   <ul>
     <li><a href="/docs/integrations/claude-code">Claude Code Hooks</a>: hook details and troubleshooting</li>
+    <li><a href="/docs/integrations/cursor">Cursor</a>: plugin, hook, rule and verification</li>
     <li><a href="/docs/integrations/tastelab">Use Buoy with TasteLab</a>: Calibrate a direction in TasteLab, then check the code with Buoy</li>
     <li><a href="/docs/features/ai-guardrails">AI Guardrails</a>: the broader strategy</li>
     <li><a href="/docs/cli/drift">buoy drift check</a>: the same analysis from the command line</li>
