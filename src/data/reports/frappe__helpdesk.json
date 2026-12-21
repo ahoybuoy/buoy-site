@@ -3,13 +3,13 @@
   "owner": "frappe",
   "name": "helpdesk",
   "description": "Modern, Streamlined, Free and Open Source Customer Service Software",
-  "stars": 3555,
+  "stars": 3558,
   "homepage": "https://frappe.io/helpdesk",
   "language": "Vue",
   "defaultBranch": "develop",
-  "commit": "5d6c55289991e594517cdd42017a880928e87261",
-  "generatedAt": "2026-12-20T13:14:31.022Z",
-  "cliVersion": "0.8.27",
+  "commit": "3f62ea2a8b2639b91c66556b9c6826ae86a48479",
+  "generatedAt": "2026-12-21T16:42:52.578Z",
+  "cliVersion": "0.8.28",
   "score": null,
   "tier": "N/A",
   "pillars": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 34,
+    "hardcodedValueCount": 30,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 34,
+    "totalDriftCount": 30,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,11 +47,11 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 6,
+    "highDensityFileCount": 5,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#c5c2c2",
-      "count": 3
+      "count": 2
     },
     "worstFile": {
       "path": "desk/src/index.css",
@@ -74,27 +74,27 @@
     "samples": []
   },
   "driftSummary": {
-    "total": 14,
-    "hardcodedValues": 34,
+    "total": 13,
+    "hardcodedValues": 30,
     "critical": 0,
-    "warning": 6,
+    "warning": 5,
     "info": 8
   },
   "driftByType": {
-    "hardcoded-value": 14
+    "hardcoded-value": 13
   },
   "topColors": [
     {
       "value": "#c5c2c2",
-      "count": 3
+      "count": 2
     },
     {
       "value": "#000",
-      "count": 3
+      "count": 2
     },
     {
       "value": "#fff",
-      "count": 3
+      "count": 2
     },
     {
       "value": "rgb(237, 237, 237)",
@@ -120,7 +120,7 @@
   "topSpacing": [
     {
       "value": "8px",
-      "count": 6
+      "count": 5
     },
     {
       "value": "9px",
@@ -145,10 +145,6 @@
       "count": 4
     },
     {
-      "file": "desk/src/components/Settings/Sla/SlaHolidays.vue",
-      "count": 4
-    },
-    {
       "file": "desk/src/components/Settings/Sla/SlaPolicyView.vue",
       "count": 4
     },
@@ -167,25 +163,20 @@
     {
       "file": "desk/src/components/TicketField.vue",
       "count": 1
+    },
+    {
+      "file": "desk/src/components/frappe-ui/GridLayout/GridLayout.vue",
+      "count": 1
     }
   ],
   "samples": [
     {
       "component": "desk/src/components/Settings/Holiday/HolidayView.vue",
-      "location": "desk/src/components/Settings/Holiday/HolidayView.vue:460",
+      "location": "desk/src/components/Settings/Holiday/HolidayView.vue:447",
       "entries": [
-        "spacing: 8px (line 460)",
-        "colour: #c5c2c2 (line 462)",
-        "colour: #000 (line 471)"
-      ]
-    },
-    {
-      "component": "desk/src/components/Settings/Sla/SlaHolidays.vue",
-      "location": "desk/src/components/Settings/Sla/SlaHolidays.vue:126",
-      "entries": [
-        "spacing: 8px (line 126)",
-        "colour: #c5c2c2 (line 128)",
-        "colour: #000 (line 137)"
+        "spacing: 8px (line 447)",
+        "colour: #c5c2c2 (line 449)",
+        "colour: #000 (line 458)"
       ]
     },
     {
@@ -266,7 +257,14 @@
         "spacing: 8px (line 285)",
         "spacing: 8px (line 293)"
       ]
+    },
+    {
+      "component": "studio/helpdesk/components/ticket/PortalTicketThread.vue",
+      "location": "studio/helpdesk/components/ticket/PortalTicketThread.vue:295",
+      "entries": [
+        "spacing: 1rem (line 295)"
+      ]
     }
   ],
-  "scanSeconds": 3
+  "scanSeconds": 6
 }

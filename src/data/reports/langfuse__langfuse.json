@@ -3,13 +3,13 @@
   "owner": "langfuse",
   "name": "langfuse",
   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-  "stars": 38847,
+  "stars": 38882,
   "homepage": "https://langfuse.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "8c2cdc7bff426524d636f3081d38ab3bcb3bf10a",
-  "generatedAt": "2026-12-20T13:01:45.969Z",
-  "cliVersion": "0.8.27",
+  "commit": "5a6abab3e5a867f7d2dc94ac68964fdd7b675933",
+  "generatedAt": "2026-12-21T16:23:31.398Z",
+  "cliVersion": "0.8.28",
   "score": 87,
   "tier": "Great",
   "pillars": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 189,
+    "hardcodedValueCount": 188,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 190,
+    "totalDriftCount": 189,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -55,10 +55,10 @@
     },
     "worstFile": {
       "path": "web/src/features/ai-gateway/constants/gatewayMcpServerLogoColors.module.css",
-      "issueCount": 25
+      "issueCount": 23
     },
     "uniqueSpacingValues": 9,
-    "componentCount": 3327,
+    "componentCount": 3351,
     "tokenCount": 382,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -70,14 +70,14 @@
     ]
   },
   "suggestions": [
-    "189 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on web/src/features/ai-gateway/constants/gatewayMcpServerLogoColors.module.css (25 issues)",
+    "188 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on web/src/features/ai-gateway/constants/gatewayMcpServerLogoColors.module.css (23 issues)",
     "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 11,
-      "action": "Replace the hardcoded values in 181 of the 189 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 180 of the 188 findings with tokens or scale steps"
     },
     {
       "pillar": "criticalIssues",
@@ -130,7 +130,7 @@
   },
   "driftSummary": {
     "total": 82,
-    "hardcodedValues": 189,
+    "hardcodedValues": 188,
     "critical": 0,
     "warning": 8,
     "info": 74
@@ -161,15 +161,15 @@
       "count": 1
     },
     {
-      "value": "#4a154b",
-      "count": 1
-    },
-    {
-      "value": "#e01e5a",
-      "count": 1
-    },
-    {
       "value": "#6c5fc7",
+      "count": 1
+    },
+    {
+      "value": "#9e8cfc",
+      "count": 1
+    },
+    {
+      "value": "#635bff",
       "count": 1
     }
   ],
@@ -210,7 +210,7 @@
   "worstFiles": [
     {
       "file": "web/src/features/ai-gateway/constants/gatewayMcpServerLogoColors.module.css",
-      "count": 25
+      "count": 23
     },
     {
       "file": "web/src/features/dashboard/components/HomeBannerCarouselView.module.css",
@@ -244,9 +244,9 @@
   "samples": [
     {
       "component": "Codeblock",
-      "location": "web/src/components/design-system/Codeblock/Codeblock.tsx:122",
+      "location": "web/src/components/design-system/Codeblock/Codeblock.pure.tsx:54",
       "entries": [
-        "fontSize: 0.75rem (line 318)"
+        "fontSize: 0.75rem (line 262)"
       ]
     },
     {
@@ -335,5 +335,5 @@
       ]
     }
   ],
-  "scanSeconds": 89
+  "scanSeconds": 135
 }
