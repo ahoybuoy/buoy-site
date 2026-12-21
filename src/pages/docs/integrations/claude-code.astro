@@ -2,107 +2,128 @@
 import DocsLayout from '../../../layouts/DocsLayout.astro'
 ---
 
-<DocsLayout title="Claude Code Hooks" description="Self-validating AI agents with Buoy">
+<DocsLayout title="Claude Code Hooks" description="Self-validating Claude Code sessions, including long-running and cloud runs">
   <h1>Claude Code Hooks</h1>
 
   <p>
-    Turn Claude Code into a self-validating agent. When Claude edits a UI component,
-    Buoy automatically checks for design drift and feeds corrections back, creating
-    a closed loop where the AI catches and fixes its own mistakes.
+    Turn Claude Code into a self-validating agent. When Claude edits a UI file,
+    Buoy checks it for design drift and hands the corrections back, so the agent
+    fixes its own mistakes before the pull request.
   </p>
 
   <h2>How It Works</h2>
 
   <p>
-    Claude Code supports <a href="https://docs.anthropic.com/en/docs/claude-code/hooks">hooks</a>, shell
-    commands that run at specific points in the AI's workflow. Buoy uses the <code>PostToolUse</code>
-    hook to validate files after Claude writes them:
+    Claude Code runs <a href="https://code.claude.com/docs/en/hooks">hooks</a> at
+    set points in a session. Buoy uses two of them:
   </p>
 
   <ol>
-    <li>Claude generates or edits a component file</li>
-    <li>The hook runs <code>buoy drift check</code> on the modified file</li>
-    <li>If drift is detected, feedback returns to Claude</li>
-    <li>Claude self-corrects without you asking</li>
+    <li><code>PostToolUse</code> checks the file Claude just wrote with Edit, Write, or MultiEdit</li>
+    <li>If that file drifted, the hook exits 2 and Claude reads the feedback on stderr</li>
+    <li>Claude replaces the literal with the token and continues</li>
+    <li>A <code>Stop</code> hook checks every changed UI file again when Claude is about to finish</li>
   </ol>
+
+  <p>
+    The edit hook covers the file Claude just saved. The stop hook covers the rest of a long
+    session: files a Bash command or a script wrote, and edits whose feedback was compacted
+    out of the context. See <a href="#long-running-cloud-sessions">Long-running and cloud sessions</a>.
+  </p>
 
   <h2>Quick Setup</h2>
 
-  <p>Install the Buoy plugin:</p>
+  <p>
+    <strong>Claude Code plugin.</strong> One install registers the
+    <a href="/docs/integrations/mcp">MCP server</a> (token lookup and drift checks Claude can call
+    while writing), the <code>PostToolUse</code> hook, a <code>design-tokens</code> skill, and a
+    <code>/buoy:buoy-check</code> command:
+  </p>
 
   <pre><code>/plugin marketplace add ahoybuoy/buoy
 /plugin install buoy@buoy</code></pre>
 
   <p>
-    It bundles the <a href="/docs/integrations/mcp">MCP server</a> (token lookup and drift checks Claude can call while
-    writing), the line-level <code>PostToolUse</code> hook, and a skill that tells Claude to look up tokens before writing
-    styles. Nothing to configure; the plugin's source is <a href="https://github.com/ahoybuoy/buoy-plugin">ahoybuoy/buoy-plugin</a>.
+    Nothing else to configure. The plugin source is
+    <a href="https://github.com/ahoybuoy/buoy-plugin">ahoybuoy/buoy-plugin</a>.
   </p>
 
-  <p>To commit the same setup into one repository for your whole team instead:</p>
+  <p>To commit the same setup into one repository for the whole team:</p>
 
   <pre><code>npx @buoy-design/cli mcp install claude</code></pre>
 
-  <p>The older hook-only setup still works:</p>
-
-  <pre><code>buoy dock hooks --claude</code></pre>
-
-  <p>This creates two files:</p>
+  <p>That writes two files. Existing servers and hooks in them are kept:</p>
 
   <ul>
-    <li><code>.claude/hooks/buoy-validate.js</code>: The validation script</li>
-    <li><code>.claude/settings.local.json</code>: Hook configuration</li>
+    <li><code>.mcp.json</code> registers the <code>buoy</code> MCP server (<code>npx -y @buoy-design/cli mcp serve</code> over stdio)</li>
+    <li><code>.claude/settings.json</code> adds a <code>PostToolUse</code> hook on <code>Edit|Write|MultiEdit</code> that runs <code>buoy mcp hook</code>. Pass <code>--no-hook</code> to skip it.</li>
   </ul>
+
+  <p>Commit both files so every session, including a cloud session, starts from the same setup.</p>
 
   <h2>What Gets Checked</h2>
 
-  <p>The hook validates these file types:</p>
+  <p>The hook checks these files:</p>
 
   <ul>
-    <li><code>.tsx</code>, <code>.jsx</code>: React components</li>
-    <li><code>.vue</code>: Vue components</li>
-    <li><code>.svelte</code>: Svelte components</li>
-    <li><code>.component.ts</code>, <code>.component.html</code>: Angular components</li>
+    <li><code>.tsx</code> and <code>.jsx</code></li>
+    <li><code>.vue</code> and <code>.svelte</code></li>
+    <li><code>.css</code> and <code>.scss</code></li>
+    <li><code>.html</code></li>
   </ul>
 
-  <p>It skips test files, stories, config files, and type definitions.</p>
+  <p>
+    Files under <code>node_modules</code>, <code>dist</code>, and framework build folders
+    (<code>.next</code>, <code>.nuxt</code>, <code>.svelte-kit</code>, <code>.output</code>) are skipped.
+    A file that is already on tokens produces no output. <code>PostToolUse</code> reports only the
+    lines the edit changed, so touching one line of an old file does not send Claude after every
+    literal already in it.
+  </p>
 
   <h2>Example Feedback</h2>
 
-  <p>When Claude writes a component with hardcoded values, it sees:</p>
+  <p>When the edit drifted, Claude sees this on stderr and the hook exits 2:</p>
 
-  <pre><code>⚠️ Design drift detected in Button.tsx:
+  <pre><code>Buoy: 2 design drift issues in src/components/Hero.css
+- src/components/Hero.css:2 Hardcoded color #1a2744 has a token: --color-navy -&gt; use var(--color-navy)
+- src/components/Hero.css:3 Hardcoded spacing 8px (no matching token)
+Replace the literal values with the tokens above, then continue.</code></pre>
 
-• hardcoded-value: Component "Button" has 3 hardcoded colors: #3b82f6, #ffffff, #1e40af
-
-• hardcoded-value: Component "Button" has 2 hardcoded size values: 8px, 16px
-
-Run `buoy show drift` for full details.</code></pre>
-
-  <p>Claude then fixes the issues automatically in its next edit.</p>
+  <p>
+    When none of the values has a token, the last line tells Claude to use the nearest token from
+    <code>list_design_tokens</code>, or to keep the value if it is deliberate.
+    A hook that cannot run (invalid <code>.buoy.yaml</code>, for example) exits 0 and logs
+    <code>Buoy hook skipped: …</code> to stderr, so a config problem does not stall the session.
+  </p>
 
   <h2>Manual Setup</h2>
 
-  <p>If you prefer to set up manually, create <code>.claude/settings.local.json</code>:</p>
+  <p>
+    The install command writes this <code>PostToolUse</code> entry into <code>.claude/settings.json</code>.
+    Add the <code>Stop</code> entry yourself when the session should check every changed UI file
+    before it finishes. <code>Stop</code> has no matcher; it runs every time Claude tries to end the turn.
+  </p>
 
   <pre><code>&#123;
   "hooks": &#123;
     "PostToolUse": [
       &#123;
-        "matcher": "Edit",
+        "matcher": "Edit|Write|MultiEdit",
         "hooks": [
           &#123;
             "type": "command",
-            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/buoy-validate.js\""
+            "command": "npx -y @buoy-design/cli mcp hook",
+            "timeout": 120
           &#125;
         ]
-      &#125;,
+      &#125;
+    ],
+    "Stop": [
       &#123;
-        "matcher": "Write",
         "hooks": [
           &#123;
             "type": "command",
-            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/buoy-validate.js\""
+            "command": "npx -y @buoy-design/cli mcp hook --stop --max-tries 3 --cloud-only"
           &#125;
         ]
       &#125;
@@ -110,74 +131,197 @@ Run `buoy show drift` for full details.</code></pre>
   &#125;
 &#125;</code></pre>
 
-  <p>Then copy the validation script from the <a href="https://github.com/ahoybuoy/buoy/blob/main/apps/cli/assets/hooks/buoy-validate.js">Buoy repository</a>.</p>
+  <p>
+    Severity and ignore rules come from <a href="/docs/configuration"><code>.buoy.yaml</code></a>.
+    The hook reports whatever that file still flags.
+  </p>
 
-  <h2>Configuration</h2>
+  <h2 id="long-running-cloud-sessions">Long-running &amp; cloud sessions</h2>
 
-  <h3>Adjusting Severity</h3>
+  <p>
+    A prompt that says "run the checks before you stop" is gone after a context compaction, and a
+    cloud session keeps going with the laptop closed.
+    <a href="https://claude.dev/blog/rethinking-claude-code-best-practices/">Claude Code's guidance for long-running sessions</a>
+    puts the checks that have to run in a hook. Pair the edit hook with a stop hook so the turn
+    cannot finish while changed UI files are still off the design system.
+  </p>
 
-  <p>By default, all drift types trigger feedback. To only report critical issues, modify the hook script's <code>buoy drift check</code> call:</p>
+  <h3>Stop hooks</h3>
 
-  <pre><code>npx ahoybuoy drift check --format json --fail-on critical</code></pre>
+  <p>
+    <code>buoy mcp hook --stop</code> scans every changed UI file, including files written by Bash
+    or a script and files whose earlier <code>PostToolUse</code> feedback was compacted away.
+    Register it on <code>Stop</code> next to the edit hook:
+  </p>
 
-  <h3>Quiet Mode</h3>
+  <pre><code>npx -y @buoy-design/cli mcp hook --stop --max-tries 3 --cloud-only</code></pre>
 
-  <p>To reduce noise, use the <code>--quiet</code> flag:</p>
-
-  <pre><code>npx ahoybuoy drift check --format json --quiet</code></pre>
-
-  <h2>Combining with Other Hooks</h2>
-
-  <p>The Buoy hook works alongside other Claude Code hooks. For example, you might have:</p>
+  <p>On drift the command does three things at once:</p>
 
   <ul>
-    <li><code>SessionStart</code>: Load design system context</li>
-    <li><code>PostToolUse</code>: Buoy validation (this hook)</li>
-    <li><code>PreToolUse</code>: Custom approval workflows</li>
+    <li>Exits <code>2</code>, which tells Claude Code to keep the turn going</li>
+    <li>Writes the drift feedback on stderr, which Claude reads as the reason to continue</li>
+    <li>Writes a non-empty line on stdout, so a feedback line that mentions a missing file is still a block</li>
   </ul>
+
+  <p>
+    Claude Code treats exit 2 as a missing script when stdout is empty and stderr contains
+    "No such file" or "can't open". Drift feedback can include those words. The stdout line
+    keeps the block in force. Any other exit code is a broken hook: Claude Code shows an error
+    and lets the turn end, so a failing check has to come back as exit 2.
+  </p>
+
+  <p>
+    <code>--max-tries 3</code> caps the retries. Once the hook has blocked three stops and the
+    drift is still there, the next run exits <code>0</code> and prints JSON like this on stdout:
+  </p>
+
+  <pre><code>&#123;
+  "systemMessage": "Buoy: design drift is still present after 3 tries. The session can stop; CI will catch what remains."
+&#125;</code></pre>
+
+  <p>
+    Exit 0 lets Claude stop. Claude Code shows <code>systemMessage</code> to the person watching
+    the session and ends the turn, so a check that cannot pass does not keep a cloud session running.
+    Run the same check once more in CI before merge. A check that got past the cap can still be wrong.
+  </p>
+
+  <p>
+    <code>--cloud-only</code> runs that scan only when <code>CLAUDE_CODE_REMOTE</code> is <code>true</code>,
+    which Claude Code sets in a cloud session. On a laptop the command exits 0 and the turn ends.
+    <code>PostToolUse</code> still checks each edit locally. Hooks run outside the sandbox, so the
+    full end-of-turn scan belongs on the cloud machine, where the session has a fresh clone and
+    nothing from your laptop. A one-repo <code>claude --cloud</code> session loads this
+    <code>.claude/settings.json</code>. A project thread in the cloud does not, so CI and
+    <code>CODEOWNERS</code> still have to hold there.
+  </p>
+
+  <h3><code>scripts/check.sh</code></h3>
+
+  <p>
+    Teams that already end the turn with a unified <code>scripts/check.sh</code> can run Buoy
+    from that same stop hook, ahead of the script. Buoy's exit code becomes the hook's exit code
+    when UI files drifted. The echo on the script's failure path leaves stdout non-empty, for the
+    same reason as the drift block:
+  </p>
+
+  <pre><code># .claude/hooks/on-stop.sh
+npx -y @buoy-design/cli mcp hook --stop --max-tries 3 --cloud-only || exit $?
+bash "$CLAUDE_PROJECT_DIR/scripts/check.sh" &gt;&amp;2 || &#123; echo "scripts/check.sh failed"; exit 2; &#125;</code></pre>
+
+  <p>
+    Drop <code>--cloud-only</code> when the end-of-turn drift scan should run on a laptop too.
+    Keep <code>scripts/check.sh</code> fast. A hook is cancelled after ten minutes, and then
+    Claude can stop. Leave slow checks to CI.
+  </p>
+
+  <h3>Protecting design-system config</h3>
+
+  <p>
+    An autonomous session can make CI pass by weakening the check: broadening
+    <code>drift.ignore</code>, editing <code>buoy.config.*</code>, or rewriting the hook.
+    A deny rule is evaluated before auto mode, and it still applies after a compaction.
+    Add these to <code>permissions.deny</code> in the committed <code>.claude/settings.json</code>
+    (start Claude Code from the repo root; a session started in a subfolder does not load this file):
+  </p>
+
+  <pre><code>&#123;
+  "permissions": &#123;
+    "deny": [
+      "Edit(/.buoy.yaml)",
+      "Edit(/buoy.config.*)",
+      "Edit(/.claude/hooks/**)",
+      "Edit(/.claude/settings.json)"
+    ]
+  &#125;
+&#125;</code></pre>
+
+  <p>
+    <code>Edit</code> also covers Write on these paths. The leading slash anchors the pattern at
+    the project. The settings file is on the list because it holds the hooks and these rules.
+    A Bash one-liner that names the file is blocked too. A script that opens the file itself can
+    still write it, so require a code owner on the same paths. <code>CODEOWNERS</code> blocks the
+    merge once branch protection requires that review:
+  </p>
+
+  <pre><code># .github/CODEOWNERS
+/.buoy.yaml              @your-org/design-system
+/buoy.config.*           @your-org/design-system
+/.claude/hooks/          @your-org/design-system
+/.claude/settings.json   @your-org/design-system</code></pre>
+
+  <p>
+    Put <code>REVIEW.md</code> on that list too. The agent that wrote the code should not be the
+    one who decides the review can ignore drift.
+  </p>
+
+  <h3>Pairing with <code>REVIEW.md</code></h3>
+
+  <p>
+    Claude Code PR Review reads a root <code>REVIEW.md</code> from the default branch, so a pull
+    request cannot change its own rules. Tell it to skip the design-token and drift findings Buoy
+    already enforces in the hooks and in CI, and spend the review on behavior:
+  </p>
+
+  <pre><code># REVIEW.md
+
+# Review instructions
+
+Skip design-token and design-drift findings. Buoy already enforces those
+deterministically in CI and in the Claude Code hooks (`buoy mcp hook` and
+`buoy mcp hook --stop`). Do not re-report hardcoded colors, spacing, type,
+or radius.
+
+A claim about behavior needs a file and a line as evidence.
+Style and naming are a Nit. Report five of those at most.</code></pre>
+
+  <p>
+    Merge that file before you rely on it, and protect the default branch. A rule that makes the
+    review less strict, including this skip and the nit cap, applies only while that branch is
+    protected. Code Review and <code>/code-review</code> both read it. The GitHub Action reviewer does not.
+  </p>
 
   <h2>Troubleshooting</h2>
 
   <h3>Hook Not Running</h3>
 
-  <p>Verify the hook is configured:</p>
+  <p>Confirm the committed settings, from the repo root:</p>
 
-  <pre><code>cat .claude/settings.local.json | jq '.hooks'</code></pre>
+  <pre><code>jq '.hooks' .claude/settings.json</code></pre>
+
+  <p>
+    <code>/hooks</code> in Claude Code lists what the session loaded. A cloud session uses the
+    settings on the branch it started from.
+  </p>
 
   <h3>No Feedback Appearing</h3>
 
-  <p>Test the hook manually:</p>
+  <p>Run the edit hook against one file:</p>
 
-  <pre><code>echo '&#123;"tool_name":"Write","tool_input":&#123;"file_path":"src/Button.tsx"&#125;,"cwd":"'$(pwd)'"&#125;' | node .claude/hooks/buoy-validate.js</code></pre>
+  <pre><code>echo '&#123;"tool_name":"Write","tool_input":&#123;"file_path":"src/Button.tsx"&#125;&#125;' | npx -y @buoy-design/cli mcp hook</code></pre>
 
-  <h3>Permission Errors</h3>
+  <p>Exit 0 and no output means that file has no drift on the lines it changed. To exercise the stop hook the way a cloud session does:</p>
 
-  <p>Ensure the script is executable:</p>
+  <pre><code>CLAUDE_CODE_REMOTE=true npx -y @buoy-design/cli mcp hook --stop --max-tries 3 --cloud-only</code></pre>
 
-  <pre><code>chmod +x .claude/hooks/buoy-validate.js</code></pre>
+  <h3>Stop Hook Lets the Turn End</h3>
 
-  <h2>How the Script Works</h2>
-
-  <p>The validation script:</p>
-
-  <ol>
-    <li>Receives JSON from Claude Code via stdin with the modified file path</li>
-    <li>Checks if it's a UI component file (by extension)</li>
-    <li>Runs <code>buoy drift check --format json</code></li>
-    <li>Filters results to only the modified file</li>
-    <li>Returns structured feedback via <code>hookSpecificOutput.additionalContext</code></li>
-  </ol>
-
-  <p>The script always exits with code 0. It provides feedback without blocking Claude's workflow.</p>
+  <p>
+    Exit 2 with an empty stdout is ignored when stderr mentions a missing file. Confirm the
+    command prints a line on stdout as well as the feedback on stderr. After three tries the
+    command exits 0 on purpose. The <code>systemMessage</code> in the transcript is that cap,
+    and the remaining drift belongs to CI.
+  </p>
 
   <h2>Related</h2>
 
   <ul>
-    <li><a href="/docs/integrations/mcp">MCP Server</a>: Tokens and drift checks inside the agent loop</li>
-    <li><a href="/docs/integrations/tastelab">Use Buoy with TasteLab</a>: Pick a direction before the agent writes production code</li>
-    <li><a href="/docs/cli/drift">buoy drift check</a>: The command that powers the hook</li>
-    <li><a href="/docs/cli/dock">buoy dock</a>: Project setup including hooks</li>
-    <li><a href="/docs/features/ai-guardrails">AI Guardrails</a>: Broader AI integration strategy</li>
-    <li><a href="/docs/integrations/github-actions">GitHub App</a>: CI/CD integration</li>
+    <li><a href="/docs/integrations/mcp">MCP Server</a>: tokens and drift checks inside the agent loop</li>
+    <li><a href="/docs/integrations/tastelab">Use Buoy with TasteLab</a>: pick a direction before the agent writes production code</li>
+    <li><a href="/docs/cli/drift">buoy drift check</a>: the same analysis from the command line</li>
+    <li><a href="/docs/configuration">Configuration</a>: severity and ignore rules in .buoy.yaml</li>
+    <li><a href="/docs/features/ai-guardrails">AI Guardrails</a>: the broader strategy</li>
+    <li><a href="/docs/integrations/github-actions">GitHub App</a>: the same checks on the pull request</li>
+    <li><a href="https://code.claude.com/docs/en/hooks">Claude Code hooks</a>: exit codes, Stop, and stdout</li>
   </ul>
 </DocsLayout>

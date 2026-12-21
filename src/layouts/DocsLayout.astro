@@ -136,12 +136,12 @@ const paintLine = (line: string) => {
   out = out.replace(/^(\s*-?\s*)([A-Za-z_][\w.-]*)(:)(\s|$)/, '$1<span class="ui-t-info">$2</span>$3$4')
   return out
 }
-const CMD = /^(npx|npm|pnpm|yarn|buoy|git|claude|cat|echo|chmod|node|curl|\/plugin)\b/
+const CMD = /^(?:[A-Z_][A-Z0-9_]*=\S*\s+)*(npx|npm|pnpm|yarn|buoy|git|claude|cat|echo|chmod|node|curl|jq|\/plugin)\b/
 html = html.replace(/<pre(?:\s+data-astro-[\w-]+="[^"]*")*><code(?:\s+data-astro-[\w-]+="[^"]*")*>([\s\S]*?)<\/code><\/pre>/g, (_m, body: string) => {
   let lines = body.replace(/\n+$/, '').split('\n')
   // A first line like "# .buoy.yaml" becomes the file title bar
   let file = ''
-  const fm = lines[0].match(/^#\s+(\.?[\w./-]+\.(?:ya?ml|json|js|ts|sh|md)|\.husky\/[\w-]+|\.[\w-]+rc)\s*$/)
+  const fm = lines[0].match(/^#\s+(\.?[\w./-]+\.(?:ya?ml|json|js|ts|sh|md)|\.husky\/[\w-]+|\.[\w-]+rc|\.github\/CODEOWNERS)\s*$/)
   if (fm && lines.length > 1) { file = fm[1]; lines = lines.slice(1); while (lines[0] === '') lines.shift() }
   const isCmds = lines.every((l) => !l.trim() || /^#/.test(l.trim()) || CMD.test(l.trim()))
   const painted = lines.map((l) => (isCmds && CMD.test(l.trim()) ? `<span class="ui-t-prompt">$</span> <span class="ui-t-hi">${l}</span>` : paintLine(l))).join('\n')
