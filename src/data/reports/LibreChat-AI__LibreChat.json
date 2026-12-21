@@ -3,18 +3,18 @@
   "owner": "LibreChat-AI",
   "name": "LibreChat",
   "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-  "stars": 48315,
+  "stars": 48399,
   "homepage": "https://librechat.ai/",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "b3701195f68d16235f869d5ad83e0fd2b5adffb7",
-  "generatedAt": "2026-12-17T14:05:03.803Z",
+  "commit": "f445c04b73675af84b80c66b4fa9c62a919620a8",
+  "generatedAt": "2026-12-20T13:06:04.894Z",
   "cliVersion": "0.8.27",
-  "score": 82,
+  "score": 80,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 42,
+      "score": 40,
       "max": 60
     },
     "tokenHealth": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 165,
+    "hardcodedValueCount": 204,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 166,
+    "totalDriftCount": 205,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -47,14 +47,18 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 10,
+    "highDensityFileCount": 12,
     "vendoredDriftCount": 0,
+    "topHardcodedColor": {
+      "value": "#b3a394",
+      "count": 6
+    },
     "worstFile": {
       "path": "packages/client/src/theme/prose.css",
       "issueCount": 91
     },
     "uniqueSpacingValues": 3,
-    "componentCount": 1816,
+    "componentCount": 2018,
     "tokenCount": 607,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -67,13 +71,13 @@
     ]
   },
   "suggestions": [
-    "165 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/client/src/theme/prose.css (91 issues)"
+    "204 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/client/src/theme/prose.css (91 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 18,
-      "action": "Replace the hardcoded values in 161 of the 165 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "points": 20,
+      "action": "Replace the hardcoded values in 199 of the 204 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -100,17 +104,50 @@
     ]
   },
   "driftSummary": {
-    "total": 35,
-    "hardcodedValues": 165,
+    "total": 37,
+    "hardcodedValues": 204,
     "critical": 0,
-    "warning": 7,
+    "warning": 9,
     "info": 28
   },
   "driftByType": {
-    "hardcoded-value": 34,
+    "hardcoded-value": 36,
     "repeated-pattern": 1
   },
-  "topColors": [],
+  "topColors": [
+    {
+      "value": "#b3a394",
+      "count": 6
+    },
+    {
+      "value": "#7b2d43",
+      "count": 3
+    },
+    {
+      "value": "#f7efe6",
+      "count": 2
+    },
+    {
+      "value": "#2b2522",
+      "count": 2
+    },
+    {
+      "value": "#e9e6df",
+      "count": 1
+    },
+    {
+      "value": "#3b2f2a",
+      "count": 1
+    },
+    {
+      "value": "#1d1a17",
+      "count": 1
+    },
+    {
+      "value": "#e6dccf",
+      "count": 1
+    }
+  ],
   "topSpacing": [
     {
       "value": "2em",
@@ -151,8 +188,16 @@
       "count": 91
     },
     {
+      "file": "packages/chat/workbench/host.css",
+      "count": 30
+    },
+    {
       "file": "client/src/style.css",
       "count": 15
+    },
+    {
+      "file": "client/src/exhibit/reader/reader.css",
+      "count": 9
     },
     {
       "file": "packages/client/src/theme/fonts.css",
@@ -169,14 +214,6 @@
     {
       "file": "packages/client/src/components/Dropdown.css",
       "count": 4
-    },
-    {
-      "file": "packages/client/src/theme/syntax.css",
-      "count": 4
-    },
-    {
-      "file": "client/src/components/Nav/ShortcutRecorder.tsx",
-      "count": 3
     }
   ],
   "samples": [
@@ -206,7 +243,7 @@
       "component": "Feedback",
       "location": "packages/chat/src/components/messages/Feedback.tsx:134",
       "entries": [
-        "size: 1.1875rem (line 211)"
+        "size: 1.1875rem (line 212)"
       ]
     },
     {
@@ -271,5 +308,5 @@
       ]
     }
   ],
-  "scanSeconds": 49
+  "scanSeconds": 40
 }

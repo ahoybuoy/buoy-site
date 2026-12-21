@@ -27,6 +27,7 @@ const plans = [
     ctaHref: 'https://github.com/ahoybuoy/buoy',
     external: true,
     variant: 'secondary',
+    footnoteHtml: 'I\'ll install Buoy on your repo, run the first drift report with you, and fix the first findings. <a href="/support?subject=setup#support-form" class="ui-link">Ask me to set it up</a>.',
   },
   {
     name: 'GitHub App',
@@ -175,6 +176,7 @@ import MarkPattern from '../components/MarkPattern.astro'
                 {plan.features.map((feature) => <li>{feature}</li>)}
               </ul>
               {plan.after && <p class="pr-after">{plan.after}</p>}
+              {'footnoteHtml' in plan && plan.footnoteHtml && <p class="pr-after" set:html={plan.footnoteHtml} />}
               <div class="pr-cta">
                 <Button
                   href={plan.ctaHref}

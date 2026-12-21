@@ -3,18 +3,18 @@
   "owner": "actualbudget",
   "name": "actual",
   "description": "A local-first personal finance app",
-  "stars": 30904,
+  "stars": 30943,
   "homepage": "https://actualbudget.org",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "7795854fa1e68c2faccd3918625b5e0e6247b54d",
-  "generatedAt": "2026-12-17T14:08:20.221Z",
+  "commit": "0043230df10f881d77e3c3b8a2042e7ad7a9254b",
+  "generatedAt": "2026-12-20T13:08:42.785Z",
   "cliVersion": "0.8.27",
-  "score": 81,
-  "tier": "Great",
+  "score": 79,
+  "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 41,
+      "score": 39,
       "max": 60
     },
     "tokenHealth": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 133,
+    "hardcodedValueCount": 142,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 133,
+    "totalDriftCount": 142,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -57,8 +57,8 @@
       "path": "packages/docs/src/pages/index.module.css",
       "issueCount": 29
     },
-    "uniqueSpacingValues": 30,
-    "componentCount": 1382,
+    "uniqueSpacingValues": 29,
+    "componentCount": 1384,
     "tokenCount": 26,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
@@ -68,14 +68,14 @@
     ]
   },
   "suggestions": [
-    "133 hardcoded values to extract. Focus on packages/docs/src/pages/index.module.css (29 issues)",
-    "30 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
+    "142 hardcoded values to extract. Focus on packages/docs/src/pages/index.module.css (29 issues)",
+    "29 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 19,
-      "action": "Replace the hardcoded values in 130 of the 133 findings with tokens or scale steps"
+      "points": 21,
+      "action": "Replace the hardcoded values in 139 of the 142 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -109,10 +109,10 @@
   },
   "driftSummary": {
     "total": 60,
-    "hardcodedValues": 133,
+    "hardcodedValues": 142,
     "critical": 0,
-    "warning": 9,
-    "info": 51
+    "warning": 10,
+    "info": 50
   },
   "driftByType": {
     "hardcoded-value": 60
@@ -161,16 +161,12 @@
       "count": 8
     },
     {
-      "value": "1rem",
+      "value": "12px",
       "count": 7
     },
     {
       "value": "0.5rem",
-      "count": 7
-    },
-    {
-      "value": "12px",
-      "count": 7
+      "count": 6
     },
     {
       "value": "0.9em",
@@ -181,6 +177,10 @@
       "count": 6
     },
     {
+      "value": "1rem",
+      "count": 5
+    },
+    {
       "value": "8px",
       "count": 4
     }
@@ -189,6 +189,10 @@
     {
       "file": "packages/docs/src/pages/index.module.css",
       "count": 29
+    },
+    {
+      "file": "packages/docs/src/components/DesktopDownloads.module.css",
+      "count": 13
     },
     {
       "file": "packages/docs/src/css/custom.css",
@@ -209,10 +213,6 @@
     {
       "file": "packages/docs/src/components/Button.module.css",
       "count": 5
-    },
-    {
-      "file": "packages/docs/src/components/DownloadCard.tsx",
-      "count": 4
     },
     {
       "file": "packages/desktop-client/src/components/budget/MonthPicker.tsx",
@@ -247,15 +247,6 @@
       "location": "packages/desktop-client/src/components/Notifications.tsx:91",
       "entries": [
         "backgroundColor: rgba(0, 0, 0, .05) (line 337)"
-      ]
-    },
-    {
-      "component": "DownloadCard",
-      "location": "packages/docs/src/components/DownloadCard.tsx:14",
-      "entries": [
-        "padding: 1.5rem (line 19)",
-        "marginBottom: 1rem (line 30)",
-        "marginBottom: 1rem (line 35)"
       ]
     },
     {
@@ -311,7 +302,14 @@
         "paddingLeft: 10px (line 111)",
         "paddingLeft: 10px (line 151)"
       ]
+    },
+    {
+      "component": "BankSync",
+      "location": "packages/desktop-client/src/components/banksync/index.tsx:25",
+      "entries": [
+        "fontSize: 1.1rem (line 96)"
+      ]
     }
   ],
-  "scanSeconds": 23
+  "scanSeconds": 19
 }

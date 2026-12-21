@@ -3,12 +3,12 @@
   "owner": "excalidraw",
   "name": "excalidraw",
   "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-  "stars": 137579,
+  "stars": 137715,
   "homepage": "https://excalidraw.com",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "0d0121807d4ba7ec50b87f70f2cfcb9dc8817a91",
-  "generatedAt": "2026-12-17T13:49:56.670Z",
+  "commit": "9743fa54f920249a594305c9306e8204b6dbeaf7",
+  "generatedAt": "2026-12-20T12:54:31.258Z",
   "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 612,
+    "hardcodedValueCount": 639,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 612,
+    "totalDriftCount": 639,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,18 +47,18 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 60,
+    "highDensityFileCount": 62,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#fff",
-      "count": 22
+      "count": 23
     },
     "worstFile": {
       "path": "packages/excalidraw/components/TTDDialog/TTDDialog.scss",
       "issueCount": 59
     },
-    "uniqueSpacingValues": 13,
-    "componentCount": 443,
+    "uniqueSpacingValues": 14,
+    "componentCount": 451,
     "tokenCount": 125,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
@@ -69,13 +69,13 @@
     ]
   },
   "suggestions": [
-    "612 hardcoded values across your components — high density. Most common: #fff (22×). You already define 125 tokens: use them where the value matches and add tokens for the rest"
+    "639 hardcoded values across your components — high density. Most common: #fff (23×). You already define 125 tokens: use them where the value matches and add tokens for the rest"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 611 of the 612 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 638 of the 639 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -130,19 +130,19 @@
     ]
   },
   "driftSummary": {
-    "total": 84,
-    "hardcodedValues": 612,
+    "total": 87,
+    "hardcodedValues": 639,
     "critical": 0,
-    "warning": 47,
-    "info": 37
+    "warning": 48,
+    "info": 39
   },
   "driftByType": {
-    "hardcoded-value": 84
+    "hardcoded-value": 87
   },
   "topColors": [
     {
       "value": "#fff",
-      "count": 22
+      "count": 23
     },
     {
       "value": "#000",
@@ -176,7 +176,7 @@
   "topSpacing": [
     {
       "value": "0.5rem",
-      "count": 72
+      "count": 77
     },
     {
       "value": "0.25rem",
@@ -188,29 +188,33 @@
     },
     {
       "value": "0.75rem",
-      "count": 28
+      "count": 29
     },
     {
       "value": "2rem",
-      "count": 12
+      "count": 13
     },
     {
       "value": "1.5rem",
       "count": 12
     },
     {
-      "value": "2.5rem",
-      "count": 8
+      "value": "0.625rem",
+      "count": 11
     },
     {
-      "value": "1em",
-      "count": 7
+      "value": "0.375rem",
+      "count": 9
     }
   ],
   "worstFiles": [
     {
       "file": "packages/excalidraw/components/TTDDialog/TTDDialog.scss",
       "count": 59
+    },
+    {
+      "file": "packages/excalidraw/components/ImageExportDialog.scss",
+      "count": 38
     },
     {
       "file": "packages/excalidraw/css/styles.scss",
@@ -229,10 +233,6 @@
       "count": 22
     },
     {
-      "file": "packages/excalidraw/components/ImageExportDialog.scss",
-      "count": 18
-    },
-    {
       "file": "packages/excalidraw/components/LibraryMenuItems.scss",
       "count": 18
     },
@@ -242,6 +242,13 @@
     }
   ],
   "samples": [
+    {
+      "component": "ImageExportModal",
+      "location": "packages/excalidraw/components/ImageExportDialog.tsx:128",
+      "entries": [
+        "size: 1.75rem (line 502)"
+      ]
+    },
     {
       "component": "LibraryMenuContent",
       "location": "packages/excalidraw/components/LibraryMenu.tsx:62",
@@ -323,14 +330,7 @@
       "entries": [
         "marginLeft: 6px (line 999)"
       ]
-    },
-    {
-      "component": "TTDDialogOutput",
-      "location": "packages/excalidraw/components/TTDDialog/TTDDialogOutput.tsx:30",
-      "entries": [
-        "size: 2rem (line 166)"
-      ]
     }
   ],
-  "scanSeconds": 11
+  "scanSeconds": 9
 }

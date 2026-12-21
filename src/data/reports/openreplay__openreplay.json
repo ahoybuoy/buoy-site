@@ -3,12 +3,12 @@
   "owner": "openreplay",
   "name": "openreplay",
   "description": "Session replay, cobrowsing and product analytics you can self-host. Best for reproducing issues and iterating on your product.",
-  "stars": 13302,
+  "stars": 13317,
   "homepage": "https://openreplay.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "fa4b307de33a83270e355d49e87b8de44e39f8ee",
-  "generatedAt": "2026-12-17T14:26:51.059Z",
+  "commit": "de09763d640211281af1f432bdc4d792f085e05c",
+  "generatedAt": "2026-12-20T13:22:58.984Z",
   "cliVersion": "0.8.27",
   "score": 40,
   "tier": "OK",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 1546,
+    "hardcodedValueCount": 963,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 1546,
+    "totalDriftCount": 963,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,289 +47,294 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 139,
+    "highDensityFileCount": 43,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "rgba(0, 0, 0, 0.1)",
-      "count": 15
+      "value": "#FCC100",
+      "count": 7
     },
     "worstFile": {
-      "path": "frontend/app/assets/marvel-device.module.css",
-      "issueCount": 112
+      "path": "frontend/app/components/Audits/report/report.css",
+      "issueCount": 244
     },
-    "uniqueSpacingValues": 15,
-    "componentCount": 1650,
-    "tokenCount": 39,
+    "uniqueSpacingValues": 2,
+    "componentCount": 1266,
+    "tokenCount": 354,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "notedCount": 26,
+    "notedCount": 33,
     "detectedFrameworkNames": [
       "tailwind"
     ]
   },
   "suggestions": [
-    "1546 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on frontend/app/assets/marvel-device.module.css (112 issues)"
+    "963 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on frontend/app/components/Audits/report/report.css (244 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 1542 of the 1546 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 960 of the 963 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 26,
+    "count": 33,
     "byKind": {
-      "optical-nudge": 25,
-      "known-debt": 1
+      "optical-nudge": 33
     },
     "samples": [
-      {
-        "file": "frontend/app/components/shared/Filters/FilterValueDropdown/FilterValueDropdown.module.css",
-        "line": 9,
-        "value": "3",
-        "kind": "known-debt",
-        "reason": "z-index: 3; TODO this has to be fixed in clickmaps @Nikita"
-      },
-      {
-        "file": "frontend/app/components/ui/Avatar/Avatar.jsx",
-        "line": 37,
-        "value": "3px",
-        "kind": "optical-nudge",
-        "reason": "marginRight: 3px is a 2-3px optical adjustment"
-      },
-      {
-        "file": "frontend/app/components/ui/TimelinePointer/TimelinePointer.jsx",
-        "line": 14,
-        "value": "3px",
-        "kind": "optical-nudge",
-        "reason": "top: 3px is a 2-3px optical adjustment"
-      },
-      {
-        "file": "frontend/app/components/SmartAlerts/shared/AiSummary.tsx",
-        "line": 19,
-        "value": "mt-[3px]",
-        "kind": "optical-nudge",
-        "reason": "mt-[3px] is a 2-3px optical adjustment"
-      },
-      {
-        "file": "frontend/app/components/shared/Filters/FilterItem/FilterItem.tsx",
-        "line": 248,
-        "value": "mt-[2px]",
-        "kind": "optical-nudge",
-        "reason": "mt-[2px] is a 2-3px optical adjustment"
-      },
       {
         "file": "frontend/app/assets/marvel-device.module.css",
         "line": 1,
         "value": "-2px",
         "kind": "optical-nudge",
         "reason": "margin-top: -2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/app/components/Audits/report/report.css",
+        "line": 402,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "margin-bottom: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/app/components/Audits/report/report.css",
+        "line": 1405,
+        "value": "3px",
+        "kind": "optical-nudge",
+        "reason": "margin-top: 3px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/app/components/Client/SmartTests/components/drawers/run-drawer.css",
+        "line": 145,
+        "value": "3px",
+        "kind": "optical-nudge",
+        "reason": "margin-top: 3px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/app/components/Client/SmartTests/components/drawers/run-drawer.css",
+        "line": 353,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "margin-bottom: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "frontend/app/components/Client/SmartTests/components/environments.css",
+        "line": 30,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "margin-top: 2px is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 273,
-    "hardcodedValues": 1546,
+    "total": 91,
+    "hardcodedValues": 963,
     "critical": 0,
-    "warning": 146,
-    "info": 127
+    "warning": 71,
+    "info": 20
   },
   "driftByType": {
-    "hardcoded-value": 273
+    "hardcoded-value": 91
   },
   "topColors": [
-    {
-      "value": "rgba(0,0,0,0.1)",
-      "count": 14
-    },
-    {
-      "value": "#394EFF",
-      "count": 11
-    },
-    {
-      "value": "#CC0000",
-      "count": 9
-    },
-    {
-      "value": "#f6f6f6",
-      "count": 9
-    },
-    {
-      "value": "#394eff",
-      "count": 8
-    },
-    {
-      "value": "#f5f5f5",
-      "count": 7
-    },
     {
       "value": "#FCC100",
       "count": 7
     },
     {
-      "value": "rgba(204, 0, 0, 0.1)",
+      "value": "#394eff",
       "count": 6
+    },
+    {
+      "value": "#fff",
+      "count": 5
+    },
+    {
+      "value": "#394EFF",
+      "count": 4
+    },
+    {
+      "value": "rgba(57, 78, 255, 0.06)",
+      "count": 4
+    },
+    {
+      "value": "#aaa",
+      "count": 3
+    },
+    {
+      "value": "#ddd",
+      "count": 3
+    },
+    {
+      "value": "#f5f5f5",
+      "count": 3
     }
   ],
   "topSpacing": [
     {
-      "value": "10px",
-      "count": 99
-    },
-    {
-      "value": "5px",
-      "count": 43
-    },
-    {
-      "value": "20px",
-      "count": 42
-    },
-    {
-      "value": "15px",
-      "count": 26
-    },
-    {
-      "value": "4px",
-      "count": 21
+      "value": "2px",
+      "count": 45
     },
     {
       "value": "8px",
-      "count": 17
+      "count": 38
+    },
+    {
+      "value": "10px",
+      "count": 31
     },
     {
       "value": "6px",
-      "count": 17
+      "count": 24
+    },
+    {
+      "value": "4px",
+      "count": 23
+    },
+    {
+      "value": "12px",
+      "count": 21
     },
     {
       "value": "16px",
+      "count": 20
+    },
+    {
+      "value": "24px",
       "count": 14
     }
   ],
   "worstFiles": [
+    {
+      "file": "frontend/app/components/Audits/report/report.css",
+      "count": 244
+    },
     {
       "file": "frontend/app/assets/marvel-device.module.css",
       "count": 112
     },
     {
       "file": "mcp_app/src/styles/charts.css",
-      "count": 85
+      "count": 92
     },
     {
       "file": "mcp_app/src/styles/replay.css",
-      "count": 63
+      "count": 68
     },
     {
-      "file": "frontend/app/styles/general.css",
-      "count": 43
+      "file": "frontend/app/ui/styles/fonts.css",
+      "count": 45
     },
     {
       "file": "spot/entrypoints/content/style.css",
       "count": 42
     },
     {
-      "file": "frontend/app/styles/main.css",
-      "count": 35
-    },
-    {
       "file": "mcp_app/src/styles/session-list.css",
-      "count": 33
+      "count": 34
     },
     {
-      "file": "frontend/app/styles/semantic.css",
-      "count": 31
+      "file": "frontend/app/components/Dashboard/charts.css",
+      "count": 30
     }
   ],
   "samples": [
     {
-      "component": "Layout",
-      "location": "frontend/app/layout/Layout.tsx:20",
-      "entries": [
-        "padding: 20px (line 98)"
-      ]
-    },
-    {
-      "component": "AlertForm",
-      "location": "frontend/app/components/Alerts/AlertForm.tsx:65",
-      "entries": [
-        "fontSize: 18px (line 138)",
-        "padding: 10px (line 138)",
-        "marginRight: 31px (line 249)"
-      ]
-    },
-    {
-      "component": "HighlightPlayer",
-      "location": "frontend/app/components/Highlights/HighlightPlayer.tsx:15",
-      "entries": [
-        "background: rgba(0,0,0, 0.15) (line 54)"
-      ]
-    },
-    {
-      "component": "ModalOverlay",
-      "location": "frontend/app/components/Modal/ModalOverlay.tsx:5",
-      "entries": [
-        "background: rgba(0,0,0,0.5) (line 16)"
-      ]
-    },
-    {
-      "component": "WarnBadge",
-      "location": "frontend/app/components/Session_/WarnBadge.tsx:59",
-      "entries": [
-        "color: #000000 (line 213)"
-      ]
-    },
-    {
-      "component": "RequestingWindow",
-      "location": "frontend/app/components/Assist/RequestingWindow/RequestingWindow.tsx:56",
-      "entries": [
-        "background: rgba(0,0,0, 0.30) (line 79)"
-      ]
-    },
-    {
-      "component": "Row",
-      "location": "frontend/app/components/AssistStats/components/Table.tsx:159",
-      "entries": [
-        "color: #8C8C8C (line 197)",
-        "color: #8C8C8C (line 211)"
-      ]
-    },
-    {
       "component": "EChartsSunburst",
-      "location": "frontend/app/components/Charts/SunburstChart/Sunburst.tsx:20",
+      "location": "frontend/app/components/Charts/SunburstChart/Sunburst.tsx:22",
       "entries": [
-        "gap: 0.5rem (line 121)"
+        "gap: 0.5rem (line 124)"
       ]
     },
     {
-      "component": "AddCardSelectionModal",
-      "location": "frontend/app/components/Dashboard/components/AddCardSelectionModal.tsx:15",
+      "component": "Overlay",
+      "location": "frontend/app/components/Session_/Player/Overlay.tsx:93",
       "entries": [
-        "color: #394EFF (line 50)",
-        "color: #394EFF (line 60)"
+        "background: rgba(0,0,0, 0.4) (line 171)"
       ]
     },
     {
-      "component": "AddCardSelectionModal",
-      "location": "frontend/app/components/Dashboard/components/AddCardSelectionModal.tsx:15",
+      "component": "StateEvent",
+      "location": "frontend/app/components/Session_/Storage/ReduxViewer.tsx:80",
       "entries": [
-        "fontSize: 24px (line 50)",
-        "fontSize: 24px (line 60)"
+        "paddingLeft: 3.7rem (line 116)"
       ]
     },
     {
-      "component": "FunnelItem",
-      "location": "frontend/app/components/Funnels/FunnelItem/FunnelItem.tsx:8",
+      "component": "DraggableMarkers",
+      "location": "frontend/app/components/Session_/Player/Controls/components/ZoomDragLayer.tsx:60",
       "entries": [
-        "backgroundColor: rgba() (line 15)"
+        "background: #c2970a (line 183)",
+        "background: #c2970a (line 254)",
+        "background: #FCC100 (line 183)"
       ]
     },
     {
-      "component": "BreakdownRow",
-      "location": "frontend/app/components/Funnels/FunnelWidget/FunnelBar.tsx:24",
+      "component": "frontend/app/components/Session_/Player/Controls/components/ZoomDragLayer.tsx",
+      "location": "frontend/app/components/Session_/Player/Controls/components/ZoomDragLayer.tsx:198",
       "entries": [
-        "backgroundColor: #f5f5f5 (line 55)"
+        "bg-[#FCC100] (line 198)",
+        "bg-[#FCC100] (line 269)"
+      ]
+    },
+    {
+      "component": "frontend/app/components/shared/DevTools/LongTaskPanel/TaskTimeline.tsx",
+      "location": "frontend/app/components/shared/DevTools/LongTaskPanel/TaskTimeline.tsx:9",
+      "entries": [
+        "bg-[#CC0000] (line 9)",
+        "bg-[#EFB100] (line 10)",
+        "bg-[#66a299] (line 11)"
+      ]
+    },
+    {
+      "component": "frontend/app/ui/layout/tabs.tsx",
+      "location": "frontend/app/ui/layout/tabs.tsx:70",
+      "entries": [
+        "leading-[1.25rem] (line 70)"
+      ]
+    },
+    {
+      "component": "frontend/app/assets/marvel-device.module.css",
+      "location": "frontend/app/assets/marvel-device.module.css:1",
+      "entries": [
+        "shadow: 0 0 0 3px #111 (line 1)",
+        "colour: #d9dbdc (line 1)",
+        "radius: 56px (line 1)"
+      ]
+    },
+    {
+      "component": "frontend/app/components/Assist/ChatWindow/call.css",
+      "location": "frontend/app/components/Assist/ChatWindow/call.css:5",
+      "entries": [
+        "spacing: 4rem (line 5)",
+        "colour: #000 (line 49)",
+        "colour: #fff (line 55)"
+      ]
+    },
+    {
+      "component": "frontend/app/components/Audits/audits-page.css",
+      "location": "frontend/app/components/Audits/audits-page.css:3",
+      "entries": [
+        "spacing: 3px (line 3)"
+      ]
+    },
+    {
+      "component": "frontend/app/components/Audits/new-audit-drawer.css",
+      "location": "frontend/app/components/Audits/new-audit-drawer.css:45",
+      "entries": [
+        "spacing: 2px (line 45)"
+      ]
+    },
+    {
+      "component": "frontend/app/components/Audits/report/report.css",
+      "location": "frontend/app/components/Audits/report/report.css:22",
+      "entries": [
+        "spacing: 12px (line 22)",
+        "font size: 12px (line 41)",
+        "spacing: 8px (line 56)"
       ]
     }
   ],
-  "scanSeconds": 36
+  "scanSeconds": 23
 }
