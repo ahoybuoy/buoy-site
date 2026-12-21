@@ -41,6 +41,8 @@ const structuredData = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []
     <meta name="description" content={description} />
     <meta name="keywords" content={keywords} />
     <link rel="canonical" href={canonicalURL} />
+    <link rel="describedby" href="/llms.txt" type="text/markdown" />
+    <link rel="describedby" href="/.well-known/buoy-agent.json" type="application/json" />
     {noindex && <meta name="robots" content="noindex, follow" />}
     {structuredData.map((data) => <script type="application/ld+json" set:html={JSON.stringify(data)} />)}
 
