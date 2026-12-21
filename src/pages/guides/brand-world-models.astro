@@ -1,0 +1,187 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro'
+
+const faqs = [
+  {
+    q: 'What is a brand world model?',
+    a: 'Little Plains describes a brand world model as the system around a brand kit: standards (guidelines and examples), context (know-how from the team\'s tools), receipts (past decisions and why), and evals (tests of the work against the brand\'s own standards). For UI code, those layers are the design system an agent can read, the context for one file, the recorded exceptions, and a drift check.',
+  },
+  {
+    q: 'Is a drift check enough?',
+    a: 'A drift check is the eval. It tests new code against the system you already have, and that is the floor. The agent still needs the standards, the context for the file it is editing, and the reasons the team has already accepted some values.',
+  },
+  {
+    q: 'Do agents see the date of a saved decision?',
+    a: 'The text context_for_file gives an agent is the value and the reason. It does not include a date. .buoy/ignore.json stores createdAt, and `buoy drift ignore show` prints Created and Updated for a person running the CLI.',
+  },
+  {
+    q: 'Does Buoy read Slack, Figma comments, or Linear?',
+    a: 'No. Context comes from the repository: tokens, neighbouring files, imported components, DESIGN.md, and .buoy.yaml. When the CLI is logged in, pull-request decisions from Buoy Cloud are included too. A Figma file can be a token source in .buoy.yaml. Comments in that file are not read.',
+  },
+]
+const howTo = {
+  name: 'Give a coding agent a brand world model for UI',
+  steps: [
+    { name: 'Write the standards', text: 'Keep tokens and components in the repo, generate or lint DESIGN.md, and record rules in .buoy.yaml.' },
+    { name: 'Hand the agent file context', text: 'Install the Buoy MCP server so the agent can call context_for_file before an edit and design_system_context at the start of a UI task.' },
+    { name: 'Record the reason when you accept an exception', text: 'Put a reason on drift.ignore rules, or record a reviewed baseline with buoy drift ignore or buoy rescue guard.' },
+    { name: 'Test the work against those standards', text: 'Run buoy drift check on the change, and let the GitHub App review the lines a pull request adds.' },
+  ],
+}
+---
+
+<GuideLayout
+  title="Brand world models for UI code"
+  seoTitle="Brand World Models for UI Code | Buoy"
+  description="How Little Plains' four layers (standards, context, receipts, and evals) map onto UI code, and which Buoy commands and tools cover each one."
+  keywords="brand world model, agentic design system, design system for coding agents, design drift, buoy mcp, DESIGN.md"
+  slug="brand-world-models"
+  updated="2026-12-16"
+  answer="A brand world model gives a coding agent four things: the brand's standards and examples, the context for the file in front of it, the reasons behind past decisions, and a test of the work against those standards. In Buoy that is tokens, components, DESIGN.md, and .buoy.yaml; the MCP tools context_for_file and design_system_context; ignore reasons, rescue guard, and remembered pull-request declines; and drift checks plus the pull-request review. Stopping new drift is the floor."
+  faqs={faqs}
+  howTo={howTo}
+>
+  <p>
+    <a href="https://brandworld.littleplains.com">Little Plains' essay "Brand World Models"</a> argues that an agentic system needs four layers: standards (guidelines plus examples), context (know-how that lives in Slack, Figma comments, pull requests, and Linear), receipts (a record of past decisions and why), and evals (tests of the work against the brand's own standards). The essay's point for anyone shipping UI is direct. Stopping drift is the floor. The work above that floor is an agent that already knows which button to reuse, which odd value the team kept, and why.
+  </p>
+  <p>
+    This page maps those four layers onto UI code, using commands and files Buoy has today. It stays inside what the product does.
+  </p>
+
+  <table>
+    <thead><tr><th>Layer</th><th>What the essay means</th><th>What Buoy has</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Standards</strong></td><td>Guidelines and canonical examples</td><td>Tokens, components to reuse, <code>DESIGN.md</code>, and <code>.buoy.yaml</code></td></tr>
+      <tr><td><strong>Context</strong></td><td>Know-how for the task in front of you</td><td><code>context_for_file</code> and <code>design_system_context</code></td></tr>
+      <tr><td><strong>Receipts</strong></td><td>Past decisions and the reason</td><td>Ignore reasons, <code>rescue guard</code>, and remembered pull-request declines</td></tr>
+      <tr><td><strong>Evals</strong></td><td>A test against the brand's own standards</td><td><code>buoy drift check</code>, the edit hook, and the pull-request review</td></tr>
+    </tbody>
+  </table>
+
+  <h2>The floor</h2>
+  <p>
+    A drift check tells you that <code>padding: 15px</code> is off the scale. That check is the eval, and it is the floor. On its own it does not tell the agent which component already exists, or that the team kept 8px in the hero because it matches the marketing grid.
+  </p>
+  <blockquote class="gl-pull"><p>Stopping a new literal is the floor. The agent still has to know which button to reuse, which value the team kept, and why.</p></blockquote>
+  <p>
+    The four sections below are that missing material, in the order an agent needs it: the rules, the file it is about to edit, the decisions already made, and the check at the end.
+  </p>
+
+  <h2>Standards</h2>
+  <p>
+    Standards are the guidelines and the examples. In a codebase the examples are the tokens and the components. The guidelines are the prose and the rules you are willing to enforce.
+  </p>
+  <ul>
+    <li><strong>Tokens.</strong> CSS custom properties, a Tailwind theme, <code>tokens.json</code>, Sass variables, and tokens named in <code>DESIGN.md</code>. <code>list_design_tokens</code> returns them. <code>find_token_for_value</code> answers "which token already holds <code>#1a73e8</code>?"</li>
+    <li><strong>Components.</strong> <code>design_system_context</code> names components to reuse. <code>context_for_file</code> narrows that to components in the same folder or already imported by the file.</li>
+    <li><strong><code>DESIGN.md</code>.</strong> A guidelines file the agent can read. Buoy can draft one from the tokens it finds, and lint it.</li>
+    <li><strong><code>.buoy.yaml</code>.</strong> Which sources to scan, which paths count as the system (<code>system.components</code>, <code>system.tokens</code>), and the rules under <code>drift.ignore</code>, <code>drift.enforce</code>, and <code>drift.promote</code>. A <code>reason</code> on those rules is the guideline in one sentence.</li>
+  </ul>
+  <pre><code>npx @buoy-design/cli designmd init -o DESIGN.md --name "Acme"
+npx @buoy-design/cli designmd lint DESIGN.md</code></pre>
+  <p>A rule that must hold, with the reason an agent will see later:</p>
+  <pre><code><span class="ui-t-dim"># .buoy.yaml</span>
+drift:
+  enforce:
+    - file: "src/components/shared/**"
+      reason: "Shared components set the standard"
+  ignore:
+    - value: "8px"
+      file: "src/components/Hero.css"
+      reason: "Hero padding matches the marketing grid"
+health:
+  failBelow: 70</code></pre>
+  <p>
+    <code>enforce</code> requires a reason. <code>ignore</code> should have one too: without it, the exception is a silent skip. A string in the ignore list is shorthand for a file glob, such as <code>"src/legacy/**"</code>.
+  </p>
+
+  <h2>Context</h2>
+  <p>
+    The essay's context is the know-how scattered through Slack, Figma comments, pull requests, and Linear. Buoy does not read Slack, Figma comments, or Linear. The context it can put in front of a coding agent is the repository, plus pull-request decisions when you are logged in.
+  </p>
+  <p>Install the MCP server for the agent you use:</p>
+  <pre><code>npx @buoy-design/cli mcp install cursor<span class="ui-t-dim">   # or claude, codex, windsurf, all</span></code></pre>
+  <p>Five tools come with it. Two of them are the context layer:</p>
+  <table>
+    <thead><tr><th>Tool</th><th>When to call it</th><th>What comes back</th></tr></thead>
+    <tbody>
+      <tr><td><code>context_for_file</code></td><td>Before each edit. The file may not exist yet.</td><td>Tokens the file and its neighbours already use, the spacing, type, and radius steps for the values in it, components in the same folder or already imported, drift already in the file, and the team's decisions for that file.</td></tr>
+      <tr><td><code>design_system_context</code></td><td>Once, at the start of a UI task.</td><td>A Markdown overview: token categories, components to reuse, and patterns to avoid. <code>detail</code> is <code>minimal</code>, <code>standard</code>, or <code>comprehensive</code>.</td></tr>
+    </tbody>
+  </table>
+  <p>
+    <code>context_for_file</code> is meant to stay small: about 500 tokens for the file, where the full token list of a large system is about 8,000. A repo with no tokens yet still gets an answer. The tool returns the values the code already uses most, so the agent reuses those. <code>buoy dock tokens</code> can turn that set into a tokens file.
+  </p>
+  <p>
+    The other three tools fill in around this: <code>list_design_tokens</code>, <code>find_token_for_value</code>, and <code>check_ui_against_design_system</code> (the last one is an eval, below). Setup and the edit hook are in the <a href="/docs/integrations/mcp">MCP docs</a>.
+  </p>
+
+  <h2>Receipts</h2>
+  <p>
+    A receipt is a past decision and the reason, kept where the next person or agent will see it. Little Plains wants that record dated, so an agent can tell a current instruction from an old one. Here is what Buoy stores today, and what an agent actually receives.
+  </p>
+  <h3>Reasons in .buoy.yaml</h3>
+  <p>
+    <code>context_for_file</code> returns a <code>teamDecisions</code> object. <code>leaveAlone</code> is values to keep. <code>alwaysFlag</code> is <code>drift.enforce</code> and <code>drift.promote</code> rules for that file, so the agent does not write a value the team always wants flagged. For the hero rule above, logged out, the shape is:
+  </p>
+  <pre><code>"teamDecisions": &#123;
+  "leaveAlone": ["8px in src/components/Hero.css: Hero padding matches the marketing grid"],
+  "alwaysFlag": [],
+  "sources": [
+    ".buoy.yaml",
+    "PR reviews: not logged in (run `buoy ahoy login` to include decisions from PR reviews)"
+  ]
+&#125;</code></pre>
+  <p>
+    The line the agent reads is the value, where it applies, and the reason. There is no date in that string. <code>.buoy.yaml</code> rules work with no account. Details are in the <a href="/docs/integrations/mcp#team-decisions">team decisions</a> section of the MCP docs.
+  </p>
+  <h3>A reviewed baseline</h3>
+  <p>
+    <code>buoy drift ignore</code> writes <code>.buoy/ignore.json</code>. A reason is required. Each entry stores <code>reason</code>, <code>createdAt</code>, and an optional <code>createdBy</code>. <code>buoy drift ignore show</code> prints Reason, Created, and Updated for a person at the terminal.
+  </p>
+  <pre><code>npx @buoy-design/cli drift ignore all -r "Legacy code before the token migration" --actor "Design systems"
+npx @buoy-design/cli drift ignore show</code></pre>
+  <p>
+    <code>buoy rescue guard</code> does the same job at the end of a rescue run: it records the drift still in the tree, with a reason and an optional actor, so later checks focus on violations introduced after that baseline. <code>rescue plan</code> comes first. Guard reads the latest run unless you pass <code>--run</code>.
+  </p>
+  <pre><code>npx @buoy-design/cli rescue plan
+npx @buoy-design/cli rescue guard --reason "Reviewed legacy baseline" --actor "Design systems"</code></pre>
+  <p>
+    That timestamp stays in the ignore file and in the rescue manifest. <code>context_for_file</code> does not read <code>.buoy/ignore.json</code>, so the agent does not see <code>createdAt</code> from it. The decisions the agent sees are the <code>.buoy.yaml</code> rules and the pull-request declines below.
+  </p>
+  <h3>Declines on pull requests</h3>
+  <p>
+    The GitHub App remembers suggestions the team declines. With <code>buoy ahoy login</code>, a GitHub <code>origin</code>, and the repo on Buoy in that account, <code>context_for_file</code> adds them to <code>leaveAlone</code>. A decline on this file reads <code>8px in this file: Hero padding matches the marketing grid</code>. A value kept across files reads <code>8px (kept in N files):</code> followed by the same reason. The <code>N</code> is the number of files Buoy Cloud counted.
+  </p>
+  <p>
+    Again, the value and the reason. The cloud lookup can fail (logged out, offline, or the repo is not on Buoy). <code>sources</code> says why, and the rest of the tool result still returns. The lookup times out after 2 seconds and is cached for five minutes per file.
+  </p>
+
+  <h2>Evals</h2>
+  <p>
+    An eval here is a test of the UI against this brand's standards: its tokens, its components, and its <code>.buoy.yaml</code> rules. A general design rubric is a different judge. It can pass work that is competent and still off this system.
+  </p>
+  <ul>
+    <li><strong><code>buoy drift check</code>.</strong> Findings with severity, and the token to use when one exists. <code>health.failBelow</code> and <code>drift.failOn</code> in <code>.buoy.yaml</code> make the command exit 1. <code>buoy show health</code> is the 0 to 100 score.</li>
+    <li><strong><code>check_ui_against_design_system</code>.</strong> The same check, called by the agent on the files it just edited, with an exact line edit when the swap is unambiguous. The <a href="/docs/integrations/mcp">edit hook</a> runs it after a style-file edit and reports only the lines that edit changed.</li>
+    <li><strong>The GitHub App review.</strong> On each pull request, a deterministic issues table, committable fixes where a token exists, and a pass/fail check. It reviews lines the pull request adds. Declined suggestions become the receipts above.</li>
+    <li><strong><code>buoy designmd lint</code>.</strong> Checks the guidelines file itself. <code>designmd diff</code> compares two versions for token regressions.</li>
+  </ul>
+  <pre><code>npx @buoy-design/cli drift check
+npx @buoy-design/cli show health</code></pre>
+  <p>
+    Rescue has a separate verify step (<code>buoy rescue verify</code>) that runs the project's detected typecheck or test script after approved fixes. That checks the build. The design eval is still <code>drift check</code>.
+  </p>
+
+  <h2>What to keep in the repo</h2>
+  <p>Commit the files so the next agent, and the next person, get the same four layers:</p>
+  <ul>
+    <li><code>DESIGN.md</code> and the token files</li>
+    <li><code>.buoy.yaml</code>, with a reason on every exception and every rule you enforce</li>
+    <li><code>.buoy/ignore.json</code>, if you recorded a baseline</li>
+    <li>The MCP config from <code>mcp install</code> (<code>.mcp.json</code>, or the client's own <code>mcp.json</code>)</li>
+  </ul>
+  <p>
+    More on the pieces: <a href="/docs/configuration">configuration</a>, <a href="/docs/cli/drift">drift check</a>, <a href="/docs/integrations/github-actions">the GitHub App</a>, <a href="/guides/what-is-design-drift">what design drift is</a>, and <a href="/guides/how-to-audit-a-design-system">how to audit a design system in code</a>.
+  </p>
+</GuideLayout>

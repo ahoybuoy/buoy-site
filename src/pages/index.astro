@@ -12,6 +12,8 @@ import LockOn from '../components/taste/dark/feel-better/LockOnAligned.astro'
 import MarkPattern from '../components/MarkPattern.astro'
 
 const APP_URL = 'https://github.com/marketplace/buoy-design'
+const PLUGIN_URL = 'https://github.com/ahoybuoy/buoy-plugin'
+const AGENT_PROMPT = 'Read https://buoy.design/agent.md and set up Buoy for this repo.'
 
 const catches = [
   { title: 'Hardcoded colors', from: '#ffffff', to: 'var(--bg)' },
@@ -206,6 +208,81 @@ const homeJsonLd = [
             ))}
           </tbody>
         </table>
+      </div>
+    </section>
+
+    <!-- Setup -->
+    <section class="ui-section" id="setup">
+      <div class="ui-wrap">
+        <div class="ui-head">
+          <h2>Set up Buoy the way you work.</h2>
+          <p>
+            Run the CLI, install the GitHub App, or paste one prompt and let your coding agent add the skill and MCP server.
+          </p>
+        </div>
+
+        <div class="hp-setup" data-setup>
+          <div class="hp-tabs" role="tablist" aria-label="How to set up Buoy">
+            <button type="button" class="hp-tab" role="tab" id="tab-agent" aria-controls="panel-agent" aria-selected="true" tabindex="0">Agent Skill</button>
+            <button type="button" class="hp-tab" role="tab" id="tab-cli" aria-controls="panel-cli" aria-selected="false" tabindex="-1">CLI</button>
+            <button type="button" class="hp-tab" role="tab" id="tab-app" aria-controls="panel-app" aria-selected="false" tabindex="-1">GitHub App</button>
+          </div>
+
+          <div class="hp-setup-panel" role="tabpanel" id="panel-agent" aria-labelledby="tab-agent">
+            <p class="hp-setup-lede">
+              Copy this prompt into Claude Code, Cursor, Codex or another coding agent. It reads the installer, adds the design-tokens skill, and registers Buoy in this repo.
+            </p>
+            <div class="ui-tray">
+              <div class="ui-term">
+                <div class="ui-term-bar">
+                  <span>Prompt</span>
+                  <button type="button" class="ui-icon-btn" data-copy={AGENT_PROMPT} aria-label="Copy agent prompt">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                    </svg>
+                  </button>
+                </div>
+                <pre class="hp-prompt">{AGENT_PROMPT}</pre>
+              </div>
+            </div>
+            <p class="ui-note">
+              Installer: <a href="/agent.md" class="ui-link">agent.md</a>.
+              Skill: <a href="/SKILL.md" class="ui-link">SKILL.md</a>.
+              Plugin: <a href={PLUGIN_URL} target="_blank" rel="noopener noreferrer" class="ui-link">ahoybuoy/buoy-plugin</a>.
+              Full setup: <a href="/docs/integrations/mcp" class="ui-link">MCP Server</a>.
+            </p>
+          </div>
+
+          <div class="hp-setup-panel" role="tabpanel" id="panel-cli" aria-labelledby="tab-cli">
+            <p class="hp-setup-lede">The CLI is free and open source. It reports every issue with the exact file, line and suggested fix.</p>
+            <ol class="ui-steps">
+              {steps.map((s, i) => (
+                <li>
+                  <span class="ui-step-n" aria-hidden="true">{i + 1}</span>
+                  <div>
+                    <h3>{s.title}</h3>
+                    <p>{s.description}</p>
+                    <code class="ui-code">{s.command}</code>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <a href="/docs" class="ui-btn ui-btn--secondary">Read the docs</a>
+          </div>
+
+          <div class="hp-setup-panel" role="tabpanel" id="panel-app" aria-labelledby="tab-app">
+            <p class="hp-setup-lede">
+              Install the Buoy GitHub App and every pull request gets a review with the exact token to use. No CLI, no config, no CI setup.
+            </p>
+            <div class="ui-actions">
+              <a href={APP_URL} target="_blank" rel="noopener noreferrer" class="ui-btn ui-btn--primary ui-btn--icon">
+                <span>Install the GitHub App</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="/docs/integrations/github-actions" class="ui-btn ui-btn--secondary">GitHub App docs</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -487,6 +564,32 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
     box-shadow: var(--ring-term), 0 0 80px -28px color-mix(in oklab, var(--color-lavender) 45%, transparent);
   }
 
+  /* Setup tabs: Agent Skill, CLI, GitHub App. Same underline tabs as the report views. */
+  .hp-setup { margin-top: 36px; }
+  .hp-tabs {
+    display: flex; flex-wrap: wrap; gap: 8px 24px;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .hp-tab {
+    margin: 0 0 -1px; padding: 10px 0;
+    border: 0; border-bottom: 2px solid transparent;
+    background: none; cursor: pointer;
+    font-family: var(--font-body); font-size: 14px; font-weight: 500;
+    color: var(--color-muted);
+    transition: color 120ms ease-out, border-color 120ms ease-out;
+  }
+  .hp-tab:hover { color: var(--color-ink); }
+  .hp-tab[aria-selected="true"] { color: var(--color-ink); border-bottom-color: var(--color-buoy); }
+  .hp-setup-panel { margin-top: 28px; }
+  @media (scripting: enabled) {
+    .hp-setup:not(.is-ready) .hp-setup-panel:not(#panel-agent) { display: none; }
+  }
+  .hp-setup-lede { margin: 0 0 20px; max-width: 40em; font-size: var(--text-head-p); line-height: 1.6; color: var(--color-body); }
+  .hp-setup-panel .ui-steps { margin-top: 0; }
+  .hp-setup-panel .ui-actions { margin-top: 0; }
+  .hp-prompt { white-space: pre-wrap; word-break: break-word; }
+  .hp-setup .ui-note { margin-top: 16px; }
+
   .hp-stack { margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
   .hp-stack p { margin: 0; font-size: 14px; color: var(--color-muted); }
   .hp-stack ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -551,4 +654,51 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.querySelectorAll<HTMLElement>('[data-type-on-view]').forEach(typeTerminal)
   }
+
+  const setup = document.querySelector<HTMLElement>('[data-setup]')
+  if (setup) {
+    const tabs = [...setup.querySelectorAll<HTMLButtonElement>('[role="tab"]')]
+    const panels = [...setup.querySelectorAll<HTMLElement>('[role="tabpanel"]')]
+    const show = (tab: HTMLButtonElement) => {
+      for (const t of tabs) {
+        const on = t === tab
+        t.setAttribute('aria-selected', String(on))
+        t.tabIndex = on ? 0 : -1
+      }
+      for (const panel of panels) panel.hidden = panel.id !== tab.getAttribute('aria-controls')
+    }
+    for (const tab of tabs) {
+      tab.addEventListener('click', () => show(tab))
+      tab.addEventListener('keydown', (event) => {
+        const i = tabs.indexOf(tab)
+        const next = event.key === 'ArrowRight' ? tabs[(i + 1) % tabs.length]
+          : event.key === 'ArrowLeft' ? tabs[(i - 1 + tabs.length) % tabs.length]
+          : event.key === 'Home' ? tabs[0]
+          : event.key === 'End' ? tabs[tabs.length - 1]
+          : null
+        if (!next) return
+        event.preventDefault()
+        show(next)
+        next.focus()
+      })
+    }
+    show(tabs[0])
+    setup.classList.add('is-ready')
+  }
+
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const text = btn.getAttribute('data-copy')
+      if (!text) return
+      await navigator.clipboard.writeText(text)
+      const svg = btn.querySelector('svg')
+      if (!svg) return
+      const original = svg.outerHTML
+      svg.outerHTML = `<svg width="14" height="14" class="ui-t-ok" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>`
+      setTimeout(() => {
+        const current = btn.querySelector('svg')
+        if (current) current.outerHTML = original
+      }, 2000)
+    })
+  })
 </script>

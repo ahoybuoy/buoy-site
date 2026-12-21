@@ -89,6 +89,7 @@ export const docsPages = [
   '/docs/integrations/claude-code',
   '/docs/integrations/cursor',
   '/docs/integrations/mcp',
+  '/docs/integrations/tastelab',
   '/docs/integrations/github-actions',
   '/docs/integrations/figma',
 ];
