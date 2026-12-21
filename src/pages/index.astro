@@ -66,6 +66,9 @@ const integrations = [
   { name: 'Next.js', href: '/integrations/nextjs' },
   { name: 'Tailwind', href: '/integrations/tailwind' },
   { name: 'GitHub', href: '/integrations/github' },
+  { name: 'Claude Code', href: '/docs/integrations/claude-code' },
+  { name: 'Cursor', href: '/docs/integrations/cursor' },
+  { name: 'MCP', href: '/docs/integrations/mcp' },
 ]
 
 const siteUrl = 'https://buoy.design'
@@ -182,6 +185,7 @@ const homeJsonLd = [
           <h2>Coding agents write a lot of UI. They do not know your tokens.</h2>
           <p>
             Hardcoded values creep in, and the drift compounds. Buoy compares each change with the tokens and components your team already has.
+            It also catches that drift while Claude Code, Cursor or another coding agent writes the UI, so the fix happens at edit time instead of waiting for pull-request review.
           </p>
         </div>
 
@@ -278,7 +282,7 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
           </tbody>
         </table>
         <div class="hp-stack">
-          <p>Works with your stack</p>
+          <p>Works with your stack and coding agents</p>
           <ul>
             {integrations.map((it) => <li><a href={it.href} class="ui-chip">{it.name}</a></li>)}
           </ul>

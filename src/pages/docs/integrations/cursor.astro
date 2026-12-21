@@ -1,0 +1,227 @@
+---
+import DocsLayout from '../../../layouts/DocsLayout.astro'
+---
+
+<DocsLayout title="Cursor" description="Catch design drift in Cursor while the agent writes UI, before a pull request is opened">
+  <h1>Cursor</h1>
+
+  <p>
+    Shift design-system checks left in Cursor. When the agent writes or edits a UI file,
+    Buoy looks up your tokens, checks the lines that just changed, and hands any drift
+    back so the fix happens at edit time instead of waiting for pull-request review.
+  </p>
+
+  <h2>How It Works</h2>
+
+  <p>
+    Cursor can run <a href="https://cursor.com/docs/hooks">hooks</a>, rules, skills and MCP
+    tools while the agent works. Buoy uses all four:
+  </p>
+
+  <ol>
+    <li>The <code>design-tokens</code> rule and skill tell the agent to look up tokens before it writes styles</li>
+    <li>The <a href="/docs/integrations/mcp">MCP server</a> answers which token to use for a value, and what the team already decided</li>
+    <li>After each <code>Write</code>, the <code>postToolUse</code> hook checks the lines that changed</li>
+    <li>If those lines drifted, Cursor attaches the feedback to the edit and the agent corrects it</li>
+  </ol>
+
+  <p>
+    The hook never blocks the edit. In Cursor, exit code 2 would stop the action, so
+    <code>buoy mcp hook --cursor</code> always exits 0 and returns feedback as
+    <code>additional_context</code>.
+  </p>
+
+  <h2>Quick Setup</h2>
+
+  <p>
+    Install Buoy from the <a href="https://cursor.com/marketplace">Cursor Marketplace</a>
+    (Customize → Plugins). The Cursor plugin needs Cursor 3.13 or later. It ships the MCP server,
+    the <code>design-tokens</code> skill and rule, a <code>/buoy-check</code> command and a
+    <code>postToolUse</code> hook. The plugin source is
+    <a href="https://github.com/ahoybuoy/buoy-plugin">ahoybuoy/buoy-plugin</a>.
+  </p>
+
+  <p>To try the same plugin from a checkout:</p>
+
+  <pre><code>git clone https://github.com/ahoybuoy/buoy-plugin ~/.cursor/plugins/local/buoy</code></pre>
+
+  <p>Then reload Cursor (Developer: Reload Window).</p>
+
+  <p>To commit the MCP server into one repository for the whole team:</p>
+
+  <pre><code>npx @buoy-design/cli mcp install cursor</code></pre>
+
+  <p>
+    That writes <code>.cursor/mcp.json</code> with the <code>buoy</code> server. Existing servers in
+    the file are kept. The Cursor hook comes with the plugin, or you can add it by hand (see below).
+    Commit the config so every teammate's agent starts from the same setup.
+  </p>
+
+  <p>
+    The skill alone installs with
+    <code>npx skills add ahoybuoy/buoy-plugin</code>. That does not register the MCP server or the
+    edit hook.
+  </p>
+
+  <h2>MCP Server</h2>
+
+  <p>
+    <code>buoy mcp</code> gives Cursor five tools the agent can call while it writes. The same tools
+    are documented on the <a href="/docs/integrations/mcp">MCP Server</a> page.
+  </p>
+
+  <table>
+    <thead><tr><th>Tool</th><th>What the agent gets</th></tr></thead>
+    <tbody>
+      <tr><td><code>context_for_file</code></td><td>Tokens, scales, nearby components and team decisions for the file about to be edited. Call it before each edit; the file may not exist yet.</td></tr>
+      <tr><td><code>list_design_tokens</code></td><td>The repo's tokens. Without arguments, a short summary. With a <code>category</code> or name <code>query</code>, the full list.</td></tr>
+      <tr><td><code>find_token_for_value</code></td><td>The token whose value equals a literal the agent is about to write: <code>#1a73e8</code> → <code>--color-primary</code>.</td></tr>
+      <tr><td><code>check_ui_against_design_system</code></td><td>Line-level check of the files just edited, with the token to use and an exact line edit when the swap is unambiguous.</td></tr>
+      <tr><td><code>design_system_context</code></td><td>A Markdown overview of the system: token categories, components to reuse, and patterns to avoid.</td></tr>
+    </tbody>
+  </table>
+
+  <p>To register the server by hand, write <code>.cursor/mcp.json</code>:</p>
+
+  <pre><code>&#123;
+  "mcpServers": &#123;
+    "buoy": &#123; "command": "npx", "args": ["-y", "@buoy-design/cli", "mcp", "serve"] &#125;
+  &#125;
+&#125;</code></pre>
+
+  <p>
+    The plugin's own <code>mcp.json</code> runs <code>npx -y @buoy-design/cli@latest mcp serve</code>
+    over stdio. Either form starts the same server.
+  </p>
+
+  <h2>Hook and Rules</h2>
+
+  <p>
+    After the agent writes a <code>.tsx</code>, <code>.jsx</code>, <code>.vue</code>,
+    <code>.svelte</code>, <code>.css</code>, <code>.scss</code> or <code>.html</code> file,
+    <code>buoy mcp hook --cursor</code> checks the lines that changed (uncommitted changes against
+    <code>HEAD</code>; a new, untracked file is checked whole). Files in <code>node_modules</code>,
+    <code>dist</code> and framework build folders are skipped. A file that is already on tokens
+    produces no output.
+  </p>
+
+  <p>
+    The Cursor plugin (1.4.0 and later) registers the hook on <code>Write</code>. Without the plugin,
+    add it to <code>.cursor/hooks.json</code>:
+  </p>
+
+  <pre><code>&#123;
+  "version": 1,
+  "hooks": &#123;
+    "postToolUse": [
+      &#123; "command": "npx -y @buoy-design/cli@latest mcp hook --cursor", "matcher": "Write", "timeout": 120 &#125;
+    ]
+  &#125;
+&#125;</code></pre>
+
+  <p>
+    The plugin also ships <code>rules/design-tokens.mdc</code>. Cursor loads plugin rules
+    automatically. To commit the same guidance into the repository, copy it to
+    <code>.cursor/rules/design-tokens.mdc</code>. The rule applies to
+    <code>**/*.css</code>, <code>**/*.scss</code>, <code>**/*.tsx</code>, <code>**/*.jsx</code>,
+    <code>**/*.vue</code> and <code>**/*.svelte</code>, and tells the agent to call
+    <code>context_for_file</code> before editing and <code>check_ui_against_design_system</code>
+    afterwards.
+  </p>
+
+  <p>
+    The <code>design-tokens</code> skill covers the same loop. In Cursor it lives with the plugin,
+    or at <code>.cursor/skills/design-tokens/SKILL.md</code> when you install it into the repo.
+    <code>/buoy-check</code> checks the UI files changed on the current branch and applies the fixes.
+  </p>
+
+  <h2>Example Feedback</h2>
+
+  <p>When an edit drifted, Cursor attaches this as <code>additional_context</code>:</p>
+
+  <pre><code>&#123;"additional_context":"Buoy: 2 design drift issues in src/components/Hero.css\n- src/components/Hero.css:2 Hardcoded color #1a2744 has a token: --color-navy -> use var(--color-navy)\n- src/components/Hero.css:3 Hardcoded spacing 8px (no matching token)\nReplace the literal values with the tokens above, then continue."&#125;</code></pre>
+
+  <p>
+    When none of the values has a token, the last line tells the agent to use the nearest token from
+    <code>list_design_tokens</code>, or keep the value if it is deliberate. A hook that cannot run
+    exits 0 and logs <code>Buoy hook skipped: …</code> to stderr, so a config problem does not stall
+    the session.
+  </p>
+
+  <h2>Troubleshooting</h2>
+
+  <h3>MCP Tools Missing</h3>
+
+  <p>
+    Confirm the server is registered, then reload Cursor. In the project's MCP settings, <code>buoy</code>
+    should be listed and enabled. From the repo root:
+  </p>
+
+  <pre><code>cat .cursor/mcp.json</code></pre>
+
+  <p>Start the server once by hand to confirm the CLI is available:</p>
+
+  <pre><code>npx -y @buoy-design/cli mcp serve</code></pre>
+
+  <p>
+    Ask the agent to call <code>list_design_tokens</code> with no arguments. A short summary of the
+    repository's tokens means the server is working.
+  </p>
+
+  <h3>Hook Not Running</h3>
+
+  <p>Confirm the hook file, from the repo root:</p>
+
+  <pre><code>cat .cursor/hooks.json</code></pre>
+
+  <p>
+    The matcher must be <code>Write</code>, and the command must include <code>--cursor</code>.
+    Cursor 3.13 or later is required for the plugin. After changing hooks or installing the plugin,
+    reload the window.
+  </p>
+
+  <h3>No Feedback Appearing</h3>
+
+  <p>Run the hook against one file the way Cursor does:</p>
+
+  <pre><code>echo '&#123;"tool_name":"Write","tool_input":&#123;"file_path":"src/Button.tsx"&#125;,"cwd":"'$(pwd)'"&#125;' | npx -y @buoy-design/cli mcp hook --cursor</code></pre>
+
+  <p>
+    A clean file prints nothing and exits 0. Drift prints the <code>additional_context</code> JSON
+    above. You can also check a file directly:
+  </p>
+
+  <pre><code>buoy mcp hook --file src/Button.tsx</code></pre>
+
+  <p>
+    That form exits 2 with the feedback on stderr when the file drifted. Use it from a terminal, not
+    as the Cursor hook command.
+  </p>
+
+  <h3>Rule Not Applied</h3>
+
+  <p>
+    Confirm the rule is present. Plugin installs load <code>rules/design-tokens.mdc</code> from the
+    plugin. A repo copy belongs at <code>.cursor/rules/design-tokens.mdc</code>. The rule is not
+    <code>alwaysApply</code>; Cursor attaches it when the agent edits a matching UI file.
+  </p>
+
+  <h2>Pairs with the GitHub App</h2>
+
+  <p>
+    The Cursor setup catches drift while the agent writes. The
+    <a href="/docs/integrations/github-actions">GitHub App</a> catches what slipped through on the
+    pull request, from agents and people alike. Values your team declines on a PR become team
+    decisions the agent sees next time through <code>context_for_file</code>.
+  </p>
+
+  <h2>Related</h2>
+
+  <ul>
+    <li><a href="/docs/integrations/mcp">MCP Server</a>: tokens and drift checks inside the agent loop</li>
+    <li><a href="/docs/integrations/claude-code">Claude Code Hooks</a>: the same shift-left loop in Claude Code</li>
+    <li><a href="/docs/cli/drift">buoy drift check</a>: the same analysis from the command line</li>
+    <li><a href="/docs/features/ai-guardrails">AI Guardrails</a>: the broader strategy</li>
+    <li><a href="/docs/integrations/github-actions">GitHub App</a>: the same checks on the pull request</li>
+  </ul>
+</DocsLayout>

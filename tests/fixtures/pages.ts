@@ -87,6 +87,8 @@ export const docsPages = [
   '/docs/features/token-comparison',
   '/docs/features/health-scoring',
   '/docs/integrations/claude-code',
+  '/docs/integrations/cursor',
+  '/docs/integrations/mcp',
   '/docs/integrations/github-actions',
   '/docs/integrations/figma',
 ];
