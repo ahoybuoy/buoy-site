@@ -4,9 +4,9 @@
   Content-Type: text/markdown; charset=utf-8
 /llms.txt
   Content-Type: text/plain; charset=utf-8
-/.well-known/buoy-agent.json
-  Content-Type: application/json; charset=utf-8
-  Access-Control-Allow-Origin: *
+# /.well-known/buoy-agent.json is SSR (prerender = false). Cloudflare Pages
+# applies _headers only to static assets, so Cache-Control and CORS for that
+# route are set in src/pages/.well-known/buoy-agent.json.ts.
 /schemas/agent-service/v1
   Content-Type: application/schema+json; charset=utf-8
   Access-Control-Allow-Origin: *

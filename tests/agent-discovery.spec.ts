@@ -67,6 +67,8 @@ test.describe('Agent discovery', () => {
     expect(response.ok()).toBeTruthy();
     const contentType = response.headers()['content-type'] ?? '';
     expect(contentType).toContain('json');
+    expect(response.headers()['cache-control']).toBe('public, max-age=300');
+    expect(response.headers()['access-control-allow-origin']).toBe('*');
 
     const body = await response.json();
     expect(body.schema).toBe('https://buoy.design/schemas/agent-service/v1');
