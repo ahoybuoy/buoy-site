@@ -12,6 +12,17 @@ import DocsLayout from '../../../layouts/DocsLayout.astro'
     fix happens before the PR. A hook for Claude Code and Cursor checks each edit as it lands.
   </p>
 
+  <h2>Hosted keyless MCP (public repos only)</h2>
+
+  <p>
+    <code>https://api.buoy.design/mcp</code> is live with zero auth for public repositories.
+    It exposes exactly 3 tools: <code>scan_public_repo</code>, <code>get_public_report</code>, and
+    <code>get_public_design_map</code>. The 5 edit-time design-system tools
+    (<code>context_for_file</code>, <code>list_design_tokens</code>, <code>find_token_for_value</code>,
+    <code>check_ui_against_design_system</code>, <code>design_system_context</code>) run only on the
+    local stdio MCP server (<code>@buoy-design/cli mcp serve</code>).
+  </p>
+
   <p>The <a href="https://github.com/ahoybuoy/buoy-plugin">plugin repository</a> also ships a skill, a slash command, hooks and a Cursor rule:</p>
 
   <table>
