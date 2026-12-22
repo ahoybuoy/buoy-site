@@ -3,12 +3,12 @@
   "owner": "SigNoz",
   "name": "signoz",
   "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
-  "stars": 32874,
+  "stars": 32887,
   "homepage": "https://signoz.io",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "37db26b0d0199e5bc7ca2a397158ae8937944839",
-  "generatedAt": "2026-12-21T16:32:23.408Z",
+  "commit": "0c96d722b519386e70a1e3e7c189156406309c43",
+  "generatedAt": "2026-12-22T14:49:55.775Z",
   "cliVersion": "0.8.28",
   "score": 20,
   "tier": "Bad",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 4758,
+    "hardcodedValueCount": 4754,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 4758,
+    "totalDriftCount": 4754,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,7 +47,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 381,
+    "highDensityFileCount": 380,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#f0f0f0",
@@ -58,7 +58,7 @@
       "issueCount": 101
     },
     "uniqueSpacingValues": 12,
-    "componentCount": 1598,
+    "componentCount": 1601,
     "tokenCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
@@ -66,14 +66,14 @@
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "4758 hardcoded values across your components — high density. Most common: #f0f0f0 (10×). Create a design token file (e.g., tokens.css with CSS custom properties)",
+    "4754 hardcoded values across your components — high density. Most common: #f0f0f0 (10×). Create a design token file (e.g., tokens.css with CSS custom properties)",
     "No design token system detected — add CSS custom properties or a utility framework like Tailwind"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 4755 of the 4758 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 4750 of the 4754 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -104,7 +104,7 @@
       },
       {
         "file": "frontend/src/pages/TraceDetailsV3/TraceWaterfall/TraceWaterfallStates/Success/Success.module.scss",
-        "line": 240,
+        "line": 235,
         "value": "0 15px",
         "kind": "explained",
         "reason": "Match timelineHeader's 15px padding so bars align with ticks"
@@ -133,14 +133,14 @@
     ]
   },
   "driftSummary": {
-    "total": 597,
-    "hardcodedValues": 4758,
+    "total": 596,
+    "hardcodedValues": 4754,
     "critical": 0,
     "warning": 28,
-    "info": 569
+    "info": 568
   },
   "driftByType": {
-    "hardcoded-value": 597
+    "hardcoded-value": 596
   },
   "topColors": [
     {
@@ -179,7 +179,7 @@
   "topSpacing": [
     {
       "value": "8px",
-      "count": 671
+      "count": 670
     },
     {
       "value": "16px",
@@ -275,13 +275,6 @@
       ]
     },
     {
-      "component": "StatusMessage",
-      "location": "frontend/src/container/GeneralSettings/RetentionControls/StatusMessage.tsx:11",
-      "entries": [
-        "gap: 1rem (line 56)"
-      ]
-    },
-    {
       "component": "ContextLogRenderer",
       "location": "frontend/src/container/LogDetailedView/ContextView/ContextLogRenderer.tsx:27",
       "entries": [
@@ -332,7 +325,14 @@
       "entries": [
         "color: #1890ff (line 667)"
       ]
+    },
+    {
+      "component": "QueryAggregationSelect",
+      "location": "frontend/src/components/QueryBuilderV2/QueryV2/QueryAggregation/QueryAggregationSelect.tsx:158",
+      "entries": [
+        "fontSize: 12px (line 654)"
+      ]
     }
   ],
-  "scanSeconds": 46
+  "scanSeconds": 26
 }
