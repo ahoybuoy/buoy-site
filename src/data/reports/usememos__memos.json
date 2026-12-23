@@ -3,18 +3,18 @@
   "owner": "usememos",
   "name": "memos",
   "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-  "stars": 65243,
+  "stars": 65261,
   "homepage": "https://usememos.com",
   "language": "Go",
   "defaultBranch": "main",
-  "commit": "9f47185d6cd51ae65043712a107be9db3fb5f138",
-  "generatedAt": "2026-12-22T15:09:09.307Z",
+  "commit": "b1a94e3808e486e2471346eb57c0b587d4a28d53",
+  "generatedAt": "2026-12-23T15:02:46.587Z",
   "cliVersion": "0.8.28",
-  "score": 72,
+  "score": 69,
   "tier": "Good",
   "pillars": {
     "valueDiscipline": {
-      "score": 32,
+      "score": 29,
       "max": 60
     },
     "tokenHealth": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 53,
+    "hardcodedValueCount": 60,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 53,
+    "totalDriftCount": 60,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,13 +47,13 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 8,
+    "highDensityFileCount": 9,
     "vendoredDriftCount": 0,
     "worstFile": {
-      "path": "web/src/components/MapView/MapCanvas.tsx",
-      "issueCount": 5
+      "path": "web/src/components/MemoEditor/MemoMarkdown.css",
+      "issueCount": 7
     },
-    "componentCount": 383,
+    "componentCount": 384,
     "tokenCount": 3,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
@@ -63,13 +63,13 @@
     ]
   },
   "suggestions": [
-    "53 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on web/src/components/MapView/MapCanvas.tsx (5 issues)"
+    "60 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on web/src/components/MemoEditor/MemoMarkdown.css (7 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 28,
-      "action": "Replace the hardcoded values in all 53 findings with tokens or scale steps"
+      "points": 31,
+      "action": "Replace the hardcoded values in all 60 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -116,14 +116,14 @@
     ]
   },
   "driftSummary": {
-    "total": 30,
-    "hardcodedValues": 53,
+    "total": 31,
+    "hardcodedValues": 60,
     "critical": 0,
     "warning": 1,
-    "info": 29
+    "info": 30
   },
   "driftByType": {
-    "hardcoded-value": 30
+    "hardcoded-value": 31
   },
   "topColors": [
     {
@@ -175,6 +175,10 @@
   ],
   "worstFiles": [
     {
+      "file": "web/src/components/MemoEditor/MemoMarkdown.css",
+      "count": 7
+    },
+    {
       "file": "web/src/components/MapView/MapCanvas.tsx",
       "count": 5
     },
@@ -200,10 +204,6 @@
     },
     {
       "file": "web/src/components/PreviewImageDialog.tsx",
-      "count": 3
-    },
-    {
-      "file": "web/src/components/AboutLandscape.css",
       "count": 3
     }
   ],
@@ -304,5 +304,5 @@
       ]
     }
   ],
-  "scanSeconds": 8
+  "scanSeconds": 10
 }

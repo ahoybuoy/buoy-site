@@ -3,12 +3,12 @@
   "owner": "louislam",
   "name": "uptime-kuma",
   "description": "A fancy self-hosted monitoring tool",
-  "stars": 95834,
+  "stars": 95862,
   "homepage": "https://uptime.kuma.pet",
   "language": "JavaScript",
   "defaultBranch": "master",
-  "commit": "3e3de9a9b58b91e7412e7188b4e53c4689c280f7",
-  "generatedAt": "2026-12-22T15:03:05.084Z",
+  "commit": "392ed9809c179e969df7d689337695e9187dae2f",
+  "generatedAt": "2026-12-23T14:55:36.864Z",
   "cliVersion": "0.8.28",
   "score": 35,
   "tier": "Bad",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 434,
+    "hardcodedValueCount": 435,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 434,
+    "totalDriftCount": 435,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -58,7 +58,7 @@
       "issueCount": 60
     },
     "uniqueSpacingValues": 8,
-    "componentCount": 190,
+    "componentCount": 192,
     "tokenCount": 0,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": true,
@@ -69,13 +69,13 @@
     ]
   },
   "suggestions": [
-    "434 hardcoded values across your components — high density. Most common: #ededed (5×). Create a design token file (e.g., tokens.css with CSS custom properties)"
+    "435 hardcoded values across your components — high density. Most common: #ededed (5×). Create a design token file (e.g., tokens.css with CSS custom properties)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 434 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 435 findings with tokens or scale steps"
     },
     {
       "pillar": "tokenHealth",
@@ -92,14 +92,14 @@
     "samples": [
       {
         "file": "src/components/MonitorListItem.vue",
-        "line": 408,
+        "line": 413,
         "value": "9px 11px 6px 11px",
         "kind": "explained",
         "reason": "-4px on all due to border-width"
       },
       {
         "file": "src/components/MonitorListItem.vue",
-        "line": 417,
+        "line": 422,
         "value": "12px 15px",
         "kind": "explained",
         "reason": "We don't want the padding change due to the border animated"
@@ -113,14 +113,14 @@
       },
       {
         "file": "src/components/MonitorListItem.vue",
-        "line": 387,
+        "line": 392,
         "value": "3px",
         "kind": "optical-nudge",
         "reason": "margin-left: 3px is a 2-3px optical adjustment"
       },
       {
         "file": "src/components/PublicGroupList.vue",
-        "line": 391,
+        "line": 418,
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "padding: 2px is a 2-3px optical adjustment"
@@ -136,7 +136,7 @@
   },
   "driftSummary": {
     "total": 80,
-    "hardcodedValues": 434,
+    "hardcodedValues": 435,
     "critical": 0,
     "warning": 22,
     "info": 58
@@ -251,8 +251,8 @@
       "component": "Details",
       "location": "src/pages/Details.vue:1",
       "entries": [
-        "font-size: 30px (line 162)",
-        "padding: 10px (line 360)"
+        "font-size: 30px (line 165)",
+        "padding: 10px (line 363)"
       ]
     },
     {
@@ -338,5 +338,5 @@
       ]
     }
   ],
-  "scanSeconds": 4
+  "scanSeconds": 5
 }

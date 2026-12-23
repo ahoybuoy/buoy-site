@@ -3,12 +3,12 @@
   "owner": "mermaid-js",
   "name": "mermaid-live-editor",
   "description": "Edit, preview and share mermaid charts/diagrams. New implementation of the live editor.",
-  "stars": 6959,
+  "stars": 6962,
   "homepage": "https://mermaid.live",
   "language": "TypeScript",
   "defaultBranch": "develop",
-  "commit": "2353aa0322e1ad236aa287ac78e38d0f3c2b770d",
-  "generatedAt": "2026-12-22T15:03:39.633Z",
+  "commit": "4db27c8745b44a95cb7f56a0191a90ebaca7713c",
+  "generatedAt": "2026-12-23T14:56:12.913Z",
   "cliVersion": "0.8.28",
   "score": 40,
   "tier": "OK",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 62,
+    "hardcodedValueCount": 63,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 62,
+    "totalDriftCount": 63,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -57,7 +57,7 @@
       "path": "src/lib/components/migration/EditorChooserModal.svelte",
       "issueCount": 38
     },
-    "componentCount": 70,
+    "componentCount": 69,
     "tokenCount": 47,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
@@ -68,13 +68,13 @@
     ]
   },
   "suggestions": [
-    "62 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/lib/components/migration/EditorChooserModal.svelte (38 issues)"
+    "63 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on src/lib/components/migration/EditorChooserModal.svelte (38 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 62 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 63 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -93,14 +93,14 @@
     ]
   },
   "driftSummary": {
-    "total": 14,
-    "hardcodedValues": 62,
+    "total": 15,
+    "hardcodedValues": 63,
     "critical": 0,
     "warning": 11,
-    "info": 3
+    "info": 4
   },
   "driftByType": {
-    "hardcoded-value": 14
+    "hardcoded-value": 15
   },
   "topColors": [
     {
@@ -186,10 +186,17 @@
   ],
   "samples": [
     {
-      "component": "src/lib/components/Navbar.svelte",
-      "location": "src/lib/components/Navbar.svelte:103",
+      "component": "src/lib/components/ExternalLinkWrapper.svelte",
+      "location": "src/lib/components/ExternalLinkWrapper.svelte:65",
       "entries": [
-        "hover:text-[#261A56] (line 103)"
+        "text-[11px] (line 65)"
+      ]
+    },
+    {
+      "component": "src/lib/components/Navbar.svelte",
+      "location": "src/lib/components/Navbar.svelte:86",
+      "entries": [
+        "hover:text-[#261A56] (line 86)"
       ]
     },
     {
@@ -273,15 +280,6 @@
       "entries": [
         "radius: 12px (line 131)",
         "radius: 14px (line 138)"
-      ]
-    },
-    {
-      "component": "src/lib/components/DesktopEditor.svelte",
-      "location": "src/lib/components/DesktopEditor.svelte:345",
-      "entries": [
-        "colour: #e8eaf9 (line 345)",
-        "spacing: 4px (line 348)",
-        "radius: 4px (line 353)"
       ]
     }
   ],
