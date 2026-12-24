@@ -3,12 +3,12 @@
   "owner": "karakeep-app",
   "name": "karakeep",
   "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
-  "stars": 31389,
+  "stars": 31453,
   "homepage": "https://karakeep.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "8be59b31c01e4e8d396266940daf6dd8899a5e33",
-  "generatedAt": "2026-12-23T14:51:45.630Z",
+  "commit": "031c2ba6454b090b36a718bf0bcc0649ae238b39",
+  "generatedAt": "2026-12-24T15:01:14.308Z",
   "cliVersion": "0.8.28",
   "score": 40,
   "tier": "OK",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 327,
+    "hardcodedValueCount": 379,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 327,
+    "totalDriftCount": 379,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,17 +47,17 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 22,
+    "highDensityFileCount": 23,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#fde047",
-      "count": 4
+      "count": 7
     },
     "worstFile": {
       "path": "docs/src/css/custom.css",
       "issueCount": 73
     },
-    "componentCount": 859,
+    "componentCount": 875,
     "tokenCount": 87,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -72,13 +72,13 @@
     ]
   },
   "suggestions": [
-    "327 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on docs/src/css/custom.css (73 issues)"
+    "379 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on docs/src/css/custom.css (73 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 325 of the 327 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 377 of the 379 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -133,30 +133,34 @@
     ]
   },
   "driftSummary": {
-    "total": 101,
-    "hardcodedValues": 327,
+    "total": 105,
+    "hardcodedValues": 379,
     "critical": 0,
-    "warning": 19,
-    "info": 82
+    "warning": 20,
+    "info": 85
   },
   "driftByType": {
-    "hardcoded-value": 101
+    "hardcoded-value": 105
   },
   "topColors": [
     {
       "value": "#fde047",
-      "count": 4
+      "count": 7
+    },
+    {
+      "value": "#171717",
+      "count": 5
     },
     {
       "value": "#a3a3a3",
-      "count": 4
+      "count": 5
     },
     {
       "value": "#ececec",
       "count": 4
     },
     {
-      "value": "#171717",
+      "value": "#f4f5f7",
       "count": 3
     },
     {
@@ -170,16 +174,12 @@
     {
       "value": "#f1f3f5",
       "count": 3
-    },
-    {
-      "value": "#fff",
-      "count": 2
     }
   ],
   "topSpacing": [
     {
       "value": "18px",
-      "count": 4
+      "count": 5
     },
     {
       "value": "7px",
@@ -216,6 +216,10 @@
       "count": 73
     },
     {
+      "file": "apps/landing/src/Mcp.tsx",
+      "count": 50
+    },
+    {
       "file": "apps/landing/src/Pricing.tsx",
       "count": 37
     },
@@ -229,7 +233,7 @@
     },
     {
       "file": "apps/landing/src/components/LlmReady.tsx",
-      "count": 15
+      "count": 17
     },
     {
       "file": "apps/landing/src/components/TerminalCard.tsx",
@@ -237,10 +241,6 @@
     },
     {
       "file": "apps/landing/src/components/showcase/RuleCardMockup.tsx",
-      "count": 10
-    },
-    {
-      "file": "apps/landing/src/components/showcase/TagsCardMockup.tsx",
       "count": 10
     }
   ],
@@ -313,30 +313,30 @@
       ]
     },
     {
-      "component": "apps/landing/src/Pricing.tsx",
-      "location": "apps/landing/src/Pricing.tsx:153",
+      "component": "apps/landing/src/Mcp.tsx",
+      "location": "apps/landing/src/Mcp.tsx:122",
       "entries": [
-        "bg-[#171717] (line 153)",
-        "text-[#fde047] (line 155)",
-        "text-[#a3a3a3] (line 161)"
+        "bg-[#f4f5f7] (line 122)",
+        "bg-[#171717] (line 123)",
+        "bg-[#f4f5f7] (line 207)"
       ]
     },
     {
-      "component": "apps/landing/src/Pricing.tsx",
-      "location": "apps/landing/src/Pricing.tsx:119",
+      "component": "apps/landing/src/Mcp.tsx",
+      "location": "apps/landing/src/Mcp.tsx:292",
       "entries": [
-        "gap-[13px] (line 119)",
-        "lg:gap-[72px] (line 153)",
-        "gap-[18px] (line 154)"
+        "mt-[18px] (line 292)"
       ]
     },
     {
-      "component": "apps/landing/src/Pricing.tsx",
-      "location": "apps/landing/src/Pricing.tsx:37",
+      "component": "apps/landing/src/Mcp.tsx",
+      "location": "apps/landing/src/Mcp.tsx:70",
       "entries": [
-        "rounded-[10px] (line 37)"
+        "tracking-[0.14em] (line 70)",
+        "sm:text-[44px] (line 73)",
+        "sm:leading-[1.15] (line 73)"
       ]
     }
   ],
-  "scanSeconds": 21
+  "scanSeconds": 27
 }

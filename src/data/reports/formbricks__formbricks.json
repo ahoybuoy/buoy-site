@@ -3,12 +3,12 @@
   "owner": "formbricks",
   "name": "formbricks",
   "description": "The Open Source Qualtrics Alternative",
-  "stars": 13438,
+  "stars": 13439,
   "homepage": "https://formbricks.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "9036b50d7f02d267889d04dd9d899e647d57a1f2",
-  "generatedAt": "2026-12-23T14:22:08.482Z",
+  "commit": "e92872ebb847c593989710a51a38a2c4230981a3",
+  "generatedAt": "2026-12-24T14:26:15.390Z",
   "cliVersion": "0.8.28",
   "score": 54,
   "tier": "OK",
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 89,
+    "hardcodedValueCount": 88,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 89,
+    "totalDriftCount": 88,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -57,7 +57,7 @@
       "path": "apps/web/modules/ui/components/editor/styles-editor.css",
       "issueCount": 50
     },
-    "componentCount": 388,
+    "componentCount": 379,
     "tokenCount": 287,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -71,13 +71,13 @@
     ]
   },
   "suggestions": [
-    "89 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/web/modules/ui/components/editor/styles-editor.css (50 issues)"
+    "88 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on apps/web/modules/ui/components/editor/styles-editor.css (50 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 46,
-      "action": "Replace the hardcoded values in all 89 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 88 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -132,14 +132,14 @@
     ]
   },
   "driftSummary": {
-    "total": 21,
-    "hardcodedValues": 89,
+    "total": 20,
+    "hardcodedValues": 88,
     "critical": 0,
     "warning": 7,
-    "info": 14
+    "info": 13
   },
   "driftByType": {
-    "hardcoded-value": 21
+    "hardcoded-value": 20
   },
   "topColors": [
     {
@@ -189,10 +189,6 @@
       "count": 1
     },
     {
-      "value": "100px",
-      "count": 1
-    },
-    {
       "value": "10px",
       "count": 1
     },
@@ -206,6 +202,10 @@
     },
     {
       "value": "-6px",
+      "count": 1
+    },
+    {
+      "value": "30px",
       "count": 1
     }
   ],
@@ -256,13 +256,6 @@
       "location": "apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/components/export-modal.tsx:206",
       "entries": [
         "pb-[7px] (line 206)"
-      ]
-    },
-    {
-      "component": "apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/summary/components/shareEmbedModal/success-view.tsx",
-      "location": "apps/web/app/(app)/workspaces/[workspaceId]/surveys/[surveyId]/(analysis)/summary/components/shareEmbedModal/success-view.tsx:45",
-      "entries": [
-        "py-[100px] (line 45)"
       ]
     },
     {
@@ -325,11 +318,18 @@
     },
     {
       "component": "packages/survey-ui/src/components/general/input.tsx",
-      "location": "packages/survey-ui/src/components/general/input.tsx:45",
+      "location": "packages/survey-ui/src/components/general/input.tsx:53",
       "entries": [
-        "focus-visible:ring-[3px] (line 45)"
+        "focus-visible:ring-[3px] (line 53)"
+      ]
+    },
+    {
+      "component": "packages/survey-ui/src/components/general/radio-group.tsx",
+      "location": "packages/survey-ui/src/components/general/radio-group.tsx:34",
+      "entries": [
+        "focus-visible:ring-[3px] (line 34)"
       ]
     }
   ],
-  "scanSeconds": 39
+  "scanSeconds": 44
 }

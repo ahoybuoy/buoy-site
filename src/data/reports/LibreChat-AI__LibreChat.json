@@ -3,18 +3,18 @@
   "owner": "LibreChat-AI",
   "name": "LibreChat",
   "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-  "stars": 48522,
+  "stars": 48561,
   "homepage": "https://librechat.ai/",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "f445c04b73675af84b80c66b4fa9c62a919620a8",
-  "generatedAt": "2026-12-23T14:37:57.560Z",
+  "commit": "f88d25989de7a797064aee37bad04adb6c8a5319",
+  "generatedAt": "2026-12-24T14:44:53.547Z",
   "cliVersion": "0.8.28",
-  "score": 80,
+  "score": 81,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 40,
+      "score": 41,
       "max": 60
     },
     "tokenHealth": {
@@ -31,13 +31,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 204,
+    "hardcodedValueCount": 203,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 205,
+    "totalDriftCount": 204,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -58,8 +58,8 @@
       "issueCount": 91
     },
     "uniqueSpacingValues": 3,
-    "componentCount": 2018,
-    "tokenCount": 607,
+    "componentCount": 2091,
+    "tokenCount": 609,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
     "notedCount": 2,
@@ -71,13 +71,13 @@
     ]
   },
   "suggestions": [
-    "204 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/client/src/theme/prose.css (91 issues)"
+    "203 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/client/src/theme/prose.css (91 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 20,
-      "action": "Replace the hardcoded values in 199 of the 204 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "points": 19,
+      "action": "Replace the hardcoded values in 198 of the 203 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -104,14 +104,14 @@
     ]
   },
   "driftSummary": {
-    "total": 37,
-    "hardcodedValues": 204,
+    "total": 36,
+    "hardcodedValues": 203,
     "critical": 0,
     "warning": 9,
-    "info": 28
+    "info": 27
   },
   "driftByType": {
-    "hardcoded-value": 36,
+    "hardcoded-value": 35,
     "repeated-pattern": 1
   },
   "topColors": [
@@ -205,7 +205,7 @@
     },
     {
       "file": "packages/chat/src/components/messages/Feedback.tsx",
-      "count": 4
+      "count": 5
     },
     {
       "file": "client/src/components/Nav/KeyboardShortcutsDialog.tsx",
@@ -226,24 +226,31 @@
     },
     {
       "component": "FeedbackOptionButton",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:51",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:60",
       "entries": [
-        "size: 1.1875rem (line 76)"
+        "size: 1.1875rem (line 88)"
+      ]
+    },
+    {
+      "component": "RatingAction",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:98",
+      "entries": [
+        "size: 1.1875rem (line 118)"
       ]
     },
     {
       "component": "FeedbackButtons",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:82",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:129",
       "entries": [
-        "size: 1.1875rem (line 112)",
-        "size: 1.1875rem (line 122)"
+        "size: 1.1875rem (line 161)"
       ]
     },
     {
       "component": "Feedback",
-      "location": "packages/chat/src/components/messages/Feedback.tsx:134",
+      "location": "packages/chat/src/components/messages/Feedback.tsx:184",
       "entries": [
-        "size: 1.1875rem (line 212)"
+        "size: 1.1875rem (line 270)",
+        "size: 0.875rem (line 314)"
       ]
     },
     {
@@ -264,10 +271,10 @@
     },
     {
       "component": "ActionButton",
-      "location": "packages/chat/src/components/parts/ActionButton.tsx:21",
+      "location": "packages/chat/src/components/parts/ActionButton.tsx:23",
       "entries": [
-        "size: 0.875rem (line 68)",
-        "size: 1.125rem (line 68)"
+        "size: 0.875rem (line 73)",
+        "size: 1.125rem (line 73)"
       ]
     },
     {
@@ -275,20 +282,6 @@
       "location": "client/src/components/Messages/Content/Mermaid/MermaidDialog.tsx:31",
       "entries": [
         "size: 1.125rem (line 126)"
-      ]
-    },
-    {
-      "component": "client/src/components/Artifacts/Artifacts.tsx",
-      "location": "client/src/components/Artifacts/Artifacts.tsx:568",
-      "entries": [
-        "rounded-t-[20px] (line 568)"
-      ]
-    },
-    {
-      "component": "client/src/components/Artifacts/Artifacts.tsx",
-      "location": "client/src/components/Artifacts/Artifacts.tsx:565",
-      "entries": [
-        "shadow-[0_-10px_60px_rgba(0,0,0,0.35)] (line 565)"
       ]
     },
     {
@@ -306,7 +299,16 @@
         "text-[11.5px] (line 291)",
         "text-[16px] (line 381)"
       ]
+    },
+    {
+      "component": "client/src/components/Nav/ShortcutRecorder.tsx",
+      "location": "client/src/components/Nav/ShortcutRecorder.tsx:192",
+      "entries": [
+        "text-[11.5px] (line 192)",
+        "text-[11.5px] (line 220)",
+        "text-[11.5px] (line 251)"
+      ]
     }
   ],
-  "scanSeconds": 49
+  "scanSeconds": 61
 }
