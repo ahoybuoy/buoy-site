@@ -12,6 +12,7 @@ import Footer from '../../../components/Footer.astro'
 import ReportView from '../../../components/ReportView.astro'
 import MarkPattern from '../../../components/MarkPattern.astro'
 import ScanForm from '../../../components/ScanForm.astro'
+import FreeSpots from '../../../components/FreeSpots.astro'
 import { allReports, type Report } from '../../../utils/reports'
 
 export const prerender = false
@@ -47,6 +48,10 @@ const title = report
 const description = report
   ? `Design health ${report.score ?? 'N/A'}/100 for ${report.repo}: hardcoded values, token health and the path to 100.`
   : `Buoy is scanning ${fullName} for design drift.`
+const findingCount = report
+  ? (report.driftSummary?.total ?? report.metrics.hardcodedValueCount)
+  : 0
+const findingLabel = findingCount === 1 ? 'finding' : 'findings'
 ---
 
 <Layout title={title} description={description} noindex canonical={curated ? `/reports/${curated.repo}` : undefined}>
@@ -64,7 +69,7 @@ const description = report
   )}
 
   {valid && report && (
-    <ReportView report={report} backHref="/scan" backLabel="← Scan another repository">
+    <ReportView report={report} backHref="/scan" backLabel="← Scan another repository" installSrc="scan">
       {pending && (
         <div slot="after-score" class="ui-wrap pt-8">
           <p class="ui-note" data-scan-poll={fullName}>A fresh scan is running; this page updates when it finishes.</p>
@@ -79,11 +84,18 @@ const description = report
               <p class="mt-2">Tokens, components and pages, and which pages each one reaches.</p>
             </a>
           )}
-          <div class="ui-card ui-card--pad">
-            <h2 class="text-[length:var(--text-h3)]">Keep it from drifting back</h2>
+          <div class="ui-card ui-card--pad" data-install-card="scan">
+            <h2 class="text-[length:var(--text-h3)]">Keep {report.repo} from drifting back</h2>
             <p class="mt-2">
-              Install the <a href="https://github.com/marketplace/buoy-design" class="ui-link">Buoy GitHub App</a> to get
-              these checks on every pull request, limited to the lines a PR adds and with a one-click fix when a token exists.
+              This scan scored <span class="ui-tnum">{report.score ?? 'N/A'}</span>/100
+              with <span class="ui-tnum">{findingCount.toLocaleString()}</span> {findingLabel}.
+              Install the Buoy GitHub App to run these checks on every pull request, limited to the lines a PR adds and with a one-click fix when a token exists.
+            </p>
+            <div class="ui-actions mt-6">
+              <a href="/install?src=scan" class="ui-btn ui-btn--primary" data-install-cta="scan">Install the GitHub App</a>
+            </div>
+            <p class="ui-note mt-3"><FreeSpots /></p>
+            <p class="mt-4">
               Or run <code class="ui-code">npx @buoy-design/cli drift check --staged</code> before each commit.
             </p>
             {curated && <p class="ui-note mt-3">This repository also has a <a href={`/reports/${curated.repo}`} class="ui-rowlink">curated report</a>, refreshed daily.</p>}
