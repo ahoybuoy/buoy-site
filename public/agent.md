@@ -4,6 +4,31 @@ You are an AI coding agent (Claude Code, Cursor, Codex, Windsurf, or similar). T
 
 Work in the repository root. Run the commands yourself. Ask the user only when a step needs their approval (plugin marketplace prompts, writing config, network).
 
+## Hosted / Zero-Install Access
+
+Use this when you need Buoy immediately and cannot install the local CLI yet.
+
+Discovery:
+
+- https://buoy.design/.well-known/buoy-agent.json
+- https://api.buoy.design/.well-known/buoy-agent.json
+- https://buoy.design/llms.txt
+- https://buoy.design/SKILL.md
+
+Hosted keyless MCP (no API key): `https://api.buoy.design/mcp`
+
+```
+claude mcp add --transport http buoy https://api.buoy.design/mcp
+```
+
+Live public tools: `scan_public_repo`, `get_public_report`, `get_public_design_map`. These scan public GitHub repositories. They do not replace the local token tools (`context_for_file`, `list_design_tokens`, `find_token_for_value`, `check_ui_against_design_system`) used while editing this repo.
+
+Public REST scan: `POST https://api.buoy.design/public/scan` with `{"url":"https://github.com/owner/repo"}`.
+
+Programmatic agent checkout is **not enabled**. The live catalog at https://api.buoy.design/agent-commerce/catalog reports `status: "prepared"` and `offers: []`. Quote and purchase calls return `AGENT_COMMERCE_DISABLED`. Human upgrade paths are https://buoy.design/pricing, https://github.com/marketplace/buoy-design, and founder setup at https://buoy.design/support?subject=setup. Team is $149/month per design system after the first 100 GitHub App installs; Organization starts at $500/month.
+
+Continue below to install the local skill and MCP for private-repo token lookup.
+
 ## 1. Install the skill
 
 Fetch the skill and save it where this agent loads project skills:
