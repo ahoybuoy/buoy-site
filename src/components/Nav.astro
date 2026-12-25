@@ -4,7 +4,6 @@ import { siteConfig } from '../config'
 
 // `layout="full"` widens the bar to the window; `alignment` is accepted for old callers and ignored.
 const { layout = 'contained' } = Astro.props
-const APP_URL = 'https://github.com/marketplace/buoy-design'
 
 const featureItems = [
   { label: 'Drift Detection', href: '/features/drift-detection', description: 'Find design inconsistencies' },
@@ -95,7 +94,7 @@ const plainLinks = [
           <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/>
         </svg>
       </button>
-      <a href={APP_URL} target="_blank" rel="noopener noreferrer" class="ui-btn ui-btn--primary ui-btn--sm">Install the app</a>
+      <a href="/#setup" class="ui-btn ui-btn--primary ui-btn--sm">Set up Buoy</a>
       <button type="button" class="site-menu-btn" id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
         <span class="site-swap" aria-hidden="true">
           <svg class="site-swap-a" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3.5 6.5h13M3.5 13.5h13"/></svg>

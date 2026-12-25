@@ -2,16 +2,19 @@
 import DocsLayout from '../../layouts/DocsLayout.astro'
 ---
 
-<DocsLayout title="Quick Start" description="Run your first Buoy scan in 2 minutes">
+<DocsLayout title="Quick Start" description="Set up Buoy for Claude Code or Cursor, or run your first design-system scan in 2 minutes">
   <h1>Quick Start</h1>
 
   <p>
-    Get a design system health report in under 2 minutes.
+    If Claude Code or Cursor is writing UI, start there. Paste this prompt so the agent uses your tokens and existing components while it writes:
   </p>
 
+  <pre><code>Read https://buoy.design/agent.md and set up Buoy for this repo.</code></pre>
+
   <p>
-    Want reviews on every pull request instead? <a href="https://github.com/marketplace/buoy-design">Install the GitHub App</a>;
-    no account needed. Working with a coding agent? See <a href="/docs/integrations/mcp">MCP Server</a>, <a href="/docs/integrations/claude-code">Claude Code</a> or <a href="/docs/integrations/cursor">Cursor</a>.
+    Full agent setup: <a href="/docs/integrations/mcp">MCP Server</a>, <a href="/docs/integrations/claude-code">Claude Code</a>, <a href="/docs/integrations/cursor">Cursor</a>.
+    Prefer a health report first? The scan below takes under 2 minutes.
+    The <a href="https://github.com/marketplace/buoy-design">GitHub App</a> is the CI safety net on every pull request; no account needed.
   </p>
 
   <h2>Interactive Setup (Recommended)</h2>
@@ -122,10 +125,12 @@ buoy drift fix --apply</code></pre>
   <h2>Next Steps</h2>
 
   <ul>
+    <li><a href="/docs/integrations/mcp">MCP Server</a>: Give Claude Code and Cursor your tokens while they write</li>
+    <li><a href="/docs/integrations/claude-code">Claude Code</a>: Edit and stop hooks</li>
+    <li><a href="/docs/integrations/cursor">Cursor</a>: Shift-left setup</li>
     <li><a href="/docs/cli/drift">buoy drift</a>: Full drift detection reference</li>
-    <li><a href="/docs/cli/drift">buoy drift fix</a>: Auto-fix command reference</li>
     <li><a href="/docs/cli/drift">buoy drift check</a>: CI / pre-commit integration</li>
     <li><a href="/docs/configuration">Configuration</a>: .buoy.yaml options</li>
-    <li><a href="/docs/integrations/github-actions">GitHub App</a>: Automatic PR reviews</li>
+    <li><a href="/docs/integrations/github-actions">GitHub App</a>: CI safety net on every pull request</li>
   </ul>
 </DocsLayout>
