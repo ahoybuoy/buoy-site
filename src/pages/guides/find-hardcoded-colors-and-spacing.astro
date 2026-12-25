@@ -69,12 +69,14 @@ const faqs = [
     <li><strong>ESLint with Tailwind:</strong> <code>tailwindcss/no-arbitrary-value</code> from <code>eslint-plugin-tailwindcss</code> flags arbitrary classes.</li>
   </ul>
   <blockquote class="gl-pull"><p>Lint rules are strict by design: they do not know which literal equals an existing token, so they cannot suggest the fix.</p></blockquote>
-  <p>They also fire on the correct literals above unless you add exceptions.</p>
+  <p>They also fire on the correct literals above unless you add exceptions. For where ESLint stops and a token-aware scan starts, see <a href="/compare/eslint">Buoy vs ESLint</a>.</p>
 
   <h2>A token-aware scan</h2>
   <p>
     A scanner that reads your tokens can tell <code>#2563eb</code> apart from a random blue: if
     <code>--color-primary</code> holds exactly that value, the fix is a one-line swap.
+    Style Dictionary can export those tokens into CSS or JSON; it does not check that components use them.
+    See <a href="/compare/style-dictionary">Buoy vs Style Dictionary</a>.
   </p>
   <figure class="gl-diff">
     <pre><code><span class="ui-t-dim">/* --color-primary: #2563eb */</span>
