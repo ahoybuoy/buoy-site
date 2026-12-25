@@ -45,6 +45,11 @@ const faqs = [
     {s.findings.toLocaleString()} hardcoded-value findings in {s.components.toLocaleString()} components
     (<a href="/reports">reports</a>).
   </p>
+  <p>
+    A token swapped for a matching literal often renders the same, so screenshot tools miss it.
+    See <a href="/compare/chromatic">Buoy vs Chromatic</a> and <a href="/compare/percy">Buoy vs Percy</a>
+    for how visual regression differs from scanning the code.
+  </p>
 
   <figure class="gl-diff">
     <pre><code><span class="ui-t-dim">// A token regression</span>
@@ -58,7 +63,7 @@ const faqs = [
     <li><strong>Deadlines.</strong> A literal is faster than finding the token.</li>
     <li><strong>Missing tokens.</strong> If the scale has no value between 12px and 16px, someone writes 14px.</li>
     <li><strong>Copy-paste</strong> from other files, Stack Overflow and design tool exports.</li>
-    <li><strong>AI coding assistants.</strong> They write working code with literal values unless they are given the tokens.</li>
+    <li><strong>AI coding assistants.</strong> They write working code with literal values unless they are given the tokens. Asking a model to review those PRs is a different job from scanning them; see <a href="/compare/llm-code-review">Buoy vs LLM code review</a>.</li>
   </ul>
 
   <h2>Why it matters</h2>
