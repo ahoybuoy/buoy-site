@@ -5,6 +5,20 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 
+// Redirect stubs and utility pages stay out of the sitemap. Keep in sync with
+// the noindex flags on /founding-member/success, /ds, /status and /unsubscribe.
+const SITEMAP_EXCLUDE = new Set([
+  '/docs/integrations/figma',
+  '/features/coverage',
+  '/features/prop-consistency',
+  '/integrations/storybook',
+  '/unsubscribe',
+  '/founding-member/success',
+  '/ds',
+  '/ds.astro',
+  '/status',
+]);
+
 // https://astro.build/config
 export default defineConfig({
   site: 'https://buoy.design',
@@ -21,9 +35,16 @@ export default defineConfig({
   },
   integrations: [
     react(),
-    // Indexable pages only: no API routes, downloads, on-demand scan results or 404.
+    // Indexable pages only: no API routes, downloads, on-demand scan results,
+    // 404, redirect stubs, or utility pages that carry noindex.
     sitemap({
-      filter: (page) => !/\/(api|downloads)\//.test(page) && !/\/scan\/[^/]+\/[^/]+/.test(page) && !page.endsWith('/404/'),
+      filter: (page) => {
+        if (/\/(api|downloads)\//.test(page) || /\/scan\/[^/]+\/[^/]+/.test(page) || page.endsWith('/404/')) {
+          return false;
+        }
+        const path = new URL(page).pathname.replace(/\/$/, '') || '/';
+        return !SITEMAP_EXCLUDE.has(path);
+      },
     }),
   ],
   vite: {
