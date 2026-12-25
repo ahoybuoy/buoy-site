@@ -81,6 +81,7 @@ const structuredData = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []
 
     <!-- Analytics: Cloudflare Web Analytics is enabled on the Pages project and injects its own beacon. Custom events go to /api/track. -->
     <slot name="head" />
+    <script is:inline defer src="https://umami.lg.media/u.js" data-website-id="c4ab70d5-520f-4b1f-ac62-2c8a74002bf6" data-domains="buoy.design,www.buoy.design"></script>
   </head>
   <body class="min-h-screen bg-navy-dark text-light antialiased">
     <slot />
