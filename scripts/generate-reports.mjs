@@ -19,7 +19,7 @@ import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { promisify } from "node:util";
-import { reuseReport } from "./report-reuse.mjs";
+import { refreshReports, reuseReport } from "./report-reuse.mjs";
 
 const run = promisify(execFile);
 const TIMEOUT_MS = Number(process.env.REPORT_TIMEOUT_MS || 15 * 60 * 1000);
@@ -133,7 +133,7 @@ function samples(drifts) {
     }));
 }
 
-async function report(fullName) {
+async function prepareReport(fullName) {
   const [owner, name] = fullName.split("/");
   const meta = await gh(`repos/${fullName}`);
   const metadata = {
@@ -166,10 +166,14 @@ async function report(fullName) {
       return;
     }
   }
+  return () => scanReport({ fullName, owner, name, metadata, remote, output });
+}
+
+async function scanReport({ fullName, owner, name, metadata, remote, output }) {
   const dir = await mkdtemp(join(tmpdir(), "buoy-report-"));
   const started = Date.now();
   try {
-    await run("git", ["clone", "--depth", "1", "--branch", meta.default_branch, "--single-branch", remote, dir], { maxBuffer: 64 * 1024 * 1024, timeout: TIMEOUT_MS });
+    await run("git", ["clone", "--depth", "1", "--branch", metadata.defaultBranch, "--single-branch", remote, dir], { maxBuffer: 64 * 1024 * 1024, timeout: TIMEOUT_MS });
     const sha = (await run("git", ["rev-parse", "HEAD"], { cwd: dir })).stdout.trim();
     const health = await buoy(dir, ["show", "health", "--json"]);
     let drift = { drifts: [], summary: { total: 0, critical: 0, warning: 0, info: 0 } };
@@ -210,19 +214,17 @@ async function report(fullName) {
 }
 
 const targets = process.argv.slice(2).length ? process.argv.slice(2) : REPOS;
-let failed = 0;
-for (const fullName of targets) {
-  try {
-    await report(fullName);
-  } catch (error) {
-    failed++;
+const failed = await refreshReports(targets, {
+  scheduled: process.env.GITHUB_EVENT_NAME === "schedule",
+  prepare: prepareReport,
+  onFailure(fullName, error) {
     const reason = error.killed ? `timed out after ${Math.round(TIMEOUT_MS / 60000)} min` : error.message?.split("\n")[0];
     console.error(`${fullName}: FAILED ${reason}`);
     // The first line is only "Command failed: <cmd>"; the cause is in stderr.
     const detail = String(error.stderr ?? "").trim().split("\n").filter((line) => !line.startsWith("npm warn")).slice(-15);
     if (!error.killed && detail.length) console.error(detail.map((line) => `  ${line}`).join("\n"));
-  }
-}
+  },
+});
 console.log(`${targets.length - failed}/${targets.length} reports refreshed`);
 // Only fail the job when nothing worked; a few slow repos are normal.
 if (failed === targets.length) process.exit(1);

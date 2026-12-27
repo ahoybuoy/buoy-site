@@ -18,3 +18,25 @@ export async function reuseReport(previous, { repo, cliVersion, generator, metad
   }
   return { ...previous, ...metadata };
 }
+
+// Only overlap lightweight scheduled checks. A cache hit writes its own file
+// immediately. A miss returns a deferred clone and scan for the serial loop.
+export async function refreshReports(targets, { scheduled, prepare, onFailure }) {
+  // An explicit list may repeat a target. Preserve sequential writes in that case.
+  const width = scheduled && new Set(targets).size === targets.length ? 4 : 1;
+  let failed = 0;
+  for (let i = 0; i < targets.length; i += width) {
+    const batch = targets.slice(i, i + width);
+    const plans = await Promise.allSettled(batch.map((target) => prepare(target)));
+    for (const [index, plan] of plans.entries()) {
+      try {
+        if (plan.status === "rejected") throw plan.reason;
+        if (plan.value) await plan.value();
+      } catch (error) {
+        failed++;
+        onFailure(batch[index], error);
+      }
+    }
+  }
+  return failed;
+}
