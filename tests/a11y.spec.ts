@@ -1,27 +1,18 @@
 import { test, expect } from '@playwright/test';
+import { expectSiteNavigation } from './fixtures/navigation';
 
 test.describe('Accessibility basics', () => {
-  test('homepage has exactly 1 h1', async ({ page }) => {
+  test('homepage heading, image alternatives and navigation', async ({ page, isMobile }) => {
     await page.goto('/', { waitUntil: 'domcontentloaded' });
-    const h1s = page.locator('h1');
-    await expect(h1s).toHaveCount(1);
-  });
-
-  test('all images have alt text', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'domcontentloaded' });
-
-    const images = page.locator('img');
-    const count = await images.count();
-
-    for (let i = 0; i < count; i++) {
-      const alt = await images.nth(i).getAttribute('alt');
-      expect(alt, `Image ${i} missing alt attribute`).not.toBeNull();
-    }
-  });
-
-  test('nav landmark exists on homepage', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'domcontentloaded' });
-    await expect(page.locator('nav')).toBeVisible();
+    await test.step('homepage has exactly 1 h1', async () => {
+      await expect.soft(page.locator('h1')).toHaveCount(1);
+    });
+    await test.step('all images have alt text', async () => {
+      await expect.soft(page.locator('img:not([alt])')).toHaveCount(0);
+    });
+    await test.step('nav landmark exists on homepage', async () => {
+      await expectSiteNavigation(page, isMobile);
+    });
   });
 
   test('docs pages have main and article landmarks', async ({ page }) => {
