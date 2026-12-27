@@ -47,49 +47,41 @@ test.describe('Lead magnet form', () => {
 });
 
 test.describe('Support form', () => {
-  test.beforeEach(async ({ page }) => {
+  test('shows a pending submission and then confirms success', async ({ page }) => {
     await page.goto('/support', { waitUntil: 'domcontentloaded' });
-  });
 
-  test('successful submission shows success status', async ({ page }) => {
-    await page.route('**/api/support', (route) =>
-      route.fulfill({
-        status: 200,
-        contentType: 'application/json',
-        body: JSON.stringify({ message: 'Message sent successfully' }),
-      })
-    );
-
-    await page.locator('#name').fill('Test User');
-    await page.locator('#email').fill('test@example.com');
-    await page.locator('#subject').selectOption('general');
-    await page.locator('#message').fill('Hello, this is a test message.');
-    await page.locator('#support-form button[type="submit"]').click();
-
-    await expect(page.locator('#form-status')).toBeVisible();
-    await expect(page.locator('#form-status')).toContainText('Message sent');
-  });
-
-  test('button shows Sending... during submission', async ({ page }) => {
+    // Hold the mock response until the pending state has been observed.
+    let release!: () => void;
+    const ready = new Promise<void>((resolve) => { release = resolve; });
     await page.route('**/api/support', async (route) => {
-      // Delay response to observe loading state
-      await new Promise((r) => setTimeout(r, 500));
+      await ready;
       await route.fulfill({
         status: 200,
         contentType: 'application/json',
-        body: JSON.stringify({ message: 'Sent' }),
+        body: JSON.stringify({ message: 'Message sent successfully' }),
       });
     });
 
-    await page.locator('#name').fill('Test User');
-    await page.locator('#email').fill('test@example.com');
-    await page.locator('#subject').selectOption('general');
-    await page.locator('#message').fill('Test');
+    const submit = page.locator('#support-form button[type="submit"]');
+    try {
+      await test.step('the button stays disabled while the response is pending', async () => {
+        await page.locator('#name').fill('Test User');
+        await page.locator('#email').fill('test@example.com');
+        await page.locator('#subject').selectOption('general');
+        await page.locator('#message').fill('Hello, this is a test message.');
+        await submit.click();
+        await expect(submit).toContainText('Sending...');
+        await expect(submit).toBeDisabled();
+      });
+    } finally {
+      release();
+    }
 
-    const submitBtn = page.locator('#support-form button[type="submit"]');
-    await submitBtn.click();
-
-    await expect(submitBtn).toContainText('Sending...');
-    await expect(submitBtn).toBeDisabled();
+    await test.step('success is visible and the button is usable again', async () => {
+      const status = page.locator('#form-status');
+      await expect(status).toBeVisible();
+      await expect(status).toContainText('Message sent');
+      await expect(submit).toBeEnabled();
+    });
   });
 });
