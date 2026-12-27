@@ -16,9 +16,9 @@ AVOID:
 
 ### Validation
 
-Run before committing:
+Run both commands before committing.
+
 ```bash
-buoy check          # Quick validation
-buoy drift check    # Detailed drift analysis
-buoy fix --dry-run  # See suggested fixes
+buoy drift check          # Check for design drift
+buoy drift fix --dry-run  # Preview suggested fixes
 ```
