@@ -12,6 +12,7 @@
  *   Scheduled refreshes can reuse a verified, unchanged scan for up to a week.
  *   Manual runs always rescan.
  */
+import { isLocalInstallFailure } from "./install-retry.mjs";
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
@@ -37,7 +38,7 @@ async function resolveBuoy() {
       await run("npm", ["install", "--prefix", prefix, "--no-audit", "--no-fund", "--ignore-scripts", "@buoy-design/cli@latest"], { maxBuffer: 64 * 1024 * 1024 });
       break;
     } catch (error) {
-      if (attempt >= 5) throw error;
+      if (attempt >= 5 || isLocalInstallFailure(error)) throw error;
       console.error(`CLI install failed (attempt ${attempt}/5), retrying in 60s`);
       await new Promise((resolve) => setTimeout(resolve, 60_000));
     }
