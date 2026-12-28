@@ -3,12 +3,13 @@
   "owner": "knadh",
   "name": "listmonk",
   "description": "High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app.",
-  "stars": 24827,
+  "stars": 24878,
   "homepage": "https://listmonk.app",
   "language": "Go",
   "defaultBranch": "master",
-  "commit": "41ada938d582373bf9234847a8d04cfea19bfb36",
-  "generatedAt": "2026-12-24T15:01:18.210Z",
+  "commit": "09235d43331704aaa913bbbd892bd5e49b5d39fc",
+  "generator": "1a65380363c0a1c716eba57dd4536869202f7b3aed981b8975a85681c2e2e163",
+  "generatedAt": "2026-12-27T14:39:48.337Z",
   "cliVersion": "0.8.28",
   "score": null,
   "tier": "N/A",
@@ -31,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 74,
+    "hardcodedValueCount": 39,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 74,
+    "totalDriftCount": 39,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -47,18 +48,18 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 4,
+    "highDensityFileCount": 3,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#ddd",
-      "count": 5
+      "value": "#0055d4",
+      "count": 2
     },
     "worstFile": {
-      "path": "docs/docs/content/static/style.css",
-      "issueCount": 35
+      "path": "docs/static/i18n/style.css",
+      "issueCount": 21
     },
     "componentCount": 0,
-    "tokenCount": 9,
+    "tokenCount": 15,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
     "notedCount": 1,
@@ -85,89 +86,85 @@
   },
   "driftSummary": {
     "total": 5,
-    "hardcodedValues": 74,
+    "hardcodedValues": 39,
     "critical": 0,
-    "warning": 3,
-    "info": 2
+    "warning": 2,
+    "info": 3
   },
   "driftByType": {
     "hardcoded-value": 5
   },
   "topColors": [
     {
-      "value": "#ddd",
-      "count": 5
-    },
-    {
       "value": "#0055d4",
-      "count": 5
-    },
-    {
-      "value": "#f6f6f6",
-      "count": 4
-    },
-    {
-      "value": "#333",
-      "count": 3
-    },
-    {
-      "value": "#fff",
-      "count": 2
-    },
-    {
-      "value": "#eee",
-      "count": 2
-    },
-    {
-      "value": "#666",
       "count": 2
     },
     {
       "value": "#05a200",
       "count": 2
+    },
+    {
+      "value": "#ddd",
+      "count": 2
+    },
+    {
+      "value": "#ff3300",
+      "count": 1
+    },
+    {
+      "value": "#777",
+      "count": 1
+    },
+    {
+      "value": "#eee",
+      "count": 1
+    },
+    {
+      "value": "#aaa",
+      "count": 1
+    },
+    {
+      "value": "#666",
+      "count": 1
     }
   ],
   "topSpacing": [
     {
-      "value": "5px",
-      "count": 3
-    },
-    {
-      "value": "10px",
-      "count": 3
-    },
-    {
       "value": "15px",
       "count": 3
-    },
-    {
-      "value": "20px",
-      "count": 2
-    },
-    {
-      "value": "2rem",
-      "count": 2
     },
     {
       "value": "30px",
       "count": 2
     },
     {
-      "value": "-120px",
-      "count": 1
+      "value": "10px",
+      "count": 2
+    },
+    {
+      "value": "5px",
+      "count": 2
     },
     {
       "value": "0.4rem",
+      "count": 1
+    },
+    {
+      "value": "8px",
+      "count": 1
+    },
+    {
+      "value": "2px",
+      "count": 1
+    },
+    {
+      "value": "0.2em",
       "count": 1
     }
   ],
   "worstFiles": [
     {
-      "file": "docs/docs/content/static/style.css",
-      "count": 35
-    },
-    {
-      "file": "docs/i18n/style.css",
+      "file": "docs/static/i18n/style.css",
       "count": 21
     },
     {
@@ -179,23 +176,18 @@
       "count": 6
     },
     {
-      "file": "docs/site/static/static/style.css",
-      "count": 2
+      "file": "docs/static/static/docs.css",
+      "count": 1
+    },
+    {
+      "file": "docs/static/static/style.css",
+      "count": 1
     }
   ],
   "samples": [
     {
-      "component": "docs/docs/content/static/style.css",
-      "location": "docs/docs/content/static/style.css:2",
-      "entries": [
-        "colour: #fff (line 2)",
-        "colour: #333 (line 4)",
-        "shadow: 1px 1px 3px #ddd (line 6)"
-      ]
-    },
-    {
-      "component": "docs/i18n/style.css",
-      "location": "docs/i18n/style.css:7",
+      "component": "docs/static/i18n/style.css",
+      "location": "docs/static/i18n/style.css:7",
       "entries": [
         "font size: 16px (line 7)",
         "line height: 24px (line 8)",
@@ -203,11 +195,17 @@
       ]
     },
     {
-      "component": "docs/site/static/static/style.css",
-      "location": "docs/site/static/static/style.css:18",
+      "component": "docs/static/static/docs.css",
+      "location": "docs/static/static/docs.css:11",
       "entries": [
-        "letter spacing: -0.02em (line 18)",
-        "shadow: 0 8px 24px -12px rgb(16 42 80 / 0.25), (line 216)"
+        "font weight: 500 (line 11)"
+      ]
+    },
+    {
+      "component": "docs/static/static/style.css",
+      "location": "docs/static/static/style.css:212",
+      "entries": [
+        "shadow: 0 8px 24px -12px rgb(16 42 80 / 0.25), (line 212)"
       ]
     },
     {
@@ -224,10 +222,10 @@
       "location": "static/admin/assets/css/style.css:319",
       "entries": [
         "font size: 0.6em (line 319)",
-        "spacing: 10px (line 565)",
-        "radius: 0.3125rem (line 751)"
+        "spacing: 10px (line 570)",
+        "radius: 0.3125rem (line 756)"
       ]
     }
   ],
-  "scanSeconds": 3
+  "scanSeconds": 4
 }

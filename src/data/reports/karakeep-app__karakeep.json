@@ -3,12 +3,13 @@
   "owner": "karakeep-app",
   "name": "karakeep",
   "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
-  "stars": 31453,
+  "stars": 31530,
   "homepage": "https://karakeep.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "031c2ba6454b090b36a718bf0bcc0649ae238b39",
-  "generatedAt": "2026-12-24T15:01:14.308Z",
+  "commit": "7fb406c24d0febae30c328a0049f33084ceb3804",
+  "generator": "1a65380363c0a1c716eba57dd4536869202f7b3aed981b8975a85681c2e2e163",
+  "generatedAt": "2026-12-27T14:39:43.970Z",
   "cliVersion": "0.8.28",
   "score": 40,
   "tier": "OK",
@@ -31,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 379,
+    "hardcodedValueCount": 389,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 379,
+    "totalDriftCount": 389,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -57,7 +58,7 @@
       "path": "docs/src/css/custom.css",
       "issueCount": 73
     },
-    "componentCount": 875,
+    "componentCount": 897,
     "tokenCount": 87,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -72,13 +73,13 @@
     ]
   },
   "suggestions": [
-    "379 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on docs/src/css/custom.css (73 issues)"
+    "389 hardcoded values to extract — use `cn()` utility with Tailwind theme classes. Focus on docs/src/css/custom.css (73 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 377 of the 379 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 387 of the 389 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -133,14 +134,14 @@
     ]
   },
   "driftSummary": {
-    "total": 105,
-    "hardcodedValues": 379,
+    "total": 108,
+    "hardcodedValues": 389,
     "critical": 0,
     "warning": 20,
-    "info": 85
+    "info": 88
   },
   "driftByType": {
-    "hardcoded-value": 105
+    "hardcoded-value": 108
   },
   "topColors": [
     {
@@ -260,12 +261,10 @@
       ]
     },
     {
-      "component": "BookmarkHtmlHighlighterDom",
-      "location": "apps/mobile/components/bookmarks/BookmarkHtmlHighlighterDom.tsx:17",
+      "component": "BookmarkLinkVideoPreview",
+      "location": "apps/mobile/components/bookmarks/BookmarkLinkVideoPreview.tsx:31",
       "entries": [
-        "color: #fff (line 244)",
-        "color: #111 (line 244)",
-        "color: #98989f (line 255)"
+        "backgroundColor: #000 (line 115)"
       ]
     },
     {
@@ -273,6 +272,15 @@
       "location": "apps/mobile/components/bookmarks/BottomActions.tsx:558",
       "entries": [
         "color: #000 (line 707)"
+      ]
+    },
+    {
+      "component": "ReaderHeading",
+      "location": "apps/mobile/components/bookmarks/ReaderHeading.tsx:55",
+      "entries": [
+        "color: #fff (line 183)",
+        "color: #111 (line 183)",
+        "color: rgba(255, 255, 255, 0.9) (line 232)"
       ]
     },
     {
@@ -284,18 +292,10 @@
       ]
     },
     {
-      "component": "BookmarkView",
-      "location": "apps/mobile/app/dashboard/bookmarks/[slug]/index.tsx:48",
-      "entries": [
-        "color: #fff (line 193)",
-        "color: #000 (line 193)"
-      ]
-    },
-    {
       "component": "BookmarkActionsSection",
-      "location": "apps/mobile/app/dashboard/bookmarks/[slug]/info.tsx:356",
+      "location": "apps/mobile/app/dashboard/bookmarks/[slug]/info.tsx:593",
       "entries": [
-        "color: #ebb434 (line 407)"
+        "color: #ebb434 (line 644)"
       ]
     },
     {
@@ -338,5 +338,5 @@
       ]
     }
   ],
-  "scanSeconds": 27
+  "scanSeconds": 28
 }

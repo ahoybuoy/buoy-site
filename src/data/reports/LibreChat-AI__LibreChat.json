@@ -3,12 +3,13 @@
   "owner": "LibreChat-AI",
   "name": "LibreChat",
   "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-  "stars": 48561,
+  "stars": 48649,
   "homepage": "https://librechat.ai/",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "f88d25989de7a797064aee37bad04adb6c8a5319",
-  "generatedAt": "2026-12-24T14:44:53.547Z",
+  "commit": "7e4744a7e44ca47492ee78a00e381cfd920ab1e7",
+  "generator": "1a65380363c0a1c716eba57dd4536869202f7b3aed981b8975a85681c2e2e163",
+  "generatedAt": "2026-12-27T14:22:40.558Z",
   "cliVersion": "0.8.28",
   "score": 81,
   "tier": "Great",
@@ -31,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 203,
+    "hardcodedValueCount": 202,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 204,
+    "totalDriftCount": 203,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -57,8 +58,8 @@
       "path": "packages/client/src/theme/prose.css",
       "issueCount": 91
     },
-    "uniqueSpacingValues": 3,
-    "componentCount": 2091,
+    "uniqueSpacingValues": 4,
+    "componentCount": 2183,
     "tokenCount": 609,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
@@ -71,13 +72,13 @@
     ]
   },
   "suggestions": [
-    "203 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/client/src/theme/prose.css (91 issues)"
+    "202 hardcoded values to extract — extend your tailwind.config theme instead of arbitrary values. Focus on packages/client/src/theme/prose.css (91 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 19,
-      "action": "Replace the hardcoded values in 198 of the 203 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "action": "Replace the hardcoded values in 197 of the 202 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
@@ -105,7 +106,7 @@
   },
   "driftSummary": {
     "total": 36,
-    "hardcodedValues": 203,
+    "hardcodedValues": 202,
     "critical": 0,
     "warning": 9,
     "info": 27
@@ -174,11 +175,11 @@
       "count": 5
     },
     {
-      "value": "1.125rem",
+      "value": "1em",
       "count": 4
     },
     {
-      "value": "1em",
+      "value": "0.8em",
       "count": 4
     }
   ],
@@ -208,11 +209,11 @@
       "count": 5
     },
     {
-      "file": "client/src/components/Nav/KeyboardShortcutsDialog.tsx",
+      "file": "packages/client/src/components/Dropdown.css",
       "count": 4
     },
     {
-      "file": "packages/client/src/components/Dropdown.css",
+      "file": "packages/client/src/theme/syntax.css",
       "count": 4
     }
   ],
@@ -221,7 +222,7 @@
       "component": "RunCode",
       "location": "client/src/components/Messages/Content/RunCode.tsx:23",
       "entries": [
-        "size: 1.125rem (line 129)"
+        "size: 1rem (line 126)"
       ]
     },
     {
@@ -274,14 +275,14 @@
       "location": "packages/chat/src/components/parts/ActionButton.tsx:23",
       "entries": [
         "size: 0.875rem (line 73)",
-        "size: 1.125rem (line 73)"
+        "size: 1rem (line 73)"
       ]
     },
     {
       "component": "MermaidDialog",
       "location": "client/src/components/Messages/Content/Mermaid/MermaidDialog.tsx:31",
       "entries": [
-        "size: 1.125rem (line 126)"
+        "size: 1rem (line 126)"
       ]
     },
     {
@@ -297,7 +298,7 @@
       "entries": [
         "text-[11.5px] (line 180)",
         "text-[11.5px] (line 291)",
-        "text-[16px] (line 381)"
+        "text-[11.5px] (line 399)"
       ]
     },
     {
@@ -310,5 +311,5 @@
       ]
     }
   ],
-  "scanSeconds": 61
+  "scanSeconds": 66
 }

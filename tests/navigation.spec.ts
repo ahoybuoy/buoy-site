@@ -1,5 +1,12 @@
 import { test, expect } from '@playwright/test';
 
+const sections = [
+  ['Features', '/features/drift-detection'],
+  ['Use Cases', '/one-command'],
+  ['Compare', '/compare/llm-code-review'],
+];
+
+// Every comparison page is linked from the Compare menu.
 const compareHrefs = [
   '/compare/llm-code-review',
   '/compare/coderabbit',
@@ -12,104 +19,69 @@ const compareHrefs = [
   '/compare/style-dictionary',
 ];
 
-test.describe('Desktop navigation', () => {
-  test.skip(({ isMobile }) => isMobile, 'Desktop-only tests');
-  test.use({ viewport: { width: 1280, height: 720 } });
+test('homepage navigation', async ({ page, isMobile }) => {
+  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  const header = page.getByRole('banner');
 
-  test.beforeEach(async ({ page }) => {
-    await page.goto('/', { waitUntil: 'domcontentloaded' });
+  await test.step('home, installation and integration destinations', async () => {
+    const home = header.getByRole('link', { name: 'Buoy home' });
+    await expect.soft(home).toBeVisible();
+    await expect.soft(home).toHaveAttribute('href', '/');
+    const install = header.getByRole('link', { name: 'Install the app' });
+    await expect.soft(install).toBeVisible();
+    await expect.soft(install).toHaveAttribute('href', 'https://github.com/marketplace/buoy-design');
+
+    // Integrations are now in the homepage stack list.
+    const react = page.getByRole('main').getByRole('link', { name: 'React', exact: true });
+    await expect.soft(react).toBeVisible();
+    await expect.soft(react).toHaveAttribute('href', '/integrations/react');
   });
 
-  test('logo links to homepage', async ({ page }) => {
-    const logo = page.locator('a.site-logo');
-    await expect(logo).toBeVisible();
-    await expect(logo).toHaveAttribute('href', '/');
-  });
-
-  test('Features dropdown opens on hover and contains expected link', async ({ page }) => {
-    const trigger = page.locator('.site-dd').filter({ hasText: 'Features' });
-    const dropdown = trigger.locator('.site-dd-panel');
-
-    await expect(dropdown).not.toBeVisible();
-    await trigger.hover();
-    await expect(dropdown).toBeVisible();
-    await expect(dropdown.locator('a[href="/features/drift-detection"]')).toBeVisible();
-  });
-
-  test('Use Cases dropdown opens on hover and contains expected link', async ({ page }) => {
-    const trigger = page.locator('.site-dd').filter({ hasText: 'Use Cases' });
-    const dropdown = trigger.locator('.site-dd-panel');
-
-    await trigger.hover();
-    await expect(dropdown).toBeVisible();
-    await expect(dropdown.locator('a[href="/one-command"]')).toBeVisible();
-  });
-
-  test('Compare dropdown opens on hover and lists every comparison page', async ({ page }) => {
-    const trigger = page.locator('.site-dd').filter({ hasText: 'Compare' });
-    const dropdown = trigger.locator('.site-dd-panel');
-
-    await trigger.hover();
-    await expect(dropdown).toBeVisible();
-    await expect(dropdown.locator('a')).toHaveCount(compareHrefs.length);
-    for (const href of compareHrefs) {
-      await expect(dropdown.locator(`a[href="${href}"]`)).toBeVisible();
+  await test.step('footer links', async () => {
+    const footer = page.getByRole('navigation', { name: 'Footer' });
+    for (const href of ['/privacy', '/terms', '/support']) {
+      await expect.soft(footer.locator(`a[href="${href}"]`)).toBeVisible();
     }
   });
 
-  test('Docs and Pricing are direct links', async ({ page }) => {
-    const desktopNav = page.locator('nav.site-links');
-    await expect(desktopNav.locator('a[href="/docs"]')).toBeVisible();
-    await expect(desktopNav.locator('a[href="/pricing"]')).toBeVisible();
-  });
+  if (isMobile) {
+    await test.step('open the menu, check its sections and links, then close it', async () => {
+      const button = header.getByRole('button', { name: 'Menu', exact: true });
+      const menu = header.locator('#mobile-menu');
+      await expect(menu).toBeHidden();
+      await button.click();
+      await expect(menu).toBeVisible();
+      for (const [name, href] of sections) {
+        await expect.soft(menu.getByText(name, { exact: true })).toBeVisible();
+        await expect.soft(menu.locator(`a[href="${href}"]`)).toBeVisible();
+      }
+      for (const href of ['/docs', '/pricing', ...compareHrefs]) {
+        await expect.soft(menu.locator(`a[href="${href}"]`)).toBeVisible();
+      }
+      await button.click();
+      await expect(menu).toBeHidden();
+    });
+    return;
+  }
 
-  test('Install the app CTA is visible', async ({ page }) => {
-    await expect(page.locator('.site-actions a.ui-btn--primary')).toBeVisible();
-    await expect(page.locator('.site-actions a.ui-btn--primary')).toHaveText('Install the app');
-  });
-});
-
-test.describe('Mobile navigation', () => {
-  test.skip(({ isMobile }) => !isMobile, 'Mobile-only tests');
-
-  test.beforeEach(async ({ page }) => {
-    await page.goto('/', { waitUntil: 'domcontentloaded' });
-  });
-
-  test('mobile menu button toggles menu visibility', async ({ page }) => {
-    const button = page.locator('#mobile-menu-button');
-    const menu = page.locator('#mobile-menu');
-
-    await expect(menu).toBeHidden();
-    await button.click();
-    await expect(menu).toBeVisible();
-    await button.click();
-    await expect(menu).toBeHidden();
-  });
-
-  test('mobile menu shows section headers and compare links', async ({ page }) => {
-    await page.locator('#mobile-menu-button').click();
-    const menu = page.locator('#mobile-menu');
-
-    await expect(menu).toBeVisible();
-    await expect(menu.getByText('Features', { exact: true })).toBeVisible();
-    await expect(menu.getByText('Use Cases', { exact: true })).toBeVisible();
-    await expect(menu.getByText('Compare', { exact: true })).toBeVisible();
-    await expect(menu.locator('a[href="/docs"]')).toBeVisible();
-    await expect(menu.locator('a[href="/pricing"]')).toBeVisible();
-    for (const href of compareHrefs) {
-      await expect(menu.locator(`a[href="${href}"]`)).toBeVisible();
+  const main = header.getByRole('navigation', { name: 'Main', exact: true });
+  await test.step('Docs and Pricing are direct links', async () => {
+    for (const href of ['/docs', '/pricing']) {
+      await expect.soft(main.locator(`a[href="${href}"]`)).toBeVisible();
     }
   });
-});
-
-test.describe('Footer', () => {
-  test('contains key links', async ({ page }) => {
-    await page.goto('/', { waitUntil: 'domcontentloaded' });
-    const footer = page.locator('footer');
-
-    await expect(footer.locator('a[href="/privacy"]')).toBeVisible();
-    await expect(footer.locator('a[href="/terms"]')).toBeVisible();
-    await expect(footer.locator('a[href="/support"]')).toBeVisible();
-  });
+  for (const [name, href] of sections) {
+    await test.step(`${name} reveals its destination on hover`, async () => {
+      const link = main.locator(`a[href="${href}"]`);
+      await expect(link).toBeHidden();
+      await main.getByRole('button', { name, exact: true }).hover();
+      await expect(link).toBeVisible();
+      if (name === 'Compare') {
+        for (const compareHref of compareHrefs) {
+          await expect.soft(main.locator(`a[href="${compareHref}"]`)).toBeVisible();
+        }
+        await expect.soft(main.locator('a[href^="/compare/"]')).toHaveCount(compareHrefs.length);
+      }
+    });
+  }
 });

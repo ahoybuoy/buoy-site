@@ -9,16 +9,22 @@
  *   published one (installed once per run, outside the scanned repos).
  *   REPORT_TIMEOUT_MS caps each CLI call (default 15 min) so one huge repo
  *   cannot stall a scheduled run; a repo that times out keeps its last report.
+ *   Scheduled refreshes can reuse a verified, unchanged scan for up to a week.
+ *   Manual runs always rescan.
  */
+import { isLocalInstallFailure } from "./install-retry.mjs";
 import { execFile } from "node:child_process";
+import { createHash } from "node:crypto";
 import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { promisify } from "node:util";
+import { refreshReports, reuseReport } from "./report-reuse.mjs";
 
 const run = promisify(execFile);
 const TIMEOUT_MS = Number(process.env.REPORT_TIMEOUT_MS || 15 * 60 * 1000);
 const OUT_DIR = new URL("../src/data/reports/", import.meta.url);
+const generator = createHash("sha256").update(await readFile(new URL(import.meta.url))).digest("hex");
 // Install the CLI once, outside the scanned repos. `npx` run inside a repo
 // applies that repo's npm settings: Ghost pins an exact Node version in
 // devEngines, and npx refused to start on the runner's newer patch release.
@@ -32,7 +38,7 @@ async function resolveBuoy() {
       await run("npm", ["install", "--prefix", prefix, "--no-audit", "--no-fund", "--ignore-scripts", "@buoy-design/cli@latest"], { maxBuffer: 64 * 1024 * 1024 });
       break;
     } catch (error) {
-      if (attempt >= 5) throw error;
+      if (attempt >= 5 || isLocalInstallFailure(error)) throw error;
       console.error(`CLI install failed (attempt ${attempt}/5), retrying in 60s`);
       await new Promise((resolve) => setTimeout(resolve, 60_000));
     }
@@ -127,13 +133,47 @@ function samples(drifts) {
     }));
 }
 
-async function report(fullName) {
+async function prepareReport(fullName) {
   const [owner, name] = fullName.split("/");
   const meta = await gh(`repos/${fullName}`);
+  const metadata = {
+    description: meta.description, stars: meta.stargazers_count, homepage: meta.homepage,
+    language: meta.language, defaultBranch: meta.default_branch,
+  };
+  const output = new URL(`${owner}__${name}.json`, OUT_DIR);
+  const remote = `https://github.com/${fullName}.git`;
+  if (process.env.GITHUB_EVENT_NAME === "schedule") {
+    let previous;
+    try {
+      previous = JSON.parse(await readFile(output, "utf8"));
+    } catch (error) {
+      if (error.code !== "ENOENT" && !(error instanceof SyntaxError)) throw error;
+    }
+    const reused = await reuseReport(previous, {
+      repo: fullName, cliVersion: CLI.version, generator, metadata,
+      head: async () => {
+        const ref = `refs/heads/${meta.default_branch}`;
+        const { stdout } = await run("git", ["ls-remote", "--refs", remote, ref], {
+          timeout: Math.min(TIMEOUT_MS, 30_000),
+        });
+        const [sha, found, extra] = stdout.trim().split("\t");
+        return found === ref && extra === undefined ? sha : null;
+      },
+    });
+    if (reused) {
+      await writeFile(output, JSON.stringify(reused, null, 2) + "\n");
+      console.log(`${fullName}: reused scan of ${reused.commit} from ${reused.generatedAt}`);
+      return;
+    }
+  }
+  return () => scanReport({ fullName, owner, name, metadata, remote, output });
+}
+
+async function scanReport({ fullName, owner, name, metadata, remote, output }) {
   const dir = await mkdtemp(join(tmpdir(), "buoy-report-"));
   const started = Date.now();
   try {
-    await run("git", ["clone", "--depth", "1", "--branch", meta.default_branch, "--single-branch", `https://github.com/${fullName}.git`, dir], { maxBuffer: 64 * 1024 * 1024, timeout: TIMEOUT_MS });
+    await run("git", ["clone", "--depth", "1", "--branch", metadata.defaultBranch, "--single-branch", remote, dir], { maxBuffer: 64 * 1024 * 1024, timeout: TIMEOUT_MS });
     const sha = (await run("git", ["rev-parse", "HEAD"], { cwd: dir })).stdout.trim();
     const health = await buoy(dir, ["show", "health", "--json"]);
     let drift = { drifts: [], summary: { total: 0, critical: 0, warning: 0, info: 0 } };
@@ -148,8 +188,7 @@ async function report(fullName) {
     for (const d of drift.drifts) byType[d.type] = (byType[d.type] ?? 0) + 1;
     const out = {
       repo: fullName, owner, name,
-      description: meta.description, stars: meta.stargazers_count, homepage: meta.homepage, language: meta.language,
-      defaultBranch: meta.default_branch, commit: sha,
+      ...metadata, commit: sha, generator,
       generatedAt: new Date().toISOString(),
       cliVersion: CLI.version,
       score: health.score, tier: health.tier, pillars: health.pillars, metrics: health.metrics, suggestions: health.suggestions,
@@ -167,7 +206,7 @@ async function report(fullName) {
       samples: samples(drift.drifts),
       scanSeconds: Math.round((Date.now() - started) / 1000),
     };
-    await writeFile(new URL(`${owner}__${name}.json`, OUT_DIR), JSON.stringify(out, null, 2) + "\n");
+    await writeFile(output, JSON.stringify(out, null, 2) + "\n");
     console.log(`${fullName}: score ${out.score} (${out.tier}), ${out.metrics.hardcodedValueCount} hardcoded, ${out.scanSeconds}s`);
   } finally {
     await rm(dir, { recursive: true, force: true });
@@ -175,19 +214,17 @@ async function report(fullName) {
 }
 
 const targets = process.argv.slice(2).length ? process.argv.slice(2) : REPOS;
-let failed = 0;
-for (const fullName of targets) {
-  try {
-    await report(fullName);
-  } catch (error) {
-    failed++;
+const failed = await refreshReports(targets, {
+  scheduled: process.env.GITHUB_EVENT_NAME === "schedule",
+  prepare: prepareReport,
+  onFailure(fullName, error) {
     const reason = error.killed ? `timed out after ${Math.round(TIMEOUT_MS / 60000)} min` : error.message?.split("\n")[0];
     console.error(`${fullName}: FAILED ${reason}`);
     // The first line is only "Command failed: <cmd>"; the cause is in stderr.
     const detail = String(error.stderr ?? "").trim().split("\n").filter((line) => !line.startsWith("npm warn")).slice(-15);
     if (!error.killed && detail.length) console.error(detail.map((line) => `  ${line}`).join("\n"));
-  }
-}
+  },
+});
 console.log(`${targets.length - failed}/${targets.length} reports refreshed`);
 // Only fail the job when nothing worked; a few slow repos are normal.
 if (failed === targets.length) process.exit(1);
