@@ -1,0 +1,209 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro'
+
+const faqs = [
+  {
+    q: 'Is a DESIGN.md file the same as a brand catalog?',
+    a: 'A brand catalog such as designmd.co collects DESIGN.md files from well-known sites so you can study colors, type, and spacing. That helps with greenfield inspiration. Buoy reads the DESIGN.md and tokens in your repository and checks the code and pull requests against them.',
+  },
+  {
+    q: 'Is a DESIGN.md document utility enough for Cursor or Claude Code?',
+    a: 'A document utility such as app.openkrill/design-md can extract CSS from one public URL and validate or diff DESIGN.md markdown. Cursor and Claude Code still need the tokens from the codebase while they write, and the pull request still needs a deterministic check against that repo.',
+  },
+  {
+    q: 'Can I add DESIGN.md to an existing codebase or a monorepo?',
+    a: 'Yes. Run `npx ahoybuoy designmd init` in the project so the file starts from tokens already in the tree, then commit DESIGN.md at the repository root of the project Buoy scans. In a monorepo, run the command in the package or workspace whose tokens and components you want enforced.',
+  },
+  {
+    q: 'Does dropping DESIGN.md into a repo keep agents on the system?',
+    a: 'The file gives Cursor and Claude Code the rules. Agents still hardcode a hex, invent a spacing value, or import a component the team retired unless the repo checks the code they write. Buoy supplies that check through MCP at edit time and again on the pull request.',
+  },
+]
+const howTo = {
+  name: 'Enforce DESIGN.md with Cursor, Claude Code, and GitHub PRs',
+  steps: [
+    { name: 'Generate and place DESIGN.md', text: 'Run npx ahoybuoy designmd init so DESIGN.md starts from tokens already in the repo, then commit the file at the repository root.' },
+    { name: 'Wire Buoy MCP into Cursor or Claude Code', text: 'Install the Buoy MCP server so the agent can query exact tokens for the file it is editing instead of guessing literals.' },
+    { name: 'Gate pull requests', text: 'Run a deterministic Buoy check on every pull request so off-token values stay out of the default branch.' },
+  ],
+}
+---
+
+<GuideLayout
+  title="DESIGN.md tells coding agents your rules. Buoy enforces them in code."
+  seoTitle="DESIGN.md for AI Coding Agents: How to Enforce It | Buoy"
+  description="A DESIGN.md file tells Cursor and Claude Code your design system rules. Learn how to structure DESIGN.md and enforce it against real repo code and PRs."
+  keywords="DESIGN.md, DESIGN.md Cursor, DESIGN.md Claude Code, enforce DESIGN.md, DESIGN.md design tokens"
+  slug="design-md"
+  updated="2026-12-28"
+  answer="A DESIGN.md file tells Cursor and Claude Code your design system rules. Buoy enforces those rules against the tokens and components in the repository: agents query exact tokens through MCP while they write, and every pull request gets a deterministic check. Put DESIGN.md at the repository root, ground it in the tokens the code already uses, and keep the check on the paths where new UI lands."
+  faqs={faqs}
+  howTo={howTo}
+>
+  <p>
+    Dropping a <code>DESIGN.md</code> into a repo gives Cursor and Claude Code better context.
+    Agents still drift as soon as they hardcode <code>#2563eb</code>, invent a spacing value, or
+    import a component the team retired. The file states the rules. Buoy checks the code those
+    agents write against the tokens and components already in the repository.
+  </p>
+
+  <h2>What belongs in a real-repo DESIGN.md</h2>
+  <p>
+    A useful <code>DESIGN.md</code> for an existing product names the tokens the code already
+    ships, the components agents should reuse, and the patterns the team has retired. Moodboard
+    prose and a borrowed brand palette leave the agent guessing as soon as the repo uses
+    <code>var(--color-surface)</code> or a local <code>Button</code>.
+  </p>
+  <p>A compact file an agent can follow looks like this:</p>
+  <pre><code>---
+version: alpha
+name: Acme
+colors:
+  surface: "&#123;colors.neutral-50&#125;"
+  text: "&#123;colors.neutral-900&#125;"
+  border: "&#123;colors.neutral-200&#125;"
+  interactive: "&#123;colors.blue-600&#125;"
+---
+
+# Acme
+
+## Color roles
+- surface: page and card backgrounds
+- text: body and heading copy
+- border: hairlines and input edges
+- interactive: buttons, links, and focus
+
+## Components
+- Reuse Button, Card, and Field from src/components.
+- New UI starts from those primitives.
+
+## Avoid
+- Hardcoded hex, rgb, or pixel values where a token exists.
+- A second Button with the same role as src/components/Button.
+- LegacyCard, retired in favor of Card.</code></pre>
+  <p>
+    Commit the file as <code>DESIGN.md</code> at the repository root of the project Buoy scans.
+    Tokens named there join the CSS custom properties, Tailwind theme, <code>tokens.json</code>,
+    and Sass variables Buoy already reads. <code>npx ahoybuoy designmd init</code> drafts the
+    file from those discovered tokens so the first version matches the repo.
+  </p>
+  <pre><code>npx ahoybuoy designmd init -o DESIGN.md --name "Acme"
+npx ahoybuoy designmd lint DESIGN.md</code></pre>
+  <p>
+    <code>designmd lint</code> checks the guidelines file itself. <code>designmd diff</code>
+    compares two versions for token regressions. Enforcement against product code is
+    <code>buoy drift check</code>, the MCP tools, and the pull-request review.
+  </p>
+
+  <h2>DESIGN.md tools compared: catalogs, doc utilities, and repo enforcement</h2>
+  <p>
+    Three kinds of DESIGN.md tools show up when teams search for this file. They solve
+    different jobs.
+  </p>
+  <table class="ui-table dm-compare">
+    <thead>
+      <tr><th>Kind</th><th>What it does</th><th>Repo and PR coverage</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Brand catalogs</strong> (<a href="https://designmd.co">designmd.co</a>)</td>
+        <td data-label="What it does">Greenfield inspiration and reference templates from well-known sites.</td>
+        <td data-label="Repo and PR coverage">Does not read your repo or check pull requests.</td>
+      </tr>
+      <tr>
+        <td><strong>Document utilities</strong> (<a href="https://designmd.openkrill.app">app.openkrill/design-md</a>)</td>
+        <td data-label="What it does">Extracts CSS from a single public URL and validates or diffs DESIGN.md markdown schemas.</td>
+        <td data-label="Repo and PR coverage">Never inspects private repos, React, Vue, or Tailwind components, or pull requests.</td>
+      </tr>
+      <tr>
+        <td><strong>Buoy</strong> (<a href="https://buoy.design">buoy.design</a>)</td>
+        <td data-label="What it does">Token-aware scanner and PR gate. Enforces DESIGN.md against the codebase tokens and components at edit time through MCP, and deterministically on every pull request.</td>
+        <td data-label="Repo and PR coverage">Reads the repo under scan and checks pull requests. Private code stays on the machine with the local CLI and MCP.</td>
+      </tr>
+    </tbody>
+  </table>
+  <blockquote class="gl-pull"><p>A catalog or a markdown check can tell an agent what a DESIGN.md says. Repo enforcement tells the agent, and the pull request, whether the code used those tokens.</p></blockquote>
+
+  <h2>3-step setup for Cursor, Claude Code, and GitHub PRs</h2>
+  <ol>
+    <li>
+      <strong>Ground DESIGN.md in the repo.</strong> Run <code>npx ahoybuoy</code> or
+      <code>npx ahoybuoy designmd init -o DESIGN.md</code> so the file starts from tokens
+      already in the tree. Commit root <code>DESIGN.md</code> with the token files.
+    </li>
+    <li>
+      <strong>Connect Buoy MCP</strong> so agents query exact tokens instead of guessing
+      literals. Setup lives in the
+      <a href="/docs/integrations/mcp">MCP docs</a>,
+      <a href="/docs/integrations/cursor">Cursor</a>, and
+      <a href="/docs/integrations/claude-code">Claude Code</a>.
+      <code>list_design_tokens</code> includes tokens named in <code>DESIGN.md</code>.
+      <code>find_token_for_value</code> answers which token already holds a literal.
+      <code>context_for_file</code> returns the tokens, nearby components, and team decisions
+      for the file about to change.
+    </li>
+    <li>
+      <strong>Gate pull requests deterministically</strong> so off-token values stay out of
+      the default branch. The GitHub App reviews lines a PR adds and suggests the existing
+      token when one matches. Findings stay deterministic. Compare that model with
+      <a href="/compare/llm-code-review">LLM code review</a>,
+      <a href="/compare/coderabbit">CodeRabbit</a>, and
+      <a href="/compare/greptile">Greptile</a>.
+    </li>
+  </ol>
+  <pre><code>npx ahoybuoy mcp install cursor<span class="ui-t-dim">   # or claude, codex, windsurf, all</span>
+npx ahoybuoy drift check</code></pre>
+  <p>
+    More on the pieces: <a href="/guides/brand-world-models">brand world models for UI code</a>,
+    <a href="/guides/what-is-design-drift">what design drift is</a>, and
+    <a href="/docs/configuration">configuration</a>.
+  </p>
+
+  <h2>Set up enforcement</h2>
+  <p>
+    Start from the homepage setup flow, or scan a public GitHub repository first and read
+    the health report.
+  </p>
+  <div class="ui-actions">
+    <a href="/#setup" class="ui-btn ui-btn--primary">Set up Buoy</a>
+    <a href="/scan" class="ui-btn ui-btn--secondary">Scan a public repo free</a>
+  </div>
+
+  <aside class="ui-card ui-card--pad dm-offer" aria-label="Founding Pass draft offer">
+    <p class="ui-eyebrow">Draft only for review. Checkout is not live yet.</p>
+    <h3>Founding Pass, $79 one-time</h3>
+    <p>
+      This slot is a draft offer for review. Billing is off, and this page has no checkout
+      link. Existing early-adopter commitments stay grandfathered. When checkout opens, this
+      block can take the live path without changing the rest of the guide.
+    </p>
+  </aside>
+</GuideLayout>
+
+<style>
+  .dm-offer { margin-top: 28px; }
+  .dm-offer h3 { margin: 10px 0 0; font-size: 1.2rem; }
+  .dm-offer p:last-child { margin: 8px 0 0; }
+  @media (max-width: 760px) {
+    .dm-compare,
+    .dm-compare thead,
+    .dm-compare tbody,
+    .dm-compare tr,
+    .dm-compare th,
+    .dm-compare td { display: block; width: 100%; }
+    .dm-compare thead { display: none; }
+    .dm-compare tr { padding: 16px 0; border-bottom: 1px solid var(--color-line); }
+    .dm-compare td { padding: 4px 0; border: 0; }
+    .dm-compare td:first-child { padding-top: 0; }
+    .dm-compare td[data-label]::before {
+      content: attr(data-label);
+      display: block;
+      margin-bottom: 4px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+    }
+  }
+</style>
