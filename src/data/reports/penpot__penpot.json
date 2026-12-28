@@ -3,13 +3,13 @@
   "owner": "penpot",
   "name": "penpot",
   "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
-  "stars": 63826,
+  "stars": 63865,
   "homepage": "https://penpot.app",
   "language": "Clojure",
   "defaultBranch": "develop",
-  "commit": "011609027b8f1e3338eee591337d4964f0451e72",
-  "generator": "1a65380363c0a1c716eba57dd4536869202f7b3aed981b8975a85681c2e2e163",
-  "generatedAt": "2026-12-27T14:50:16.312Z",
+  "commit": "3379e2ee2f725e6d94c65887697e70f1deeb9a21",
+  "generator": "2665224d5997b430bf909266c53ea5fbf7a65bce080fc5611b4207575a5f5ecf",
+  "generatedAt": "2026-12-28T17:53:23.677Z",
   "cliVersion": "0.8.28",
   "score": 40,
   "tier": "OK",
@@ -32,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 374,
+    "hardcodedValueCount": 377,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 374,
+    "totalDriftCount": 377,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -56,33 +56,40 @@
     },
     "worstFile": {
       "path": "docs/css/index.css",
-      "issueCount": 142
+      "issueCount": 145
     },
     "componentCount": 9,
     "tokenCount": 359,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "notedCount": 25,
+    "notedCount": 26,
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "374 hardcoded values across your components — high density. Most common: #adbac7 (4×). You already define 359 tokens: use them where the value matches and add tokens for the rest"
+    "377 hardcoded values across your components — high density. Most common: #adbac7 (4×). You already define 359 tokens: use them where the value matches and add tokens for the rest"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 374 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 377 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 25,
+    "count": 26,
     "byKind": {
       "optical-nudge": 7,
-      "known-debt": 16,
-      "explained": 2
+      "explained": 3,
+      "known-debt": 16
     },
     "samples": [
+      {
+        "file": "docs/css/index.css",
+        "line": 3,
+        "value": "'Work Sans'",
+        "kind": "explained",
+        "reason": "The fonts are served from here so visitors don't have to contact a third party."
+      },
       {
         "file": "frontend/src/app/main/ui/inspect/code.scss",
         "line": 40,
@@ -117,19 +124,12 @@
         "value": "10",
         "kind": "known-debt",
         "reason": "TODO: no DS z-index token for 10; it keeps the list above the viewer content."
-      },
-      {
-        "file": "frontend/src/app/main/ui/viewer/header.scss",
-        "line": 179,
-        "value": "10",
-        "kind": "known-debt",
-        "reason": "TODO: no DS z-index token for 10; it keeps the menus above the viewer content."
       }
     ]
   },
   "driftSummary": {
     "total": 43,
-    "hardcodedValues": 374,
+    "hardcodedValues": 377,
     "critical": 0,
     "warning": 18,
     "info": 25
@@ -208,7 +208,7 @@
   "worstFiles": [
     {
       "file": "docs/css/index.css",
-      "count": 142
+      "count": 145
     },
     {
       "file": "backend/resources/app/templates/styles.css",
@@ -260,11 +260,11 @@
     },
     {
       "component": "docs/css/index.css",
-      "location": "docs/css/index.css:77",
+      "location": "docs/css/index.css:5",
       "entries": [
-        "spacing: 2rem (line 77)",
-        "spacing: 1rem (line 78)",
-        "spacing: 1rem (line 81)"
+        "font weight: 300 (line 5)",
+        "font weight: 500 (line 29)",
+        "font weight: 600 (line 37)"
       ]
     },
     {
@@ -342,5 +342,5 @@
       ]
     }
   ],
-  "scanSeconds": 19
+  "scanSeconds": 16
 }
