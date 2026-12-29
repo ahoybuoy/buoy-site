@@ -3,13 +3,13 @@
   "owner": "frappe",
   "name": "crm",
   "description": "Fully featured, open source CRM",
-  "stars": 4190,
+  "stars": 4193,
   "homepage": "https://frappe.io/crm",
   "language": "JavaScript",
   "defaultBranch": "develop",
-  "commit": "7b8594783f85c7a8b57981e8bf6aab777352dce0",
+  "commit": "b8accca486a6b6199fd282a0eef9ecec209ec155",
   "generator": "2665224d5997b430bf909266c53ea5fbf7a65bce080fc5611b4207575a5f5ecf",
-  "generatedAt": "2026-12-28T17:41:13.937Z",
+  "generatedAt": "2026-12-29T15:39:21.867Z",
   "cliVersion": "0.8.28",
   "score": 40,
   "tier": "OK",
@@ -32,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 204,
+    "hardcodedValueCount": 232,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 204,
+    "totalDriftCount": 232,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -48,7 +48,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 14,
+    "highDensityFileCount": 16,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#FF5F57",
@@ -58,27 +58,27 @@
       "path": "crm/templates/includes/crm_book.css",
       "issueCount": 65
     },
-    "componentCount": 664,
+    "componentCount": 675,
     "tokenCount": 19,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "notedCount": 11,
+    "notedCount": 12,
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "204 hardcoded values to extract. Focus on crm/templates/includes/crm_book.css (65 issues)"
+    "232 hardcoded values to extract. Focus on crm/templates/includes/crm_book.css (65 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 203 of the 204 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 231 of the 232 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 11,
+    "count": 12,
     "byKind": {
-      "optical-nudge": 11
+      "optical-nudge": 12
     },
     "samples": [
       {
@@ -126,14 +126,14 @@
     ]
   },
   "driftSummary": {
-    "total": 60,
-    "hardcodedValues": 204,
+    "total": 64,
+    "hardcodedValues": 232,
     "critical": 0,
     "warning": 4,
-    "info": 56
+    "info": 60
   },
   "driftByType": {
-    "hardcoded-value": 60
+    "hardcoded-value": 64
   },
   "topColors": [
     {
@@ -183,19 +183,19 @@
       "count": 6
     },
     {
+      "value": "16px",
+      "count": 6
+    },
+    {
       "value": "8px",
       "count": 6
     },
     {
-      "value": "16px",
-      "count": 4
+      "value": "10px",
+      "count": 5
     },
     {
       "value": "4px",
-      "count": 4
-    },
-    {
-      "value": "10px",
       "count": 4
     },
     {
@@ -207,6 +207,10 @@
     {
       "file": "crm/templates/includes/crm_book.css",
       "count": 65
+    },
+    {
+      "file": "frontend/src/components/Explore/exploreCopy.css",
+      "count": 24
     },
     {
       "file": "frontend/src/components/Settings/ThemeSwitcher.vue",
@@ -231,10 +235,6 @@
     {
       "file": "frontend/src/components/Activities/AudioPlayer.vue",
       "count": 6
-    },
-    {
-      "file": "frontend/src/components/FormEditor/FormEditorCard.vue",
-      "count": 4
     }
   ],
   "samples": [
@@ -299,6 +299,20 @@
       ]
     },
     {
+      "component": "frontend/src/components/Explore/ExploreDialog.vue",
+      "location": "frontend/src/components/Explore/ExploreDialog.vue:41",
+      "entries": [
+        "leading-[18px] (line 41)"
+      ]
+    },
+    {
+      "component": "frontend/src/components/Explore/ExploreStatus.vue",
+      "location": "frontend/src/components/Explore/ExploreStatus.vue:2",
+      "entries": [
+        "px-[4.4rem] (line 2)"
+      ]
+    },
+    {
       "component": "frontend/src/components/FlowSetup/preview/PreviewForm.vue",
       "location": "frontend/src/components/FlowSetup/preview/PreviewForm.vue:22",
       "entries": [
@@ -311,23 +325,7 @@
       "entries": [
         "rounded-[14px] (line 22)"
       ]
-    },
-    {
-      "component": "frontend/src/components/FlowSetup/preview/PreviewForm.vue",
-      "location": "frontend/src/components/FlowSetup/preview/PreviewForm.vue:22",
-      "entries": [
-        "shadow-[0_1px_2px_rgba(0,0,0,0.04),0_12px_32px_rgba(0,0,0,0.05)] (line 22)"
-      ]
-    },
-    {
-      "component": "frontend/src/components/FlowSetup/preview/PreviewFormBody.vue",
-      "location": "frontend/src/components/FlowSetup/preview/PreviewFormBody.vue:7",
-      "entries": [
-        "mb-[22px] (line 7)",
-        "mb-[22px] (line 13)",
-        "px-[18px] (line 88)"
-      ]
     }
   ],
-  "scanSeconds": 15
+  "scanSeconds": 12
 }

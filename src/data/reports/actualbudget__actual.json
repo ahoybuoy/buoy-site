@@ -3,19 +3,19 @@
   "owner": "actualbudget",
   "name": "actual",
   "description": "A local-first personal finance app",
-  "stars": 31096,
+  "stars": 31109,
   "homepage": "https://actualbudget.org",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "91cc5b4b8bf684da45771080185f5bcb02435580",
+  "commit": "3158f785924fecfdb86a84575541b2c1a1e486f0",
   "generator": "2665224d5997b430bf909266c53ea5fbf7a65bce080fc5611b4207575a5f5ecf",
-  "generatedAt": "2026-12-28T17:34:32.857Z",
+  "generatedAt": "2026-12-29T15:35:00.364Z",
   "cliVersion": "0.8.28",
-  "score": 81,
+  "score": 83,
   "tier": "Great",
   "pillars": {
     "valueDiscipline": {
-      "score": 41,
+      "score": 43,
       "max": 60
     },
     "tokenHealth": {
@@ -32,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 128,
+    "hardcodedValueCount": 121,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 128,
+    "totalDriftCount": 121,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -48,41 +48,41 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 10,
+    "highDensityFileCount": 9,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "rgba(0, 0, 0, .05)",
       "count": 1
     },
     "worstFile": {
-      "path": "packages/docs/src/pages/index.module.css",
-      "issueCount": 29
+      "path": "packages/docs/src/components/homepage/homepage.module.css",
+      "issueCount": 26
     },
-    "uniqueSpacingValues": 29,
-    "componentCount": 1381,
+    "uniqueSpacingValues": 27,
+    "componentCount": 1383,
     "tokenCount": 42,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "notedCount": 2,
+    "notedCount": 1,
     "detectedFrameworkNames": [
       "react"
     ]
   },
   "suggestions": [
-    "128 hardcoded values to extract. Focus on packages/docs/src/pages/index.module.css (29 issues)",
-    "29 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
+    "121 hardcoded values to extract. Focus on packages/docs/src/components/homepage/homepage.module.css (26 issues)",
+    "27 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 19,
-      "action": "Replace the hardcoded values in 125 of the 128 findings with tokens or scale steps"
+      "points": 17,
+      "action": "Replace the hardcoded values in 118 of the 121 findings with tokens or scale steps"
     }
   ],
   "noted": {
-    "count": 2,
+    "count": 1,
     "byKind": {
-      "optical-nudge": 2
+      "optical-nudge": 1
     },
     "samples": [
       {
@@ -91,25 +91,18 @@
         "value": "2px",
         "kind": "optical-nudge",
         "reason": "margin: 2px is a 2-3px optical adjustment"
-      },
-      {
-        "file": "packages/docs/src/components/Button.module.css",
-        "line": 9,
-        "value": "3px",
-        "kind": "optical-nudge",
-        "reason": "margin: 3px is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 58,
-    "hardcodedValues": 128,
+    "total": 56,
+    "hardcodedValues": 121,
     "critical": 0,
-    "warning": 8,
-    "info": 50
+    "warning": 7,
+    "info": 49
   },
   "driftByType": {
-    "hardcoded-value": 58
+    "hardcoded-value": 56
   },
   "topColors": [
     {
@@ -136,7 +129,7 @@
   "topSpacing": [
     {
       "value": "15px",
-      "count": 10
+      "count": 9
     },
     {
       "value": "10px",
@@ -148,7 +141,7 @@
     },
     {
       "value": "0.5rem",
-      "count": 6
+      "count": 7
     },
     {
       "value": "0.9em",
@@ -169,8 +162,8 @@
   ],
   "worstFiles": [
     {
-      "file": "packages/docs/src/pages/index.module.css",
-      "count": 29
+      "file": "packages/docs/src/components/homepage/homepage.module.css",
+      "count": 26
     },
     {
       "file": "packages/docs/src/components/DesktopDownloads.module.css",
@@ -239,15 +232,6 @@
       ]
     },
     {
-      "component": "Hello",
-      "location": "packages/docs/src/pages/index.jsx:10",
-      "entries": [
-        "gap: 1em (line 36)",
-        "fontSize: 0.75em (line 43)",
-        "marginTop: 5em (line 263)"
-      ]
-    },
-    {
       "component": "AccountSyncCheck",
       "location": "packages/desktop-client/src/components/accounts/AccountSyncCheck.tsx:106",
       "entries": [
@@ -291,7 +275,16 @@
       "entries": [
         "fontSize: 1.1rem (line 96)"
       ]
+    },
+    {
+      "component": "MonthPicker",
+      "location": "packages/desktop-client/src/components/budget/MonthPicker.tsx:30",
+      "entries": [
+        "marginRight: 12px (line 102)",
+        "marginRight: 12px (line 120)",
+        "marginLeft: 12px (line 249)"
+      ]
     }
   ],
-  "scanSeconds": 27
+  "scanSeconds": 17
 }
