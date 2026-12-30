@@ -30,7 +30,10 @@ const totalHardcoded = reports.reduce((n, r) => n + ownHardcoded(r), 0)
         </p>
         {generated && <p class="ui-note mt-4">Last scanned <span class="ui-tnum">{generated}</span></p>}
       </div>
-      <div class="ui-actions mt-8"><a href="/scan" class="ui-btn ui-btn--primary">Scan your own repository</a></div>
+      <div class="ui-actions mt-8">
+        <a href="/scan" class="ui-btn ui-btn--primary">Scan your own repository</a>
+        <a href="/visualizers" class="ui-btn ui-btn--secondary">Browse visualizers</a>
+      </div>
     </div>
   </section>
 
