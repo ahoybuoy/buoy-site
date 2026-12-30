@@ -2,9 +2,22 @@
 
 > Buoy detects design drift: code that bypasses a design system, such as hardcoded colors, spacing and font sizes where design tokens exist. It scans React, Vue, Svelte, Angular, Tailwind, CSS and Sass, gives a 0–100 design health score with the path to 100, reviews pull requests with committable fixes, and gives AI coding assistants just the design context each file needs through an MCP server (`context_for_file`), instead of the whole system. The CLI is open source (MIT).
 
-## Start for free (no API key)
+## Find
 
-No API key and no signup. Public GitHub repositories can be scanned through the hosted MCP server or the REST API. Private code stays on the machine with the local CLI and MCP.
+Machine-readable discovery for agents:
+
+- Site manifest: https://buoy.design/.well-known/buoy-agent.json (bridges to the live API document)
+- API manifest (source of truth): https://api.buoy.design/.well-known/buoy-agent.json
+- Manifest schema: https://buoy.design/schemas/agent-service/v1
+- This file: https://buoy.design/llms.txt
+- API llms.txt: https://api.buoy.design/llms.txt
+- Agent setup: https://buoy.design/agent.md
+- Design-tokens skill: https://buoy.design/SKILL.md
+- Agent commerce catalog: https://api.buoy.design/agent-commerce/catalog
+
+## Use
+
+No API key and no signup for public GitHub repositories. Private code stays on the machine with the local CLI and MCP.
 
 ### Hosted keyless MCP server
 
@@ -16,7 +29,9 @@ Claude Code:
 claude mcp add --transport http buoy https://api.buoy.design/mcp
 ```
 
-Keyless public tools:
+`POST https://api.buoy.design/mcp` accepts MCP `initialize` and `tools/list` with no API key. `GET /mcp` is not a supported route.
+
+Keyless public tools verified live:
 
 - `scan_public_repo`: start a design health scan of a public GitHub repository
 - `get_public_report`: fetch the design health report for a public repository
@@ -56,13 +71,32 @@ npx @buoy-design/cli show health
 npx @buoy-design/cli mcp install
 ```
 
+Setup instructions for coding agents: https://buoy.design/agent.md
+
+## Pay
+
+Programmatic agent checkout is **not enabled**. Live catalog status is `prepared`, `offers` is empty, and `POST https://api.buoy.design/agent-commerce/quotes` plus `POST https://api.buoy.design/agent-commerce/purchases` return `503` with `AGENT_COMMERCE_DISABLED`. There are no live purchasable agent offers.
+
+Human upgrade paths:
+
+- Pricing: https://buoy.design/pricing
+- GitHub Marketplace: https://github.com/marketplace/buoy-design
+- Founder setup: https://buoy.design/support?subject=setup
+
+Current pricing on https://buoy.design/pricing:
+
+- The open source CLI, MCP server and GitHub Action (with fail-on-drift) are free forever.
+- The GitHub App is free for life for the first 100 installs.
+- After that, one private repo is free (50 reviewed pull requests a month) and Team is $149/month per design system with unlimited repos, contributors, agents and runs, and no seats.
+- Public repos are always free.
+- Organization, for companies with several products or design systems, starts at $500/month.
+
 Key facts:
 - Scan any public GitHub repository at https://buoy.design/scan (free, about a minute). Private code: `npx @buoy-design/cli show health` in a checkout; nothing leaves the machine.
 - The design health score has four pillars: value discipline (60 points: hardcoded values per component), token health (20: a token system exists and its tokens are used), consistency (10: naming conflicts) and critical issues (10: color contrast on the same element, accessibility conflicts, deprecated patterns).
 - Buoy does not flag literals that are correct: icons and logos, email templates, Open Graph images, tests and stories, example and demo apps, layout math (calc(), 100dvh), 1px hairlines, and values the code marks as deliberate with a comment, a 2–3px optical nudge or its commit message.
 - Pull request reviews (GitHub App) flag only lines a PR adds, suggest the exact existing token as a one-click fix, and remember when a reviewer declines a suggestion.
 - Findings are deterministic. The GitHub App and dashboard use an LLM (through OpenRouter) only to write prose: builder-mode coaching, @ahoybuoy answers, summaries for repos with custom review instructions, and the dashboard's Ask Buoy. Subprocessors: https://buoy.design/privacy#subprocessors
-- Pricing (https://buoy.design/pricing): the open source CLI, MCP server and GitHub Action (with fail-on-drift) are free forever. The GitHub App is free for life for the first 100 installs; after that, Team is $49/month per design system with unlimited repos, contributors, agents and runs, and no seats. Public repos are always free. Organization, for the team that owns a design system used across many teams, is $5,000/year per design system.
 
 ## Tools
 - [Design system scanner](https://buoy.design/scan): design health report for any public GitHub repository
