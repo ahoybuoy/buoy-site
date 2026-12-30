@@ -3,13 +3,13 @@
   "owner": "usebruno",
   "name": "bruno",
   "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
-  "stars": 49074,
+  "stars": 49093,
   "homepage": "https://www.usebruno.com/",
   "language": "JavaScript",
   "defaultBranch": "main",
-  "commit": "c9b94c92ceacc72a79fb2f79fc69d69c50f47164",
+  "commit": "a227f3fbf172587770a406a06a9176fbda795a16",
   "generator": "2665224d5997b430bf909266c53ea5fbf7a65bce080fc5611b4207575a5f5ecf",
-  "generatedAt": "2026-12-29T15:47:10.318Z",
+  "generatedAt": "2026-12-30T15:13:29.197Z",
   "cliVersion": "0.8.28",
   "score": 40,
   "tier": "OK",
@@ -32,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 266,
+    "hardcodedValueCount": 252,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 266,
+    "totalDriftCount": 252,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -51,14 +51,14 @@
     "highDensityFileCount": 5,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "#ffffff",
-      "count": 4
+      "value": "rgb(160 160 160)",
+      "count": 3
     },
     "worstFile": {
       "path": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx",
-      "issueCount": 198
+      "issueCount": 184
     },
-    "uniqueSpacingValues": 19,
+    "uniqueSpacingValues": 15,
     "componentCount": 39,
     "tokenCount": 61,
     "hasUtilityFramework": true,
@@ -72,14 +72,13 @@
     ]
   },
   "suggestions": [
-    "266 hardcoded values across your components — high density. Most common: #ffffff (4×). Add values to your Tailwind theme config instead of using arbitrary values",
-    "19 unique spacing values — consolidate to a consistent spacing scale (e.g., 4px/8px grid)"
+    "252 hardcoded values across your components — high density. Most common: rgb(160 160 160) (3×). Add values to your Tailwind theme config instead of using arbitrary values"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in all 266 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in all 252 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -98,20 +97,16 @@
     ]
   },
   "driftSummary": {
-    "total": 20,
-    "hardcodedValues": 266,
+    "total": 19,
+    "hardcodedValues": 252,
     "critical": 0,
-    "warning": 6,
+    "warning": 5,
     "info": 14
   },
   "driftByType": {
-    "hardcoded-value": 20
+    "hardcoded-value": 19
   },
   "topColors": [
-    {
-      "value": "#ffffff",
-      "count": 4
-    },
     {
       "value": "rgb(160 160 160)",
       "count": 3
@@ -121,7 +116,7 @@
       "count": 3
     },
     {
-      "value": "#1a1a1a",
+      "value": "#ffffff",
       "count": 2
     },
     {
@@ -139,46 +134,50 @@
     {
       "value": "#28c840",
       "count": 1
+    },
+    {
+      "value": "rgb(52 52 52)",
+      "count": 1
     }
   ],
   "topSpacing": [
     {
       "value": "12px",
-      "count": 45
-    },
-    {
-      "value": "24px",
-      "count": 24
+      "count": 46
     },
     {
       "value": "11px",
+      "count": 20
+    },
+    {
+      "value": "24px",
       "count": 19
     },
     {
-      "value": "13px",
-      "count": 18
+      "value": "16px",
+      "count": 16
     },
     {
-      "value": "16px",
-      "count": 15
+      "value": "13px",
+      "count": 16
     },
     {
       "value": "4px",
       "count": 12
     },
     {
-      "value": "20px",
+      "value": "32px",
       "count": 10
     },
     {
-      "value": "8px",
-      "count": 10
+      "value": "20px",
+      "count": 9
     }
   ],
   "worstFiles": [
     {
       "file": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx",
-      "count": 198
+      "count": 184
     },
     {
       "file": "packages/bruno-graphql-docs/src/index.css",
@@ -238,66 +237,57 @@
       ]
     },
     {
-      "component": "IntroductionRender",
+      "component": "PrimaryColorsRender",
       "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:116",
       "entries": [
-        "marginBottom: 64px (line 142)",
-        "gap: 3px (line 145)",
-        "marginBottom: 24px (line 146)"
-      ]
-    },
-    {
-      "component": "PrimaryColorsRender",
-      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:324",
-      "entries": [
-        "color: #1a1a1a (line 472)",
-        "color: #1a1a1a (line 491)",
-        "color: #ffffff (line 472)"
-      ]
-    },
-    {
-      "component": "PrimaryColorsRender",
-      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:324",
-      "entries": [
-        "marginBottom: 48px (line 369)",
-        "fontSize: 32px (line 370)",
-        "marginBottom: 12px (line 370)"
+        "marginBottom: 48px (line 159)",
+        "fontSize: 32px (line 160)",
+        "marginBottom: 12px (line 160)"
       ]
     },
     {
       "component": "BackgroundLayersRender",
-      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:585",
+      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:375",
       "entries": [
-        "backgroundColor: #ff5f57 (line 660)",
-        "backgroundColor: #ffbd2e (line 661)",
-        "backgroundColor: #28c840 (line 662)"
+        "backgroundColor: #ff5f57 (line 450)",
+        "backgroundColor: #ffbd2e (line 451)",
+        "backgroundColor: #28c840 (line 452)"
       ]
     },
     {
       "component": "BackgroundLayersRender",
-      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:585",
+      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:375",
       "entries": [
-        "marginBottom: 48px (line 623)",
-        "fontSize: 32px (line 624)",
-        "marginBottom: 12px (line 624)"
+        "marginBottom: 48px (line 413)",
+        "fontSize: 32px (line 414)",
+        "marginBottom: 12px (line 414)"
       ]
     },
     {
       "component": "TextColorsRender",
-      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:985",
+      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:775",
       "entries": [
-        "padding: 32px (line 1005)",
-        "marginBottom: 48px (line 1012)",
-        "fontSize: 32px (line 1013)"
+        "padding: 32px (line 795)",
+        "marginBottom: 48px (line 802)",
+        "fontSize: 32px (line 803)"
+      ]
+    },
+    {
+      "component": "StatusColorsRender",
+      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:967",
+      "entries": [
+        "marginBottom: 48px (line 986)",
+        "fontSize: 32px (line 987)",
+        "marginBottom: 12px (line 987)"
       ]
     },
     {
       "component": "BordersAndOverlaysRender",
-      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:1177",
+      "location": "packages/bruno-app/src/themes/DesignSystem/Overview.jsx:1044",
       "entries": [
-        "padding: 32px (line 1196)",
-        "marginBottom: 48px (line 1203)",
-        "fontSize: 32px (line 1204)"
+        "padding: 32px (line 1063)",
+        "marginBottom: 48px (line 1070)",
+        "fontSize: 32px (line 1071)"
       ]
     },
     {
@@ -317,7 +307,14 @@
         "fontSize: 14px (line 41)",
         "marginBottom: 12px (line 41)"
       ]
+    },
+    {
+      "component": "CollectionRow",
+      "location": "packages/bruno-app/src/components/Sidebar/Collections/Collection/CollectionRow/index.jsx:64",
+      "entries": [
+        "color: rgb(160 160 160) (line 652)"
+      ]
     }
   ],
-  "scanSeconds": 14
+  "scanSeconds": 21
 }

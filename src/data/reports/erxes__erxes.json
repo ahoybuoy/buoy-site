@@ -3,13 +3,13 @@
   "owner": "erxes",
   "name": "erxes",
   "description": "erxes is an AI-native, source-available enterprise experience OS (XOS) where people work alongside AI assistants, AI agents, and AI employees.",
-  "stars": 4123,
+  "stars": 4124,
   "homepage": "https://erxes.io",
   "language": "TypeScript",
   "defaultBranch": "postgre",
-  "commit": "260d98a9b2d01608ba9e588e10df732b68006e3c",
+  "commit": "c274829e91acc026cd30bf90d2af6d5ffcfe56c7",
   "generator": "2665224d5997b430bf909266c53ea5fbf7a65bce080fc5611b4207575a5f5ecf",
-  "generatedAt": "2026-12-29T15:36:42.797Z",
+  "generatedAt": "2026-12-30T15:00:51.082Z",
   "cliVersion": "0.8.28",
   "score": 98,
   "tier": "Great",
@@ -32,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 25,
+    "hardcodedValueCount": 34,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 25,
+    "totalDriftCount": 34,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -48,18 +48,18 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 3,
+    "highDensityFileCount": 4,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
-      "value": "rgb(255 255 255 / 0.75)",
+      "value": "#191716",
       "count": 1
     },
     "worstFile": {
       "path": "packages/ui/src/modules/blocks/editor.css",
       "issueCount": 11
     },
-    "componentCount": 3107,
-    "tokenCount": 196,
+    "componentCount": 3194,
+    "tokenCount": 249,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
     "notedCount": 1,
@@ -69,13 +69,13 @@
     ]
   },
   "suggestions": [
-    "Nearly there — just 25 hardcoded values left to tokenize. packages/ui/src/modules/blocks/editor.css has the most (11)"
+    "Nearly there — just 34 hardcoded values left to tokenize. packages/ui/src/modules/blocks/editor.css has the most (11)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 2,
-      "action": "Replace the hardcoded values in 18 of the 25 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 27 of the 34 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -94,42 +94,46 @@
     ]
   },
   "driftSummary": {
-    "total": 4,
-    "hardcodedValues": 25,
+    "total": 7,
+    "hardcodedValues": 34,
     "critical": 0,
-    "warning": 2,
+    "warning": 5,
     "info": 2
   },
   "driftByType": {
-    "hardcoded-value": 4
+    "hardcoded-value": 7
   },
   "topColors": [
     {
-      "value": "oklch(0.55 0.25 295)",
+      "value": "#191716",
       "count": 1
     },
     {
-      "value": "oklch(0.6 0.15 220)",
+      "value": "#ef4444",
       "count": 1
     },
     {
-      "value": "oklch(0.55 0.22 340)",
+      "value": "#f59e0b",
       "count": 1
     },
     {
-      "value": "oklch(0.72 0.07 240 / 0.8)",
+      "value": "#22c55e",
       "count": 1
     },
     {
-      "value": "oklch(0.7 0.15 355 / 0.75)",
+      "value": "#a89f96",
       "count": 1
     },
     {
-      "value": "rgb(255 255 255 / 0.75)",
+      "value": "rgba(235, 122, 58, 0.16)",
       "count": 1
     },
     {
-      "value": "oklch(0.82 0.1 355 / 0.8)",
+      "value": "#78716c",
+      "count": 1
+    },
+    {
+      "value": "#f5f5f4",
       "count": 1
     }
   ],
@@ -177,6 +181,10 @@
       "count": 10
     },
     {
+      "file": "apps/api/src/modules/assistant/video/studio/codeScene.tsx",
+      "count": 9
+    },
+    {
       "file": "packages/ui/src/components.css",
       "count": 3
     },
@@ -187,19 +195,44 @@
   ],
   "samples": [
     {
-      "component": "packages/ui/src/components/calendar.tsx",
-      "location": "packages/ui/src/components/calendar.tsx:150",
+      "component": "CodeWindowBar",
+      "location": "apps/api/src/modules/assistant/video/studio/codeScene.tsx:5",
       "entries": [
-        "text-[0.8rem] (line 150)"
+        "background: #191716 (line 13)",
+        "background: #ef4444 (line 16)",
+        "background: #f59e0b (line 17)"
+      ]
+    },
+    {
+      "component": "CodeLineRow",
+      "location": "apps/api/src/modules/assistant/video/studio/codeScene.tsx:27",
+      "entries": [
+        "background: rgba(235, 122, 58, 0.16) (line 45)",
+        "color: #78716c (line 52)",
+        "color: #f5f5f4 (line 55)"
+      ]
+    },
+    {
+      "component": "CodeScene",
+      "location": "apps/api/src/modules/assistant/video/studio/codeScene.tsx:59",
+      "entries": [
+        "background: #111010 (line 116)"
+      ]
+    },
+    {
+      "component": "packages/ui/src/components/calendar.tsx",
+      "location": "packages/ui/src/components/calendar.tsx:151",
+      "entries": [
+        "text-[0.8rem] (line 151)"
       ]
     },
     {
       "component": "apps/web/src/styles.css",
-      "location": "apps/web/src/styles.css:140",
+      "location": "apps/web/src/styles.css:143",
       "entries": [
-        "shadow: 0 0 0 0 transparent (line 140)",
-        "shadow: 0 0 0 14px transparent (line 199)",
-        "colour: oklch(0.55 0.25 295) (line 391)"
+        "shadow: 0 0 0 0 transparent (line 143)",
+        "shadow: 0 0 0 14px transparent (line 202)",
+        "colour: oklch(0.55 0.25 295) (line 425)"
       ]
     },
     {
@@ -221,5 +254,5 @@
       ]
     }
   ],
-  "scanSeconds": 28
+  "scanSeconds": 44
 }

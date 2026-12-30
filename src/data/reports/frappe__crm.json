@@ -3,13 +3,13 @@
   "owner": "frappe",
   "name": "crm",
   "description": "Fully featured, open source CRM",
-  "stars": 4193,
+  "stars": 4199,
   "homepage": "https://frappe.io/crm",
   "language": "JavaScript",
   "defaultBranch": "develop",
-  "commit": "b8accca486a6b6199fd282a0eef9ecec209ec155",
+  "commit": "72abb8f67129e10f704c046f6feea2f6b08b8ae7",
   "generator": "2665224d5997b430bf909266c53ea5fbf7a65bce080fc5611b4207575a5f5ecf",
-  "generatedAt": "2026-12-29T15:39:21.867Z",
+  "generatedAt": "2026-12-30T15:04:05.562Z",
   "cliVersion": "0.8.28",
   "score": 40,
   "tier": "OK",
@@ -32,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 232,
+    "hardcodedValueCount": 255,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 232,
+    "totalDriftCount": 255,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -48,7 +48,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 16,
+    "highDensityFileCount": 17,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#FF5F57",
@@ -66,13 +66,13 @@
     "detectedFrameworkNames": []
   },
   "suggestions": [
-    "232 hardcoded values to extract. Focus on crm/templates/includes/crm_book.css (65 issues)"
+    "255 hardcoded values to extract. Focus on crm/templates/includes/crm_book.css (65 issues)"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 231 of the 232 findings with tokens or scale steps"
+      "action": "Replace the hardcoded values in 254 of the 255 findings with tokens or scale steps"
     }
   ],
   "noted": {
@@ -126,14 +126,14 @@
     ]
   },
   "driftSummary": {
-    "total": 64,
-    "hardcodedValues": 232,
+    "total": 65,
+    "hardcodedValues": 255,
     "critical": 0,
-    "warning": 4,
+    "warning": 5,
     "info": 60
   },
   "driftByType": {
-    "hardcoded-value": 64
+    "hardcoded-value": 65
   },
   "topColors": [
     {
@@ -171,6 +171,10 @@
   ],
   "topSpacing": [
     {
+      "value": "8px",
+      "count": 11
+    },
+    {
       "value": "7px",
       "count": 10
     },
@@ -179,28 +183,24 @@
       "count": 9
     },
     {
+      "value": "16px",
+      "count": 7
+    },
+    {
       "value": "3px",
       "count": 6
     },
     {
-      "value": "16px",
-      "count": 6
-    },
-    {
-      "value": "8px",
-      "count": 6
-    },
-    {
       "value": "10px",
-      "count": 5
+      "count": 6
     },
     {
       "value": "4px",
-      "count": 4
+      "count": 5
     },
     {
-      "value": "22px",
-      "count": 3
+      "value": "12px",
+      "count": 5
     }
   ],
   "worstFiles": [
@@ -211,6 +211,10 @@
     {
       "file": "frontend/src/components/Explore/exploreCopy.css",
       "count": 24
+    },
+    {
+      "file": "frontend/startup/skeleton.css",
+      "count": 23
     },
     {
       "file": "frontend/src/components/Settings/ThemeSwitcher.vue",
@@ -231,10 +235,6 @@
     {
       "file": "frontend/src/components/Settings/Sla/SlaHolidays.vue",
       "count": 8
-    },
-    {
-      "file": "frontend/src/components/Activities/AudioPlayer.vue",
-      "count": 6
     }
   ],
   "samples": [
@@ -327,5 +327,5 @@
       ]
     }
   ],
-  "scanSeconds": 12
+  "scanSeconds": 18
 }
