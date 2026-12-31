@@ -3,13 +3,13 @@
   "owner": "Dokploy",
   "name": "dokploy",
   "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
-  "stars": 39322,
+  "stars": 39348,
   "homepage": "https://dokploy.com/",
   "language": "TypeScript",
   "defaultBranch": "canary",
-  "commit": "48923708418a08588560813aa49cdac0ae6aa8f2",
+  "commit": "9c7844a2811acd24cc7dfd0bf06fb148bfb28e8f",
   "generator": "2665224d5997b430bf909266c53ea5fbf7a65bce080fc5611b4207575a5f5ecf",
-  "generatedAt": "2026-12-29T15:33:22.603Z",
+  "generatedAt": "2026-12-31T15:04:04.534Z",
   "cliVersion": "0.8.28",
   "score": null,
   "tier": "N/A",
@@ -32,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 199,
+    "hardcodedValueCount": 200,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 200,
+    "totalDriftCount": 201,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -48,7 +48,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 25,
+    "highDensityFileCount": 19,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#f6821f",
@@ -56,13 +56,13 @@
     },
     "worstFile": {
       "path": "apps/dokploy/src/styles.css",
-      "issueCount": 23
+      "issueCount": 29
     },
     "componentCount": 0,
-    "tokenCount": 80,
+    "tokenCount": 86,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": false,
-    "notedCount": 0,
+    "notedCount": 3,
     "detectedFrameworkNames": [
       "tailwind"
     ]
@@ -72,19 +72,43 @@
   ],
   "pathTo100": null,
   "noted": {
-    "count": 0,
-    "byKind": {},
-    "samples": []
+    "count": 3,
+    "byKind": {
+      "optical-nudge": 3
+    },
+    "samples": [
+      {
+        "file": "apps/dokploy/src/components/layouts/organization-switcher.tsx",
+        "line": 145,
+        "value": "px-[3px]",
+        "kind": "optical-nudge",
+        "reason": "px-[3px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/dokploy/src/components/layouts/page-skeletons.tsx",
+        "line": 270,
+        "value": "in-data-sidebar-collapsed:px-[3px]",
+        "kind": "optical-nudge",
+        "reason": "px-[3px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/dokploy/src/components/ui/tabs.tsx",
+        "line": 26,
+        "value": "p-[3px]",
+        "kind": "optical-nudge",
+        "reason": "p-[3px] is a 2-3px optical adjustment"
+      }
+    ]
   },
   "driftSummary": {
-    "total": 107,
-    "hardcodedValues": 199,
+    "total": 109,
+    "hardcodedValues": 200,
     "critical": 0,
     "warning": 3,
-    "info": 104
+    "info": 106
   },
   "driftByType": {
-    "hardcoded-value": 106,
+    "hardcoded-value": 108,
     "repeated-pattern": 1
   },
   "topColors": [
@@ -100,11 +124,11 @@
   "topSpacing": [
     {
       "value": "18px",
-      "count": 5
+      "count": 10
     },
     {
-      "value": "72px",
-      "count": 4
+      "value": "22px",
+      "count": 6
     },
     {
       "value": "-0.3rem",
@@ -115,53 +139,53 @@
       "count": 2
     },
     {
+      "value": "0.625rem",
+      "count": 2
+    },
+    {
+      "value": "0.5rem",
+      "count": 2
+    },
+    {
       "value": "1rem",
       "count": 2
     },
     {
-      "value": "22px",
-      "count": 1
-    },
-    {
-      "value": "76px",
-      "count": 1
-    },
-    {
-      "value": "1.5rem",
-      "count": 1
+      "value": "2.5rem",
+      "count": 2
     }
   ],
   "worstFiles": [
     {
       "file": "apps/dokploy/src/styles.css",
-      "count": 23
+      "count": 29
     },
     {
       "file": "apps/dokploy/src/components/dashboard/onboarding/cloud/connect-screen.tsx",
       "count": 7
     },
     {
-      "file": "apps/dokploy/src/components/dashboard/project/project-settings.tsx",
-      "count": 5
-    },
-    {
-      "file": "apps/dokploy/src/components/dashboard/projects/project-card.tsx",
-      "count": 5
+      "file": "apps/dokploy/src/components/dashboard/project/service-panel.tsx",
+      "count": 6
     },
     {
       "file": "apps/dokploy/src/components/layouts/onboarding-layout.tsx",
+      "count": 6
+    },
+    {
+      "file": "apps/dokploy/src/components/dashboard/projects/recent-deployments.tsx",
       "count": 5
     },
     {
-      "file": "apps/dokploy/src/components/dashboard/infrastructure/infrastructure.tsx",
-      "count": 4
+      "file": "apps/dokploy/src/components/shared/list-states.tsx",
+      "count": 5
     },
     {
       "file": "apps/dokploy/src/components/dashboard/onboarding/cloud/plan-screen.tsx",
       "count": 4
     },
     {
-      "file": "apps/dokploy/src/components/dashboard/project/service-panel.tsx",
+      "file": "apps/dokploy/src/components/dashboard/settings/billing/show-cloud-servers.tsx",
       "count": 4
     }
   ],
@@ -170,21 +194,21 @@
       "component": "apps/dokploy/src/components/dashboard/application/advanced/cluster/show-cluster-settings.tsx",
       "location": "apps/dokploy/src/components/dashboard/application/advanced/cluster/show-cluster-settings.tsx:224",
       "entries": [
-        "text-[14px] (line 224)"
+        "text-[13px] (line 224)"
       ]
     },
     {
       "component": "apps/dokploy/src/components/dashboard/application/advanced/volumes/show-volumes.tsx",
       "location": "apps/dokploy/src/components/dashboard/application/advanced/volumes/show-volumes.tsx:77",
       "entries": [
-        "text-[14px] (line 77)"
+        "text-[13px] (line 77)"
       ]
     },
     {
       "component": "apps/dokploy/src/components/dashboard/application/deployments/show-deployment.tsx",
-      "location": "apps/dokploy/src/components/dashboard/application/deployments/show-deployment.tsx:141",
+      "location": "apps/dokploy/src/components/dashboard/application/deployments/show-deployment.tsx:150",
       "entries": [
-        "text-[12px] (line 141)"
+        "text-[11px] (line 150)"
       ]
     },
     {
@@ -202,32 +226,24 @@
       ]
     },
     {
-      "component": "apps/dokploy/src/components/dashboard/billing/no-server-banner.tsx",
-      "location": "apps/dokploy/src/components/dashboard/billing/no-server-banner.tsx:18",
-      "entries": [
-        "text-[14px] (line 18)",
-        "text-[14px] (line 51)"
-      ]
-    },
-    {
       "component": "apps/dokploy/src/components/dashboard/compose/general/generic/save-bitbucket-provider-compose.tsx",
-      "location": "apps/dokploy/src/components/dashboard/compose/general/generic/save-bitbucket-provider-compose.tsx:436",
+      "location": "apps/dokploy/src/components/dashboard/compose/general/generic/save-bitbucket-provider-compose.tsx:437",
       "entries": [
-        "text-[11px] (line 436)"
+        "text-[10px] (line 437)"
       ]
     },
     {
       "component": "apps/dokploy/src/components/dashboard/compose/general/generic/save-github-provider-compose.tsx",
-      "location": "apps/dokploy/src/components/dashboard/compose/general/generic/save-github-provider-compose.tsx:509",
+      "location": "apps/dokploy/src/components/dashboard/compose/general/generic/save-github-provider-compose.tsx:510",
       "entries": [
-        "text-[11px] (line 509)"
+        "text-[10px] (line 510)"
       ]
     },
     {
       "component": "apps/dokploy/src/components/dashboard/compose/general/generic/save-gitlab-provider-compose.tsx",
-      "location": "apps/dokploy/src/components/dashboard/compose/general/generic/save-gitlab-provider-compose.tsx:448",
+      "location": "apps/dokploy/src/components/dashboard/compose/general/generic/save-gitlab-provider-compose.tsx:449",
       "entries": [
-        "text-[11px] (line 448)"
+        "text-[10px] (line 449)"
       ]
     },
     {
@@ -252,7 +268,14 @@
       "entries": [
         "shadow-[0_24px_60px_-20px_rgba(0,0,0,0.5)] (line 133)"
       ]
+    },
+    {
+      "component": "apps/dokploy/src/components/dashboard/infrastructure/docker-sections.tsx",
+      "location": "apps/dokploy/src/components/dashboard/infrastructure/docker-sections.tsx:13",
+      "entries": [
+        "text-[13px] (line 13)"
+      ]
     }
   ],
-  "scanSeconds": 8
+  "scanSeconds": 11
 }
