@@ -10,7 +10,7 @@ const installSteps = [
   {
     title: 'Run your first scan',
     description: 'No install required. Just run this command in your project:',
-    command: 'npx ahoybuoy scan',
+    command: 'npx ahoybuoy drift scan',
   },
   {
     title: 'Check for drift',
@@ -20,7 +20,7 @@ const installSteps = [
   {
     title: 'See your status',
     description: 'Get a summary of your design system adoption:',
-    command: 'npx ahoybuoy status',
+    command: 'npx ahoybuoy show health',
   },
 ]
 
@@ -51,13 +51,13 @@ const demoTerminalLines = [
         <p class="ui-lede">One command. Full visibility into your design drift. Free and open source.</p></div>
         <div class="mt-8 inline-flex items-center gap-3 pl-5 pr-2 h-14 rounded-[var(--radius-inner)] bg-[var(--color-term)] shadow-[var(--ring-term)] font-[family-name:var(--font-mono)] max-w-full">
           <span class="ui-c-buoy">$</span>
-          <code class="text-[var(--color-ink)] truncate">npx ahoybuoy scan</code>
+          <code class="text-[var(--color-ink)] truncate">npx ahoybuoy drift scan</code>
           <button class="ui-icon-btn ml-2" aria-label="Copy command" id="copy-btn">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
           </button>
         </div>
       </div>
-      <Terminal command="npx ahoybuoy scan" lines={demoTerminalLines} />
+      <Terminal command="npx ahoybuoy drift scan" lines={demoTerminalLines} />
     </div>
   </section>
 
@@ -117,7 +117,7 @@ const demoTerminalLines = [
 <script>
   const copyBtn = document.getElementById('copy-btn')
   copyBtn?.addEventListener('click', async () => {
-    await navigator.clipboard.writeText('npx ahoybuoy scan')
+    await navigator.clipboard.writeText('npx ahoybuoy drift scan')
     copyBtn.innerHTML = `<svg class="w-4 h-4 text-[var(--color-ok)]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>`
     setTimeout(() => {
       copyBtn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>`

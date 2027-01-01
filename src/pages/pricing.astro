@@ -6,7 +6,7 @@ import Button from '../components/Button.astro'
 import FreeSpots from '../components/FreeSpots.astro'
 
 const MARKETPLACE_URL = 'https://github.com/marketplace/buoy-design'
-const BOOKING_URL = 'https://cal.com/tarre/rescue'
+const SUPPORT_SETUP_URL = '/support?subject=setup#support-form'
 
 const plans = [
   {
@@ -61,12 +61,12 @@ const plans = [
     features: [
       'Everything in Team, for several products or design systems',
       'Org-wide drift record across every repo that uses your system',
-      'SSO',
+      'SSO on request (custom enterprise setup via support)',
       'Design-partner relationship with the people building Buoy',
     ],
     cta: 'Talk to Dylan',
-    ctaHref: BOOKING_URL,
-    external: true,
+    ctaHref: SUPPORT_SETUP_URL,
+    external: false,
     variant: 'secondary',
     secondaryHref: '/services',
     secondaryLabel: 'Hands-on help from Dylan',
@@ -84,7 +84,7 @@ const comparison = [
   { feature: 'Dashboard and scan history', open: false, app: true, ds: true },
   { feature: 'Org-wide drift record', open: false, app: false, ds: true },
   { feature: 'Several products or design systems', open: false, app: false, ds: true },
-  { feature: 'SSO', open: false, app: false, ds: true },
+  { feature: 'SSO on request', open: false, app: false, ds: true },
   { feature: 'Design-partner relationship', open: false, app: false, ds: true },
 ]
 
@@ -107,7 +107,7 @@ const faqs = [
   },
   {
     question: 'Can I block merges without paying?',
-    answer: 'Yes. Add the open source GitHub Action with fail-on-drift (or run buoy check --fail-on) in your own CI and make it a required check. The GitHub App adds hosted reviews, committable fixes, remembered declines and history without any workflow files.',
+    answer: 'Yes. Add the open source GitHub Action with fail-on-drift (or run buoy drift check --fail-on) in your own CI and make it a required check. The GitHub App adds hosted reviews, committable fixes, remembered declines and history without any workflow files.',
   },
   {
     question: 'What data leaves my repo?',
@@ -115,7 +115,7 @@ const faqs = [
   },
   {
     question: 'What does the Organization plan include?',
-    answer: 'Everything in Team across several products or design systems, plus an org-wide drift record across every repo that uses them, SSO, and a design-partner relationship with the people building Buoy. It starts at $500 a month; talk to Dylan for a quote.',
+    answer: 'Everything in Team across several products or design systems, plus an org-wide drift record across every repo that uses them, SSO on request as a custom enterprise setup via support, and a design-partner relationship with the people building Buoy. It starts at $500 a month; talk to Dylan for a quote.',
   },
   {
     question: 'Can Dylan do the work for us?',
@@ -193,6 +193,9 @@ import MarkPattern from '../components/MarkPattern.astro'
             </article>
           ))}
         </div>
+        <p class="ui-note pr-checkout-note">
+          There is no self-serve checkout on this page. Install from GitHub Marketplace for the free-for-life or free tier, or <a href="/support?subject=setup#support-form" class="ui-link">contact support</a> to set up Team or Organization.
+        </p>
       </div>
     </section>
 
@@ -275,6 +278,7 @@ import MarkPattern from '../components/MarkPattern.astro'
 
 <style>
   .pr-plans { margin-top: 0; }
+  .pr-checkout-note { margin-top: 28px; }
   .pr-plans-sec { padding-top: 0; }
   .pr-name { margin: 6px 0 0; font-size: var(--text-h3); color: var(--color-ink); }
   .pr-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin: 14px 0 4px; }
