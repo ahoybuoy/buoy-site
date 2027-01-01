@@ -49,6 +49,8 @@ const howTo = {
     A design system audit answers one question: does the code actually use the design system? Design files and
     Storybook show what the system is supposed to be. The codebase shows what shipped. The gap between them is
     design drift, and it grows quietly with every deadline, copy-pasted snippet and AI-generated component.
+    Teams that still run this as a spreadsheet review can compare that process with a scanner in
+    <a href="/compare/manual-audits">Buoy vs manual audits</a>.
   </p>
 
   <h2>1. Inventory the tokens</h2>
@@ -76,7 +78,8 @@ const howTo = {
   <p>
     This is the core of the audit: colors, spacing, font sizes, radii and shadows written as literals where a token
     belongs. <code>color: #2563eb</code> in a repository that defines <code>--color-primary: #2563eb</code> works
-    today and drifts the day the brand color changes.
+    today and drifts the day the brand color changes. ESLint can flag some of these patterns, but it does not know
+    which literal equals an existing token. See <a href="/compare/eslint">Buoy vs ESLint</a>.
   </p>
   <figure class="gl-diff">
     <pre><code><span class="ui-t-dim">/* tokens.css */</span>

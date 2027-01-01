@@ -8,6 +8,8 @@ import DocsLayout from '../../../layouts/DocsLayout.astro'
   <p>
     Buoy compares values in your codebase against your design tokens to find mismatches.
     This helps ensure your implementation matches your design system source of truth.
+    Figma plugins inspect the design file, and Style Dictionary transforms tokens for code.
+    Buoy checks that shipped components actually use those tokens.
   </p>
 
   <h2>How It Works</h2>
@@ -159,5 +161,7 @@ buoy dock tokens compare tokens.json --verbose</code></pre>
     <li><a href="/docs/cli/dock#tokens">buoy dock tokens compare</a>: Command reference</li>
     <li><a href="/docs/cli/dock#tokens">buoy dock tokens import</a>: Import design tokens</li>
     <li><a href="/docs/features/drift-detection">Drift Detection</a>: Understanding drift</li>
+    <li><a href="/compare/figma-plugins">Buoy vs Figma plugins</a>: Design-file checks vs shipped code</li>
+    <li><a href="/compare/style-dictionary">Buoy vs Style Dictionary</a>: Token transform vs token enforcement</li>
   </ul>
 </DocsLayout>

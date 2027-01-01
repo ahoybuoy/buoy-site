@@ -6,6 +6,19 @@ const sections = [
   ['Compare', '/compare/llm-code-review'],
 ];
 
+// Every comparison page is linked from the Compare menu.
+const compareHrefs = [
+  '/compare/llm-code-review',
+  '/compare/coderabbit',
+  '/compare/greptile',
+  '/compare/manual-audits',
+  '/compare/eslint',
+  '/compare/chromatic',
+  '/compare/percy',
+  '/compare/figma-plugins',
+  '/compare/style-dictionary',
+];
+
 test('homepage navigation', async ({ page, isMobile }) => {
   await page.goto('/', { waitUntil: 'domcontentloaded' });
   const header = page.getByRole('banner');
@@ -42,7 +55,7 @@ test('homepage navigation', async ({ page, isMobile }) => {
         await expect.soft(menu.getByText(name, { exact: true })).toBeVisible();
         await expect.soft(menu.locator(`a[href="${href}"]`)).toBeVisible();
       }
-      for (const href of ['/docs', '/pricing']) {
+      for (const href of ['/docs', '/pricing', ...compareHrefs]) {
         await expect.soft(menu.locator(`a[href="${href}"]`)).toBeVisible();
       }
       await button.click();
@@ -63,6 +76,12 @@ test('homepage navigation', async ({ page, isMobile }) => {
       await expect(link).toBeHidden();
       await main.getByRole('button', { name, exact: true }).hover();
       await expect(link).toBeVisible();
+      if (name === 'Compare') {
+        for (const compareHref of compareHrefs) {
+          await expect.soft(main.locator(`a[href="${compareHref}"]`)).toBeVisible();
+        }
+        await expect.soft(main.locator('a[href^="/compare/"]')).toHaveCount(compareHrefs.length);
+      }
     });
   }
 });
