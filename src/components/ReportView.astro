@@ -4,6 +4,7 @@
  * the most repeated literals and worst files. Shared by the curated reports
  * (/reports/owner/repo) and on-demand scans (/scan/owner/repo).
  */
+import FreeSpots from './FreeSpots.astro'
 import MarkPattern from './MarkPattern.astro'
 import { fileUrl, formatStars, mergeColors, scoreBg, scoreColor, tierLabel, type Report } from '../utils/reports'
 
@@ -11,9 +12,13 @@ interface Props {
   report: Report
   backHref?: string
   backLabel?: string
+  /** Channel recorded by `/install?src=`. Curated reports default to `report`. */
+  installSrc?: string
 }
 
-const { report: r, backHref = '/reports', backLabel = '← All reports' } = Astro.props
+const { report: r, backHref = '/reports', backLabel = '← All reports', installSrc = 'report' } = Astro.props
+const installChannel = /^[a-z0-9][a-z0-9-]{0,31}$/.test(installSrc) ? installSrc : 'report'
+const installHref = `/install?src=${installChannel}`
 const topColors = mergeColors(r.topColors)
 const pillarLabels: Record<string, string> = {
   valueDiscipline: 'Value discipline',
@@ -234,11 +239,15 @@ const typeLabels: Record<string, string> = {
     <div class="ui-wrap">
       <div class="ui-head"><h2>What Buoy would do about it</h2></div>
       <ul class="ui-ruled ui-ruled--top max-w-3xl">{r.suggestions.map((s) => <li>{s}</li>)}</ul>
-      <div class="ui-card ui-card--pad mt-12 max-w-3xl">
+      <div class="ui-card ui-card--pad mt-12 max-w-3xl" data-install-card={installChannel}>
         <p class="text-[var(--color-ink)]">Maintainers: this scan used the MIT-licensed CLI at commit <code class="ui-code">{r.commit.slice(0, 7)}</code>. Run it yourself with
-          <code class="ui-code">npx @buoy-design/cli show health</code>, or <a href="https://github.com/marketplace/buoy-design" class="ui-link">install the GitHub App</a>
+          <code class="ui-code">npx @buoy-design/cli show health</code>, or install the GitHub App
           to get the fix suggested on every PR. If anything here is wrong, <a href="https://github.com/ahoybuoy/buoy/issues" class="ui-link">open an issue</a> and we will correct the page.
           If you would rather this report not be public, email <a href={`mailto:support@buoy.design?subject=${encodeURIComponent(`Remove report: ${r.repo}`)}`} class="ui-link">support@buoy.design</a> and we will take it down.</p>
+        <div class="ui-actions mt-6">
+          <a href={installHref} class="ui-btn ui-btn--primary" data-install-cta={installChannel}>Install the GitHub App</a>
+        </div>
+        <p class="ui-note mt-3"><FreeSpots /></p>
         <p class="ui-note mt-3">The score describes how much of the UI goes through design tokens, not the quality of the product or the team.
           Scores can shift between CLI versions as detection improves; {r.cliVersion && `this one was produced by CLI ${r.cliVersion}.`} <a href="/guides/design-system-health-score" class="ui-rowlink">How the score works</a>.</p>
       </div>

@@ -21,6 +21,37 @@ export const prerender = false;
 const MARKETPLACE_URL = 'https://github.com/marketplace/buoy-design';
 const SOURCE = /^[a-z0-9][a-z0-9-]{0,31}$/;
 
+/**
+ * Canonical `/install?src=` channels. Hand these values out in links so
+ * Analytics Engine can group clicks. The regex below still accepts any
+ * well-formed src; unknown-but-valid values are counted as-is, and anything
+ * else falls back to `unknown`. This list is the taxonomy, not a hard allowlist.
+ *
+ * `visualize` is the live visualizer channel (`/scan/.../v/...`).
+ * `visualizer` is the documented alias for the same surface.
+ * `plugin` is the value already published in `public/SKILL.md`.
+ */
+export const INSTALL_SOURCES = {
+  scan: 'On-demand public scan report',
+  report: 'Curated public design health report',
+  'founding-member': 'Founding-member / early-adopter page',
+  'docs-github-app': 'GitHub App installation docs',
+  'docs-mcp': 'MCP integration docs',
+  badge: 'README or site badge',
+  'pr-footer': 'Pull-request comment footer',
+  'cli-dock': 'CLI dock / local setup',
+  'agent-setup': 'Agent plugin or skill setup',
+  marketplace: 'Direct marketplace mention',
+  map: 'On-demand design map',
+  ridgeline: 'Ridgeline visualizer',
+  visualizer: 'Visualizer channel (documented alias)',
+  visualize: 'Inline visualizer pages (live src)',
+  skill: 'Agent skill',
+  plugin: 'Agent plugin (legacy SKILL.md link)',
+} as const;
+
+export type InstallSource = keyof typeof INSTALL_SOURCES;
+
 export function installSource(raw: string | null): string {
   const src = (raw ?? '').trim().toLowerCase();
   return SOURCE.test(src) ? src : 'unknown';
