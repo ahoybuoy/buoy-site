@@ -29,8 +29,8 @@ const steps = [
 
 const editLoop = [
   { title: 'MCP while writing', text: 'The agent looks up the token for a value, the components to reuse, and the rules in DESIGN.md before a style lands.' },
-  { title: 'Edit and stop hooks', text: 'After each write, Buoy checks the lines that changed. A stop hook checks the turn again before Claude Code finishes.' },
-  { title: 'Same rules in CI', text: 'DESIGN.md, tokens, and .buoy.yaml give the agent and the pull-request check one source of truth.' },
+  { title: 'Edit and stop hooks', text: 'After each write, Buoy checks the lines that changed against DESIGN.md and your tokens. A stop hook checks the turn again before Claude Code finishes.' },
+  { title: 'Same rules in CI', text: 'DESIGN.md, tokens, and .buoy.yaml give the agent and the pull-request check one source of truth. Findings stay deterministic, with zero LLM-per-PR cost.' },
 ]
 
 const driftTypes = [
@@ -47,7 +47,8 @@ const driftTypes = [
 const core = [
   'All scanning and drift detection',
   'Fix suggestions with exact token replacements',
-  'Deterministic, with no LLM',
+  'Deterministic static analysis, with no LLM',
+  'Zero LLM-per-PR cost',
   'No data leaves your machine',
   'Works air-gapped and offline',
   'Works while the token file is still taking shape',
@@ -62,7 +63,7 @@ const app = [
 ]
 
 const tiers = [
-  { tier: 'free', tag: 'Open source, free', title: 'Enforce while the agent writes', text: 'Give Claude Code and Cursor your tokens, components, MCP tools, and edit hooks. Scan locally with the same engine.', items: ['MCP server and agent skill', 'Edit and stop hooks', 'Unlimited local scans'] },
+  { tier: 'free', tag: 'Open source, free', title: 'Enforce DESIGN.md while the agent writes', text: 'Give Claude Code and Cursor your DESIGN.md rules, tokens, components, MCP tools, and edit hooks. Scan locally with the same engine.', items: ['MCP server and agent skill', 'Edit and stop hooks', 'Unlimited local scans'] },
   { tier: 'app', tag: 'GitHub App', title: 'Catch leftovers at the PR', text: 'The CI safety net. Every pull request is checked for drift that got past edit time, from agents and people alike.', items: ['Inline PR comments', 'Check status integration', 'Committable fix suggestions'] },
   { tier: 'org', tag: 'Organization', title: 'Own the record', text: 'For design-system owners: how your system holds up across every repo that uses it.', items: ['Org-wide drift record', 'Design-partner relationship'] },
 ]
@@ -97,7 +98,7 @@ const homeJsonLd = [
     applicationCategory: 'DeveloperApplication',
     operatingSystem: 'Web, macOS, Linux, Windows',
     description:
-      'Make Claude Code and Cursor use your design system while they write. Buoy gives coding agents your tokens, components, and DESIGN.md through MCP and edit hooks, then reviews pull requests as the CI safety net.',
+      'DESIGN.md tells coding agents your rules. Buoy enforces them in code. Deterministic design-system enforcement for real repos, with zero LLM-per-PR cost. MCP and hooks for Claude Code and Cursor, then GitHub App PR review as the CI safety net.',
     offers: {
       '@type': 'Offer',
       price: '0',
@@ -110,8 +111,8 @@ const homeJsonLd = [
 
 <Layout
   jsonLd={homeJsonLd}
-  title="Buoy: make Claude Code and Cursor use your design system"
-  description="Make Claude Code and Cursor use your design tokens and existing components while they write. MCP, edit hooks, stop hooks, and DESIGN.md enforce the system at edit time. The GitHub App reviews pull requests as the CI safety net."
+  title="Buoy: DESIGN.md enforcement for coding agents"
+  description="DESIGN.md tells coding agents your rules. Buoy enforces them in code. Deterministic design-system enforcement for real repos, with zero LLM-per-PR cost, MCP and hooks for Claude Code and Cursor, and GitHub App PR review as the CI safety net."
 >
   <a href="#main" class="ui-skip">Skip to content</a>
   <Nav />
@@ -122,13 +123,13 @@ const homeJsonLd = [
       <div class="ui-wrap hp-hero-grid">
         <div class="hp-hero-copy">
           <h1 class="hp-h1">
-            <span class="hero-reveal" style="animation-delay: 0s">Make Claude Code and Cursor</span>
-            <span class="hero-reveal" style="animation-delay: 0.18s">use your</span>
-            <span class="hero-reveal hero-drift-highlight" style="animation-delay: 0.32s">design system</span>
-            <span class="hero-reveal" style="animation-delay: 0.82s">while they write.</span>
+            <span class="hero-reveal" style="animation-delay: 0s">DESIGN.md tells coding agents</span>
+            <span class="hero-reveal" style="animation-delay: 0.18s">your rules.</span>
+            <span class="hero-reveal hero-drift-highlight" style="animation-delay: 0.32s">Buoy enforces them</span>
+            <span class="hero-reveal" style="animation-delay: 0.82s">in code.</span>
           </h1>
           <p class="ui-lede">
-            Stop agents from hardcoding values and reinventing components you already have. Buoy gives Claude Code and Cursor your tokens, components, and DESIGN.md through MCP, then checks each edit and the finished turn with hooks.<BoatGlyph />
+            Deterministic design-system enforcement for real repos. Buoy enforces DESIGN.md in code with static analysis, so there is zero LLM-per-PR cost. Claude Code and Cursor get MCP tools and edit hooks. The GitHub App reviews pull requests as the CI safety net.<BoatGlyph />
           </p>
           <div class="ui-actions">
             <a href="#setup" class="ui-btn ui-btn--primary ui-btn--icon">
@@ -187,10 +188,11 @@ const homeJsonLd = [
     <section class="ui-section">
       <div class="ui-wrap">
         <div class="ui-head">
-          <h2>Coding agents write a lot of UI. They skip your tokens and rebuild components you already have.</h2>
+          <h2>DESIGN.md tells coding agents the rules. The code still drifts unless those rules are enforced.</h2>
           <p>
-            Hardcoded values and one-off components pile up. Buoy compares each change with the tokens and components your team already has.
-            It does that while Claude Code, Cursor or another coding agent is writing, so the correction lands at edit time.
+            Coding agents write a lot of UI. They skip tokens, rebuild components, and miss the rules in DESIGN.md.
+            Buoy compares each change with DESIGN.md, tokens, and components your team already has.
+            It does that with deterministic static analysis while Claude Code, Cursor or another coding agent is writing, so the correction lands at edit time.
           </p>
         </div>
 
@@ -229,7 +231,7 @@ const homeJsonLd = [
         <div class="ui-head">
           <h2>Set up Buoy where the agent writes.</h2>
           <p>
-            Paste one prompt and let your coding agent add the skill, MCP server, and hooks. The CLI and the GitHub App use the same scanner.
+            Paste one prompt and let your coding agent add the skill, MCP server, and hooks that enforce DESIGN.md. The CLI and the GitHub App use the same deterministic scanner.
           </p>
         </div>
 
@@ -367,7 +369,7 @@ const homeJsonLd = [
           <div class="ui-head">
             <h2>Scan locally with the same engine.</h2>
             <p>
-              The CLI is free and open source. Findings are deterministic, with no LLM API keys, so teams still formalizing a design system can start from the values already in the code.
+              The CLI is free and open source. Findings are deterministic static analysis, with no LLM API keys and zero LLM-per-PR cost, so teams still formalizing a design system can start from DESIGN.md and the values already in the code.
             </p>
           </div>
           <ol class="ui-steps">
@@ -464,13 +466,41 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
       </div>
     </section>
 
+    <!-- Founding Pass draft offer -->
+    <section class="ui-section ui-section--band" id="founding-pass">
+      <div class="ui-wrap">
+        <div class="ui-head">
+          <p class="ui-eyebrow">Draft offer for review</p>
+          <h2>Founding Pass: $79 one-time</h2>
+          <p>
+            A draft one-time Founding Pass for teams that want early access to Buoy.
+            Billing and self-serve checkout are not live yet.
+          </p>
+        </div>
+        <article class="ui-card ui-card--pad hp-founding">
+          <p class="ui-tier-name ui-tier-app">Founding Pass</p>
+          <p class="hp-founding-price"><span>$79</span> one-time</p>
+          <ul class="ui-ruled">
+            <li>Draft offer for review. There is no live checkout button, Stripe URL, or payment link.</li>
+            <li>Existing early-adopter free-for-life commitments remain grandfathered and respected.</li>
+            <li>Request the Founding Pass through support, or set up the open-source agent flow today.</li>
+          </ul>
+          <div class="ui-actions">
+            <a href="/support?subject=setup#support-form" class="ui-btn ui-btn--primary">Request Founding Pass</a>
+            <a href="#setup" class="ui-btn ui-btn--secondary">Set up your agent</a>
+          </div>
+          <p class="ui-note">Self-serve checkout is not live. This block is a draft for review, and billing stays off.</p>
+        </article>
+      </div>
+    </section>
+
     <!-- Deterministic -->
     <section class="ui-section ui-section--band">
       <div class="ui-wrap">
         <div class="ui-head">
           <h2>Works while you are still formalizing the system.</h2>
           <p>
-            Core drift detection is deterministic. There are no LLMs and no API keys, and no data leaves your machine.
+            Core DESIGN.md enforcement is deterministic static analysis. There are no LLMs, no API keys, and no per-PR token bills, and no data leaves your machine.
             Repos without a finished token file still get the values the code already uses, so agents reuse those values.
           </p>
         </div>
@@ -676,6 +706,14 @@ Found <span class="ui-t-warn">23</span> issues in 142 files
   .hp-tiers h3 { margin-top: 6px; line-height: 1.1; }
   .hp-tiers .ui-ruled { margin-top: 18px; }
   .hp-path { margin-right: 12px; font-size: 14px; color: var(--color-muted); }
+
+  .hp-founding { margin-top: 36px; max-width: 40rem; }
+  .hp-founding .ui-tier-name { margin: 0; }
+  .hp-founding-price { margin: 12px 0 0; color: var(--color-ink); font-size: var(--text-h3); font-weight: 700; line-height: 1.2; }
+  .hp-founding-price span { font-variant-numeric: tabular-nums; }
+  .hp-founding .ui-ruled { margin-top: 20px; }
+  .hp-founding .ui-actions { margin-top: 28px; }
+  .hp-founding .ui-note { margin-top: 16px; }
 
   @media (max-width: 960px) {
     .hp-hero-grid { grid-template-columns: minmax(0, 1fr); gap: 48px; padding-block: 40px 0; }

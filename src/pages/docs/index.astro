@@ -3,12 +3,12 @@ import DocsLayout from '../../layouts/DocsLayout.astro'
 import MarkPattern from '../../components/MarkPattern.astro'
 ---
 
-<DocsLayout title="Introduction" description="Make Claude Code and Cursor use your design system while they write. Buoy enforces tokens and components at edit time, then reviews pull requests as the CI safety net.">
+<DocsLayout title="Introduction" description="DESIGN.md tells coding agents your rules. Buoy enforces them in code. Deterministic design-system enforcement at edit time, then pull-request review as the CI safety net.">
   <header class="docs-hero">
     <h1>Introduction to Buoy</h1>
     <p>
-    Buoy makes Claude Code, Cursor, and other coding agents use your design system while they write.
-    MCP tools, edit hooks, stop hooks, and DESIGN.md keep agents on your tokens and existing components.
+    DESIGN.md tells coding agents your rules. Buoy enforces them in code.
+    MCP tools, edit hooks, stop hooks, and DESIGN.md keep Claude Code, Cursor, and other coding agents on your tokens and existing components.
     The GitHub App then reviews every pull request as the CI safety net for anything that slips past edit time.
   </p>
     <div class="ui-actions">
@@ -40,7 +40,7 @@ ACCESSIBILITY (2)
   <h2>The Missing Feedback Loop</h2>
 
   <p>
-    In development, we have robust feedback mechanisms: tests catch bugs, linters enforce style,
+    In development, we have robust feedback mechanisms: tests catch bugs, style checkers enforce conventions,
     type checkers prevent errors. These tools give developers immediate signals when something is wrong.
   </p>
 
