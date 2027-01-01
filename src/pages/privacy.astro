@@ -174,7 +174,7 @@ const toc = [{id: 'the-short-version', label: 'The short version'}, {id: 'open-s
           </p>
           <h2 id="website">Website</h2>
           <ul>
-            <li><strong>Page views:</strong> Cloudflare Web Analytics counts visits, referrers and browsers without cookies.</li>
+            <li><strong>Page views:</strong> Cloudflare Web Analytics and Umami, which we run on our own server, count visits, referrers, browsers and approximate location without cookies.</li>
             <li><strong>Events:</strong> a few actions, such as form sign-ups, are recorded in Cloudflare Analytics Engine with an anonymous visitor ID cookie (<code>buoy_vid</code>, one year). Fields that look like emails or tokens are dropped.</li>
             <li><strong>Repository scanner:</strong> when you scan a public repository at <a href="/scan">/scan</a>, we clone it on Cloudflare, publish the report, and use your IP address for rate limiting.</li>
             <li><strong>Forms:</strong> download and update sign-ups are stored by Buoy (on Cloudflare) along with what you asked for, and the emails go out through Mailgun. Every email has an unsubscribe link. The support form emails your name, address and message to us through Mailgun.</li>
