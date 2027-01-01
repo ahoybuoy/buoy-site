@@ -98,21 +98,43 @@
     // Rest scale and place: beside the wordmark, top right, where it never covers the code.
     const RS = 16 / (S * 0.9);
     const home = (): Pt => ({ x: st.clientWidth - 14 - 52.3 + 0.4 - 5.6 - 8, y: 19 });
-    let vis = false;
-    new IntersectionObserver((e) => { vis = e[0].isIntersecting; }).observe(st);
     const E = {
       io: (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2),
       out: (t: number) => 1 - Math.pow(1 - t, 4),
       in: (t: number) => t * t * (2.7 * t - 1.7),
       in2: (t: number) => t * t * t * t,
     };
+    // The flash and hold overlap. Advance both on one clock that stops while away.
+    const tweens = new Set<(now: number, dt: number) => void>();
+    let raf: number | undefined, last: number | undefined;
+    const tick = (now: number) => {
+      const dt = now - (last ?? now);
+      last = now;
+      tweens.forEach((step) => step(now, dt));
+      raf = requestAnimationFrame(tick);
+    };
+    let visible = false;
+    const sync = () => {
+      if (raf !== undefined) cancelAnimationFrame(raf);
+      last = undefined;
+      raf = !visible || document.hidden ? undefined : requestAnimationFrame(tick);
+    };
     const tw = (d: number, f: (t: number) => void) => new Promise<void>((res) => {
-      let e = 0, l = performance.now();
-      const fr = (n: number) => { if (vis && !document.hidden) e += n - l; l = n; const t = Math.min(e / d, 1); f(t); t < 1 ? requestAnimationFrame(fr) : res(); };
-      requestAnimationFrame(fr);
+      const started = performance.now();
+      let elapsed = 0;
+      const step = (now: number, dt: number) => {
+        // A new tween can start partway through the previous frame.
+        elapsed += Math.max(0, Math.min(dt, now - started));
+        f(Math.min(elapsed / d, 1));
+        if (elapsed >= d) { tweens.delete(step); res(); }
+      };
+      tweens.add(step);
     });
     let pos: Pt[] = [], sc = 1;
-    const draw = () => Q.forEach((q, i) => q.setAttribute('transform', `translate(${pos[i].x.toFixed(2)} ${pos[i].y.toFixed(2)}) translate(${S / 2} ${S / 2}) scale(${sc.toFixed(3)}) translate(${-S / 2} ${-S / 2})`));
+    const draw = () => Q.forEach((q, i) => {
+      const transform = `translate(${pos[i].x.toFixed(2)} ${pos[i].y.toFixed(2)}) translate(${S / 2} ${S / 2}) scale(${sc.toFixed(3)}) translate(${-S / 2} ${-S / 2})`;
+      if (q.getAttribute('transform') !== transform) q.setAttribute('transform', transform);
+    });
     const rest = (c: Pt): Pt[] => [0, 1, 2, 3].map(() => ({ x: c.x - S / 2, y: c.y - S / 2 }));
     const frame = (b: Box, g = 0): Pt[] => {
       let { x0, y0, x1, y1 } = b; const mw = S * 1.1;
@@ -132,6 +154,13 @@
     const orig = els.map((e) => e.textContent);
     pos = rest(home()); sc = RS; draw();
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) { sc = 1; pos = frame(box(els[order[0]])); draw(); return; }
+    new IntersectionObserver((entries, observer) => {
+      visible = st.isConnected && entries[entries.length - 1].isIntersecting;
+      if (visible) document.addEventListener('visibilitychange', sync);
+      else document.removeEventListener('visibilitychange', sync);
+      if (!st.isConnected) observer.disconnect();
+      sync();
+    }).observe(st);
     (async () => {
       for (;;) {
         for (const i of order) {
