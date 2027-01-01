@@ -5,40 +5,22 @@ import DocsLayout from '../../layouts/DocsLayout.astro'
 <DocsLayout title="Installation" description="Install Buoy in your project">
   <h1>Installation</h1>
 
-  <p>Three ways in, depending on where you want Buoy to run.</p>
+  <p>Three ways in, depending on where you want Buoy to run. Start with the coding agent if Claude Code or Cursor is writing the UI.</p>
 
   <table class="docs-paths">
     <thead><tr><th>Where</th><th>What you get</th></tr></thead>
     <tbody>
-      <tr><td><a href="#github-app-easiest">GitHub App</a></td><td>A review on every PR. No CLI, no config, no CI setup.</td></tr>
-      <tr><td><a href="#coding-agents-claude-code-cursor-codex">Coding agents</a></td><td>Tokens while the agent writes, so it uses them instead of hardcoding values.</td></tr>
-      <tr><td><a href="#cli-installation">CLI</a></td><td>Local scanning, auto-fixing, and project setup.</td></tr>
+      <tr><td><a href="#coding-agents-claude-code-cursor-codex">Coding agents</a></td><td>Tokens, components, and DESIGN.md while the agent writes, plus edit and stop hooks.</td></tr>
+      <tr><td><a href="#cli-installation">CLI</a></td><td>Local scanning, auto-fixing, and project setup. Deterministic, with no LLM API keys.</td></tr>
+      <tr><td><a href="#github-app-ci-safety-net">GitHub App</a></td><td>The CI safety net: a review on every pull request for drift that got past edit time.</td></tr>
     </tbody>
   </table>
 
-  <h2>GitHub App (Easiest)</h2>
-
-  <p>
-    The fastest way to start catching design drift is to install the
-    <a href="https://github.com/marketplace/buoy-design">Buoy GitHub App</a>
-    from the GitHub Marketplace. It scans every PR automatically. No CLI, no config, no CI setup.
-  </p>
-
-  <ol>
-    <li>Install from the <a href="https://github.com/marketplace/buoy-design">GitHub Marketplace</a></li>
-    <li>Select your repositories</li>
-    <li>Open a PR and Buoy posts a review with drift issues</li>
-  </ol>
-
-  <div class="ui-actions">
-    <a href="https://github.com/marketplace/buoy-design" class="ui-btn ui-btn--primary">Install the GitHub App</a>
-  </div>
-
-  <p>No Buoy account or sign-up is needed; installing the App is enough. See <a href="/docs/integrations/github-actions">GitHub App docs</a> for details.</p>
-
   <h2>Coding Agents (Claude Code, Cursor, Codex)</h2>
 
-  <p>Give your agent the design system while it writes, so it uses tokens instead of hardcoding values.</p>
+  <p>Give your agent the design system while it writes, so it uses tokens and existing components. Paste this prompt, or follow the plugin steps below:</p>
+
+  <pre><code>Read https://buoy.design/agent.md and set up Buoy for this repo.</code></pre>
 
   <p><strong>Claude Code</strong>: the plugin bundles the MCP server, a post-edit drift check, a <code>design-tokens</code> skill and a <code>/buoy:buoy-check</code> command:</p>
 
@@ -138,9 +120,30 @@ Commands:
   ahoy        Manage account and integrations
   mcp         Connect coding agents to your design system</code></pre>
 
+  <h2>GitHub App (CI safety net)</h2>
+
+  <p>
+    After the agent is set up, install the
+    <a href="https://github.com/marketplace/buoy-design">Buoy GitHub App</a>
+    so every pull request is reviewed for drift that got past edit time. No CLI, no config, no extra CI setup.
+  </p>
+
+  <ol>
+    <li>Install from the <a href="https://github.com/marketplace/buoy-design">GitHub Marketplace</a></li>
+    <li>Select your repositories</li>
+    <li>Open a PR and Buoy posts a review with drift issues</li>
+  </ol>
+
+  <div class="ui-actions">
+    <a href="https://github.com/marketplace/buoy-design" class="ui-btn ui-btn--primary">Install the GitHub App</a>
+  </div>
+
+  <p>No Buoy account or sign-up is needed; installing the App is enough. See <a href="/docs/integrations/github-actions">GitHub App docs</a> for details.</p>
+
   <h2>Next Steps</h2>
 
   <ul>
+    <li><a href="/docs/integrations/mcp">MCP Server</a>: Connect Claude Code, Cursor or Codex</li>
     <li><a href="/docs/quick-start">Quick Start</a>: Run your first scan</li>
     <li><a href="/docs/cli/dock">buoy dock</a>: Interactive setup wizard</li>
     <li><a href="/docs/configuration">Configuration</a>: Customize Buoy for your project</li>

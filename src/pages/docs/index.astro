@@ -3,16 +3,17 @@ import DocsLayout from '../../layouts/DocsLayout.astro'
 import MarkPattern from '../../components/MarkPattern.astro'
 ---
 
-<DocsLayout title="Introduction" description="What design drift is, how Buoy catches hardcoded values and duplicate components, and how to start a scan in your repo.">
+<DocsLayout title="Introduction" description="Make Claude Code and Cursor use your design system while they write. Buoy enforces tokens and components at edit time, then reviews pull requests as the CI safety net.">
   <header class="docs-hero">
     <h1>Introduction to Buoy</h1>
     <p>
-    Buoy is an open-source design drift scanner (CLI) and a GitHub App that catches drift on every PR. It scans your codebase to catch when developers
-    (especially AI tools like Copilot and Claude) diverge from design system patterns before code ships.
+    Buoy makes Claude Code, Cursor, and other coding agents use your design system while they write.
+    MCP tools, edit hooks, stop hooks, and DESIGN.md keep agents on your tokens and existing components.
+    The GitHub App then reviews every pull request as the CI safety net for anything that slips past edit time.
   </p>
     <div class="ui-actions">
-      <a href="/docs/quick-start" class="ui-btn ui-btn--primary">Quick start</a>
-      <a href="/docs/installation" class="ui-btn ui-btn--secondary">Installation</a>
+      <a href="/docs/integrations/mcp" class="ui-btn ui-btn--primary">Set up your agent</a>
+      <a href="/docs/quick-start" class="ui-btn ui-btn--secondary">Quick start</a>
     </div>
   </header>
 
@@ -69,7 +70,7 @@ ACCESSIBILITY (2)
 
   <p>
     After 6 months, you end up with 47 shades of "blue" and 12 different spacing values. Buoy catches this drift
-    before it ships.
+    while the agent writes, and again on the pull request if anything remains.
   </p>
 
   <h2>Key Features</h2>
@@ -89,10 +90,12 @@ ACCESSIBILITY (2)
   <h2>Next Steps</h2>
 
   <ul>
+    <li><a href="/docs/integrations/mcp">MCP Server</a>: Connect Claude Code, Cursor or Codex</li>
+    <li><a href="/docs/integrations/claude-code">Claude Code</a>: Edit and stop hooks while the agent writes</li>
+    <li><a href="/docs/integrations/cursor">Cursor</a>: Catch drift while the agent writes</li>
     <li><a href="/docs/installation">Installation</a>: Install Buoy in your project</li>
     <li><a href="/docs/quick-start">Quick Start</a>: Run your first scan</li>
-    <li><a href="/docs/integrations/mcp">MCP Server</a>: Connect Claude Code, Cursor or Codex</li>
-    <li><a href="/docs/integrations/cursor">Cursor</a>: Catch drift while the agent writes</li>
+    <li><a href="/docs/integrations/github-actions">GitHub App</a>: CI safety net on every pull request</li>
     <li><a href="/docs/integrations/tastelab">Use Buoy with TasteLab</a>: Pick a direction before code, then check it against the design system</li>
     <li><a href="/docs/cli/dock">buoy dock</a>: Interactive setup wizard</li>
     <li><a href="/docs/cli/show">buoy show health</a>: Generate a health report</li>
