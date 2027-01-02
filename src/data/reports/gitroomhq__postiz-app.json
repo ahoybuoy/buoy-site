@@ -3,13 +3,13 @@
   "owner": "gitroomhq",
   "name": "postiz-app",
   "description": "📨 The ultimate agentic social media scheduling tool 🤖",
-  "stars": 44974,
+  "stars": 45033,
   "homepage": "https://postiz.com",
   "language": "TypeScript",
   "defaultBranch": "main",
-  "commit": "f151345932751706e961ba712e6477d0e7c77c86",
+  "commit": "5e18add185585d0f2a7559d2138e0ea9364edf10",
   "generator": "2665224d5997b430bf909266c53ea5fbf7a65bce080fc5611b4207575a5f5ecf",
-  "generatedAt": "2027-01-01T15:31:02.803Z",
+  "generatedAt": "2027-01-02T14:14:11.151Z",
   "cliVersion": "0.8.28",
   "score": 40,
   "tier": "OK",
@@ -32,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 6458,
+    "hardcodedValueCount": 7470,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 6459,
+    "totalDriftCount": 7471,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 1,
     "orphanedComponentCount": 0,
@@ -48,7 +48,7 @@
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 168,
+    "highDensityFileCount": 191,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "#ffffff",
@@ -59,11 +59,11 @@
       "issueCount": 1943
     },
     "uniqueSpacingValues": 1,
-    "componentCount": 574,
+    "componentCount": 659,
     "tokenCount": 119,
     "hasUtilityFramework": true,
     "hasDesignSystemLibrary": true,
-    "notedCount": 68,
+    "notedCount": 75,
     "detectedFrameworkNames": [
       "react",
       "next",
@@ -72,74 +72,74 @@
     ]
   },
   "suggestions": [
-    "6458 hardcoded values across your components — high density. Most common: #ffffff (79×). Add values to your Tailwind theme config instead of using arbitrary values"
+    "7470 hardcoded values across your components — high density. Most common: #ffffff (79×). Add values to your Tailwind theme config instead of using arbitrary values"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
       "points": 60,
-      "action": "Replace the hardcoded values in 6457 of the 6458 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
+      "action": "Replace the hardcoded values in 7469 of the 7470 findings with tokens or scale steps, and remove or reuse 1 unused component or repeated pattern"
     }
   ],
   "noted": {
-    "count": 68,
+    "count": 75,
     "byKind": {
-      "optical-nudge": 68
+      "optical-nudge": 75
     },
     "samples": [
       {
-        "file": "apps/frontend/src/components/automations/automation.modal.tsx",
-        "line": 104,
+        "file": "apps/frontend/src/components/ads/ads.campaigns.bulk.tsx",
+        "line": 303,
         "value": "mt-[2px]",
         "kind": "optical-nudge",
         "reason": "mt-[2px] is a 2-3px optical adjustment"
       },
       {
-        "file": "apps/frontend/src/components/automations/automation.modal.tsx",
-        "line": 197,
-        "value": "pe-[2px]",
-        "kind": "optical-nudge",
-        "reason": "pe-[2px] is a 2-3px optical adjustment"
-      },
-      {
-        "file": "apps/frontend/src/components/automations/automation.modal.tsx",
-        "line": 370,
+        "file": "apps/frontend/src/components/ads/ads.changes.tsx",
+        "line": 826,
         "value": "mt-[2px]",
         "kind": "optical-nudge",
         "reason": "mt-[2px] is a 2-3px optical adjustment"
       },
       {
-        "file": "apps/frontend/src/components/developer/developer.component.tsx",
-        "line": 257,
+        "file": "apps/frontend/src/components/ads/ads.launch.fields.tsx",
+        "line": 150,
         "value": "mt-[2px]",
         "kind": "optical-nudge",
         "reason": "mt-[2px] is a 2-3px optical adjustment"
       },
       {
-        "file": "apps/frontend/src/components/developer/developer.component.tsx",
-        "line": 264,
-        "value": "pt-[2px]",
+        "file": "apps/frontend/src/components/ads/ads.menu.tsx",
+        "line": 187,
+        "value": "p-[2px]",
         "kind": "optical-nudge",
-        "reason": "pt-[2px] is a 2-3px optical adjustment"
+        "reason": "p-[2px] is a 2-3px optical adjustment"
       },
       {
-        "file": "apps/frontend/src/components/developer/developer.component.tsx",
-        "line": 309,
-        "value": "mt-[2px]",
+        "file": "apps/frontend/src/components/ads/ads.menu.tsx",
+        "line": 187,
+        "value": "p-[3px]",
         "kind": "optical-nudge",
-        "reason": "mt-[2px] is a 2-3px optical adjustment"
+        "reason": "p-[3px] is a 2-3px optical adjustment"
+      },
+      {
+        "file": "apps/frontend/src/components/ads/ads.overview.kill.tsx",
+        "line": 76,
+        "value": "mt-[3px]",
+        "kind": "optical-nudge",
+        "reason": "mt-[3px] is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 555,
-    "hardcodedValues": 6458,
+    "total": 620,
+    "hardcodedValues": 7470,
     "critical": 0,
-    "warning": 69,
-    "info": 486
+    "warning": 70,
+    "info": 550
   },
   "driftByType": {
-    "hardcoded-value": 554,
+    "hardcoded-value": 619,
     "repeated-pattern": 1
   },
   "topColors": [
@@ -179,35 +179,35 @@
   "topSpacing": [
     {
       "value": "12px",
-      "count": 351
+      "count": 447
     },
     {
       "value": "8px",
-      "count": 350
+      "count": 447
     },
     {
       "value": "16px",
-      "count": 331
+      "count": 407
     },
     {
       "value": "10px",
-      "count": 277
+      "count": 366
     },
     {
       "value": "20px",
-      "count": 244
+      "count": 260
     },
     {
       "value": "6px",
-      "count": 196
+      "count": 251
     },
     {
       "value": "4px",
-      "count": 132
+      "count": 172
     },
     {
       "value": "24px",
-      "count": 123
+      "count": 136
     }
   ],
   "worstFiles": [
@@ -228,20 +228,20 @@
       "count": 185
     },
     {
+      "file": "apps/frontend/src/components/ads/ads.campaigns.tsx",
+      "count": 154
+    },
+    {
+      "file": "apps/frontend/src/components/ads/ads.launch.tsx",
+      "count": 147
+    },
+    {
       "file": "apps/frontend/src/components/layout/impersonate.tsx",
       "count": 142
     },
     {
-      "file": "apps/frontend/src/components/billing/main.billing.component.tsx",
-      "count": 117
-    },
-    {
-      "file": "apps/frontend/src/components/new-launch/manage.modal.tsx",
-      "count": 116
-    },
-    {
-      "file": "apps/frontend/src/components/media/media.component.tsx",
-      "count": 95
+      "file": "apps/frontend/src/components/ads/ads.changes.tsx",
+      "count": 134
     }
   ],
   "samples": [
@@ -338,5 +338,5 @@
       ]
     }
   ],
-  "scanSeconds": 13
+  "scanSeconds": 18
 }

@@ -3,23 +3,23 @@
   "owner": "umami-software",
   "name": "umami",
   "description": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
-  "stars": 41174,
+  "stars": 41205,
   "homepage": "https://umami.is",
   "language": "TypeScript",
   "defaultBranch": "master",
-  "commit": "71b7be542490e6b7b342e4cf6873af592fbc1833",
+  "commit": "5144ae1138a2d43e56389ce7f052315bcdac2579",
   "generator": "2665224d5997b430bf909266c53ea5fbf7a65bce080fc5611b4207575a5f5ecf",
-  "generatedAt": "2026-12-28T17:17:53.251Z",
+  "generatedAt": "2027-01-02T14:03:33.971Z",
   "cliVersion": "0.8.28",
-  "score": 61,
-  "tier": "Good",
+  "score": 58,
+  "tier": "OK",
   "pillars": {
     "valueDiscipline": {
-      "score": 25,
+      "score": 20,
       "max": 60
     },
     "tokenHealth": {
-      "score": 16,
+      "score": 20,
       "max": 20
     },
     "consistency": {
@@ -27,92 +27,108 @@
       "max": 10
     },
     "criticalIssues": {
-      "score": 10,
+      "score": 8,
       "max": 10
     }
   },
   "metrics": {
-    "hardcodedValueCount": 96,
+    "hardcodedValueCount": 139,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 96,
+    "totalDriftCount": 140,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
     "semanticMismatchCount": 0,
-    "deprecatedPatternCount": 0,
+    "deprecatedPatternCount": 1,
     "orphanedTokenCount": 0,
     "valueDivergenceCount": 0,
     "missingDocumentationCount": 0,
     "frameworkSprawlCount": 0,
-    "highDensityFileCount": 8,
+    "highDensityFileCount": 12,
     "vendoredDriftCount": 0,
     "topHardcodedColor": {
       "value": "rgba(0, 0, 0, 0.8)",
-      "count": 4
+      "count": 2
     },
     "worstFile": {
-      "path": "src/components/common/Badge.module.css",
-      "issueCount": 22
+      "path": "src/app/(main)/websites/[websiteId]/sessions/SessionActivity.module.css",
+      "issueCount": 21
     },
-    "uniqueSpacingValues": 8,
-    "componentCount": 553,
-    "tokenCount": 12,
+    "uniqueSpacingValues": 5,
+    "componentCount": 693,
+    "tokenCount": 34,
     "hasUtilityFramework": false,
     "hasDesignSystemLibrary": false,
-    "notedCount": 1,
+    "notedCount": 3,
     "detectedFrameworkNames": [
       "react",
       "next"
     ]
   },
   "suggestions": [
-    "96 hardcoded values to extract. Focus on src/components/common/Badge.module.css (22 issues)"
+    "139 hardcoded values to extract. Focus on src/app/(main)/websites/[websiteId]/sessions/SessionActivity.module.css (21 issues)",
+    "1 deprecated pattern — migrate to current API"
   ],
   "pathTo100": [
     {
       "pillar": "valueDiscipline",
-      "points": 35,
-      "action": "Replace the hardcoded values in 95 of the 96 findings with tokens or scale steps"
+      "points": 40,
+      "action": "Replace the hardcoded values in 138 of the 139 findings with tokens or scale steps"
     },
     {
-      "pillar": "tokenHealth",
-      "points": 4,
-      "action": "Define 8 more design tokens (12 of the 20 that earn full credit)"
+      "pillar": "criticalIssues",
+      "points": 2,
+      "action": "Migrate 1 deprecated pattern"
     }
   ],
   "noted": {
-    "count": 1,
+    "count": 3,
     "byKind": {
-      "optical-nudge": 1
+      "optical-nudge": 3
     },
     "samples": [
       {
         "file": "src/components/input/WebsiteFilterButton.tsx",
-        "line": 87,
+        "line": 48,
         "value": "3px",
         "kind": "optical-nudge",
         "reason": "marginTop: 3px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "src/app/(main)/websites/[websiteId]/sessions/SessionInfo.module.css",
+        "line": 135,
+        "value": "2px",
+        "kind": "optical-nudge",
+        "reason": "margin-top: 2px is a 2-3px optical adjustment"
+      },
+      {
+        "file": "src/components/common/FilterLink.module.css",
+        "line": 4,
+        "value": "3px",
+        "kind": "optical-nudge",
+        "reason": "padding: 3px is a 2-3px optical adjustment"
       }
     ]
   },
   "driftSummary": {
-    "total": 24,
-    "hardcodedValues": 96,
+    "total": 23,
+    "hardcodedValues": 139,
     "critical": 0,
-    "warning": 7,
-    "info": 17
+    "warning": 9,
+    "info": 14
   },
   "driftByType": {
-    "hardcoded-value": 24
+    "hardcoded-value": 22,
+    "deprecated-pattern": 1
   },
   "topColors": [
     {
       "value": "rgba(0,0,0,0.8)",
-      "count": 4
+      "count": 2
     },
     {
       "value": "rgba(0, 0, 0, 0.7)",
@@ -123,105 +139,97 @@
       "count": 1
     },
     {
+      "value": "#ffffff",
+      "count": 1
+    },
+    {
       "value": "#fff",
       "count": 1
     },
     {
       "value": "rgba(255, 255, 255, 0.15)",
       "count": 1
-    },
-    {
-      "value": "#15803d",
-      "count": 1
-    },
-    {
-      "value": "#dcfce7",
-      "count": 1
-    },
-    {
-      "value": "#16a34a",
-      "count": 1
     }
   ],
   "topSpacing": [
     {
       "value": "8px",
-      "count": 8
-    },
-    {
-      "value": "32px",
-      "count": 7
-    },
-    {
-      "value": "12.25px",
-      "count": 4
-    },
-    {
-      "value": "24px",
-      "count": 3
-    },
-    {
-      "value": "6px",
-      "count": 3
-    },
-    {
-      "value": "20px",
-      "count": 3
+      "count": 12
     },
     {
       "value": "12px",
-      "count": 2
+      "count": 11
+    },
+    {
+      "value": "4px",
+      "count": 11
     },
     {
       "value": "10px",
-      "count": 2
+      "count": 8
+    },
+    {
+      "value": "24px",
+      "count": 6
+    },
+    {
+      "value": "6px",
+      "count": 5
+    },
+    {
+      "value": "20px",
+      "count": 4
+    },
+    {
+      "value": "2px",
+      "count": 4
     }
   ],
   "worstFiles": [
     {
-      "file": "src/components/common/Badge.module.css",
-      "count": 22
+      "file": "src/app/(main)/websites/[websiteId]/sessions/SessionActivity.module.css",
+      "count": 21
     },
     {
-      "file": "src/app/(main)/websites/[websiteId]/(reports)/heatmaps/Heatmap.module.css",
-      "count": 17
+      "file": "src/app/(main)/websites/[websiteId]/replays/[replayId]/ReplayPlayback.module.css",
+      "count": 20
+    },
+    {
+      "file": "src/app/(main)/websites/[websiteId]/sessions/SessionInfo.module.css",
+      "count": 18
+    },
+    {
+      "file": "src/app/(main)/websites/[websiteId]/replays/[replayId]/ReplayPlayer.module.css",
+      "count": 16
     },
     {
       "file": "src/app/(main)/websites/[websiteId]/(reports)/journeys/Journey.module.css",
       "count": 11
     },
     {
-      "file": "src/app/global.css",
+      "file": "src/app/(main)/websites/[websiteId]/sessions/SessionProfile.module.css",
       "count": 10
+    },
+    {
+      "file": "src/app/(main)/websites/[websiteId]/(reports)/heatmaps/Heatmap.module.css",
+      "count": 8
     },
     {
       "file": "src/components/charts/ChartAnnotationMarkers.module.css",
       "count": 8
-    },
-    {
-      "file": "src/components/charts/ChartAnnotationMarkers.tsx",
-      "count": 5
-    },
-    {
-      "file": "src/components/charts/ChartTooltip.tsx",
-      "count": 5
-    },
-    {
-      "file": "src/components/modals/TwoFactorSuccessModal.module.css",
-      "count": 4
     }
   ],
   "samples": [
     {
       "component": "ChartAnnotationMarkers",
-      "location": "src/components/charts/ChartAnnotationMarkers.tsx:33",
+      "location": "src/components/charts/ChartAnnotationMarkers.tsx:31",
       "entries": [
         "backgroundColor: rgba(0,0,0,0.8) (line 82)"
       ]
     },
     {
       "component": "ChartAnnotationMarkers",
-      "location": "src/components/charts/ChartAnnotationMarkers.tsx:33",
+      "location": "src/components/charts/ChartAnnotationMarkers.tsx:31",
       "entries": [
         "gap: 8px (line 85)",
         "padding: 12px (line 86)",
@@ -229,77 +237,83 @@
       ]
     },
     {
-      "component": "ChartTooltip",
-      "location": "src/components/charts/ChartTooltip.tsx:4",
-      "entries": [
-        "backgroundColor: rgba(0,0,0,0.8) (line 20)"
-      ]
-    },
-    {
-      "component": "ChartTooltip",
-      "location": "src/components/charts/ChartTooltip.tsx:4",
-      "entries": [
-        "gap: 10.5px (line 23)",
-        "padding: 14px (line 24)",
-        "fontSize: 12.25px (line 28)"
-      ]
-    },
-    {
       "component": "FieldFilters",
-      "location": "src/components/input/FieldFilters.tsx:33",
+      "location": "src/components/input/FieldFilters.tsx:22",
       "entries": [
-        "paddingTop: 24px (line 178)"
-      ]
-    },
-    {
-      "component": "FilterBar",
-      "location": "src/components/input/FilterBar.tsx:20",
-      "entries": [
-        "padding: 32px (line 192)"
-      ]
-    },
-    {
-      "component": "SegmentSaveButton",
-      "location": "src/components/input/SegmentSaveButton.tsx:6",
-      "entries": [
-        "padding: 32px (line 26)"
-      ]
-    },
-    {
-      "component": "WeeklyTraffic",
-      "location": "src/components/metrics/WeeklyTraffic.tsx:10",
-      "entries": [
-        "backgroundColor: rgba(0,0,0,0.8) (line 116)"
+        "paddingTop: 24px (line 147)"
       ]
     },
     {
       "component": "WorldMap",
-      "location": "src/components/metrics/WorldMap.tsx:22",
+      "location": "src/components/metrics/WorldMap.tsx:28",
       "entries": [
-        "backgroundColor: rgba(0,0,0,0.8) (line 108)"
+        "backgroundColor: rgba(0,0,0,0.8) (line 197)"
       ]
     },
     {
       "component": "PropertyFilters",
-      "location": "src/components/property-data/PropertyFilters.tsx:32",
+      "location": "src/components/property-data/PropertyFilters.tsx:15",
       "entries": [
-        "paddingTop: 24px (line 178)"
+        "paddingTop: 24px (line 149)"
       ]
     },
     {
-      "component": "BoardEditColumn",
-      "location": "src/app/(main)/boards/[boardId]/BoardEditColumn.tsx:25",
+      "component": "SessionProfileSkeleton",
+      "location": "src/app/(main)/websites/[websiteId]/sessions/SessionProfileSkeleton.tsx:23",
       "entries": [
-        "padding: 32px (line 144)"
+        "gap: 8px (line 37)"
       ]
     },
     {
-      "component": "SharesTable",
-      "location": "src/app/(main)/websites/[websiteId]/settings/SharesTable.tsx:16",
+      "component": "SidebarSkeleton",
+      "location": "src/app/(main)/websites/[websiteId]/replays/[replayId]/ReplayPlayback.tsx:84",
       "entries": [
-        "padding: 32px (line 54)"
+        "gap: 8px (line 92)"
+      ]
+    },
+    {
+      "component": "ReplayPlayback",
+      "location": "src/app/(main)/websites/[websiteId]/replays/[replayId]/ReplayPlayback.tsx:167",
+      "entries": [
+        "marginTop: 4px (line 338)"
+      ]
+    },
+    {
+      "component": "src/app/(main)/websites/[websiteId]/(reports)/heatmaps/Heatmap.module.css",
+      "location": "src/app/(main)/websites/[websiteId]/(reports)/heatmaps/Heatmap.module.css:36",
+      "entries": [
+        "font weight: 500 (line 36)",
+        "font size: 11px (line 83)",
+        "font weight: 600 (line 84)"
+      ]
+    },
+    {
+      "component": "src/app/(main)/websites/[websiteId]/(reports)/journeys/Journey.module.css",
+      "location": "src/app/(main)/websites/[websiteId]/(reports)/journeys/Journey.module.css:25",
+      "entries": [
+        "spacing: 100px (line 25)",
+        "spacing: 20px (line 29)",
+        "spacing: 20px (line 33)"
+      ]
+    },
+    {
+      "component": "src/app/(main)/websites/[websiteId]/replays/[replayId]/ReplayPlayback.module.css",
+      "location": "src/app/(main)/websites/[websiteId]/replays/[replayId]/ReplayPlayback.module.css:31",
+      "entries": [
+        "spacing: 28px (line 31)",
+        "spacing: 14px (line 44)",
+        "spacing: 4px (line 52)"
+      ]
+    },
+    {
+      "component": "src/app/(main)/websites/[websiteId]/replays/[replayId]/ReplayPlayer.module.css",
+      "location": "src/app/(main)/websites/[websiteId]/replays/[replayId]/ReplayPlayer.module.css:35",
+      "entries": [
+        "spacing: 20px (line 35)",
+        "spacing: 16px (line 41)",
+        "colour: #ffffff (line 50)"
       ]
     }
   ],
-  "scanSeconds": 22
+  "scanSeconds": 26
 }

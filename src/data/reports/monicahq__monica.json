@@ -3,13 +3,13 @@
   "owner": "monicahq",
   "name": "monica",
   "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
-  "stars": 26238,
+  "stars": 26709,
   "homepage": "https://www.monicahq.com",
   "language": "PHP",
   "defaultBranch": "main",
-  "commit": "886c95f7f1a5a03f755c1efcbd2c991052bcfe35",
+  "commit": "1369dc73e05b48988f6b79c70cf9c8a69594ea45",
   "generator": "2665224d5997b430bf909266c53ea5fbf7a65bce080fc5611b4207575a5f5ecf",
-  "generatedAt": "2027-01-01T15:34:58.740Z",
+  "generatedAt": "2027-01-02T14:19:06.302Z",
   "cliVersion": "0.8.28",
   "score": null,
   "tier": "N/A",
@@ -32,13 +32,13 @@
     }
   },
   "metrics": {
-    "hardcodedValueCount": 0,
+    "hardcodedValueCount": 1,
     "unusedTokenCount": 0,
     "namingInconsistencyCount": 0,
     "criticalCount": 0,
     "accessibilityConflictCount": 0,
     "colorContrastCount": 0,
-    "totalDriftCount": 0,
+    "totalDriftCount": 1,
     "unusedComponentCount": 0,
     "repeatedPatternCount": 0,
     "orphanedComponentCount": 0,
@@ -50,6 +50,10 @@
     "frameworkSprawlCount": 0,
     "highDensityFileCount": 0,
     "vendoredDriftCount": 0,
+    "worstFile": {
+      "path": "resources/css/app.css",
+      "issueCount": 1
+    },
     "componentCount": 0,
     "tokenCount": 184,
     "hasUtilityFramework": true,
@@ -69,16 +73,36 @@
     "samples": []
   },
   "driftSummary": {
-    "total": 0,
-    "hardcodedValues": 0,
+    "total": 1,
+    "hardcodedValues": 1,
     "critical": 0,
     "warning": 0,
-    "info": 0
+    "info": 1
   },
-  "driftByType": {},
+  "driftByType": {
+    "hardcoded-value": 1
+  },
   "topColors": [],
-  "topSpacing": [],
-  "worstFiles": [],
-  "samples": [],
-  "scanSeconds": 22
+  "topSpacing": [
+    {
+      "value": "5rem",
+      "count": 1
+    }
+  ],
+  "worstFiles": [
+    {
+      "file": "resources/css/app.css",
+      "count": 1
+    }
+  ],
+  "samples": [
+    {
+      "component": "resources/css/app.css",
+      "location": "resources/css/app.css:417",
+      "entries": [
+        "spacing: 5rem (line 417)"
+      ]
+    }
+  ],
+  "scanSeconds": 33
 }
